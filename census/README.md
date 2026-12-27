@@ -1,6 +1,6 @@
 # The coincidences up to determinant 20,000
 
-*Status: a computation, not a proof. Polynomials are compared at random points modulo $2^{61} - 1$, not coefficient by coefficient.*
+*Status: a computation, not a proof. Polynomials are compared at random points modulo a large prime, 2^61 − 1, not coefficient by coefficient.*
 
 | Determinant | Rational knots, up to mirror image | Groups of knots with the same Jones polynomial |
 | --- | --- | --- |
