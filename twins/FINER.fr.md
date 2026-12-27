@@ -14,22 +14,22 @@ Soient $`\ell`$ un nombre premier et $`u_0\in\mathbb F_\ell`$ avec $`u_0\ne0`$, 
 
 $$\Gamma'=\lbrace x\in\Gamma_t: \bar\rho(T^txT^{-t})=\pm\bar D^{-1}\bar\rho(x)\bar D\rbrace.$$
 
-- **C'est un sous-groupe d'indice fini :** les deux membres sont des homomorphismes en $x$, à valeurs dans un groupe fini.
+- **C'est un sous-groupe d'indice fini :** les deux membres sont des homomorphismes en $`x`$, à valeurs dans un groupe fini.
 - **Il contient $`G_\kappa`$ :** pour $`x\in G_\kappa`$, on a $`\varphi(x)=T^txT^{-t}`$ (lemme 3) et $`\rho(\varphi(x))=D^{-1}\rho(x)D`$. En multipliant par les dénominateurs $`b_g`$ et $`b_h`$ puis en évaluant en $`u_0`$, on obtient la condition.
-- **Il contient $T$ et $-1$.**
+- **Il contient $`T`$ et $`-1`$.**
 
-> **Théorème E1.** Le théorème 5 de la note B et le théorème 11 de la note C restent vrais si l'on remplace $\Gamma_t$ par $\Gamma'$, et $H$ par $H(\Gamma')$.
+> **Théorème E1.** Le théorème 5 de la note B et le théorème 11 de la note C restent vrais si l'on remplace $`\Gamma_t`$ par $`\Gamma'`$, et $`H`$ par $`H(\Gamma')`$.
 
-*Preuve.* La preuve du théorème 5 n'utilise que ceci : le groupe contient $T$, $-1$, et, pour chaque couple compatible $(x,y)$ de rapport $\kappa$, les deux éléments $x$ et $y^\tau$. **Il n'est pas nécessaire que $\psi$ conserve $\Gamma'$ tout entier.**
+*Preuve.* La preuve du théorème 5 n'utilise que ceci : le groupe contient $`T`$, $`-1`$, et, pour chaque couple compatible $`(x,y)`$ de rapport $`\kappa`$, les deux éléments $`x`$ et $`y^\tau`$. **Il n'est pas nécessaire que $`\psi`$ conserve $`\Gamma'`$ tout entier.**
 
-1. *$x$ est dans $\Gamma'$*, car $\Gamma'$ contient $G_\kappa$.
-2. *$y^\tau$ est dans $G_\kappa$, donc dans $\Gamma'$.* On raisonne ici avec la vraie variable $u$, avant toute évaluation. Il existe une matrice diagonale $R$, inversible sur $\mathbb Q(u)$, avec $\rho(z^\tau)=R\thinspace {}^t\rho(z)R^{-1}$ pour tout $z$. En transposant $\rho(y)=\pm D^{-1}\rho(x)D$, on obtient $\rho(y^\tau)=\pm D\rho(x^\tau)D^{-1}$, c'est-à-dire $\rho(x^\tau)=\pm D^{-1}\rho(y^\tau)D$. Le couple $(y^\tau,x^\tau)$ est donc compatible, avec le même $\kappa$.
+1. *$`x`$ est dans $`\Gamma'`$*, car $`\Gamma'`$ contient $`G_\kappa`$.
+2. *$`y^\tau`$ est dans $`G_\kappa`$, donc dans $`\Gamma'`$.* On raisonne ici avec la vraie variable $`u`$, avant toute évaluation. Il existe une matrice diagonale $`R`$, inversible sur $`\mathbb Q(u)`$, avec $`\rho(z^\tau)=R\thinspace {}^t\rho(z)R^{-1}`$ pour tout $`z`$. En transposant $`\rho(y)=\pm D^{-1}\rho(x)D`$, on obtient $`\rho(y^\tau)=\pm D\rho(x^\tau)D^{-1}`$, c'est-à-dire $`\rho(x^\tau)=\pm D^{-1}\rho(y^\tau)D`$. Le couple $`(y^\tau,x^\tau)`$ est donc compatible, avec le même $`\kappa`$.
 
 Ensuite, pour chaque facteur $`(x_i,y_i)`$, les éléments $`x_i`$ et $`y_i^\tau`$ ont la même classe dans $`H(\Gamma')`$ : s'ils sont de trace $`0,\pm1,\pm2`$, leurs classes sont nulles ; si c'est une brique, $`y_i^\tau=\pm T^{-i}x_iT^{i}`$, et $`T\in\Gamma'`$. On conclut en faisant le produit, comme dans le théorème 5.
 
-Pour le théorème 11, il reste le lemme 10 : ajouter des puissances de $T$ remplace $t$ par $t+s$, avec $s$ entier, et $D$ par $D\rho(T^{-s})$, à un scalaire près. Les deux membres de la condition sont conjugués par $\bar\rho(T^s)$, donc $\Gamma'$ ne change pas. ∎
+Pour le théorème 11, il reste le lemme 10 : ajouter des puissances de $`T`$ remplace $`t`$ par $`t+s`$, avec $`s`$ entier, et $`D`$ par $`D\rho(T^{-s})`$, à un scalaire près. Les deux membres de la condition sont conjugués par $`\bar\rho(T^s)`$, donc $`\Gamma'`$ ne change pas. ∎
 
-**Le calcul.** Le critère D1 s'applique à $\Gamma'$. Les classes de $\Gamma'$ sont numérotées par un couple : la classe $\Gamma_ty_i$, et la matrice $\pm\bar\rho(\gamma)^{-1}\bar D\thinspace \bar\rho(T^t\gamma T^{-t})$ si l'élément est $\gamma y_i$. Cette matrice ne change pas quand on multiplie $\gamma$ à gauche par un élément de $\Gamma'$, et elle détermine la classe.
+**Le calcul.** Le critère D1 s'applique à $`\Gamma'`$. Les classes de $`\Gamma'`$ sont numérotées par un couple : la classe $`\Gamma_ty_i`$, et la matrice $`\pm\bar\rho(\gamma)^{-1}\bar D\thinspace \bar\rho(T^t\gamma T^{-t})`$ si l'élément est $`\gamma y_i`$. Cette matrice ne change pas quand on multiplie $`\gamma`$ à gauche par un élément de $`\Gamma'`$, et elle détermine la classe.
 
 ## 3. Les résultats
 
@@ -53,17 +53,17 @@ Ces deux calculs sont indépendants : l'un cherche des coups, l'autre prouve qu'
 
 **Une régularité.** Les 37 couples nouvellement bloqués ont tous un déterminant divisible par 27. Nous n'avons pas d'explication.
 
-**Une recherche au-delà.** Avec $\ell=17$, 3 361 des 3 909 couples encore non bloqués (déterminant au moins 5 000, construits avec retournement) ont été testés : aucun nouveau blocage.
+**Une recherche au-delà.** Avec $`\ell=17`$, 3 361 des 3 909 couples encore non bloqués (déterminant au moins 5 000, construits avec retournement) ont été testés : aucun nouveau blocage.
 
 ## 4. Les contrôles
 
-**Au point régulier ($\ell=17$, $u_0=3$) :**
+**Au point régulier ($`\ell=17`$, $`u_0=3`$) :**
 
 - **Second programme** (`check37.py`, écrit séparément) : les 37 couples donnent « différentes », avec les mêmes tailles. Dix couples construits sans retournement, de même taille, donnent « même classe ».
-- **Stabilité sous $\psi$** : pour chacun de ces 47 cas, 200 générateurs de $\Gamma'$ tirés au hasard sont envoyés dans $\Gamma'$. Aucun échec. (Ce n'est plus nécessaire à la preuve.)
+- **Stabilité sous $`\psi`$** : pour chacun de ces 47 cas, 200 générateurs de $`\Gamma'`$ tirés au hasard sont envoyés dans $`\Gamma'`$. Aucun échec. (Ce n'est plus nécessaire à la preuve.)
 - **Pas de fausse alerte** : 4 445 vrais coups et 4 566 couples construits sans retournement, aucun bloqué. Seuls les cas de petite taille ont été testés à ce point.
 
-**Au point dégénéré ($\ell=13$, $u_0=2$)**, qui reste valable d'après la nouvelle preuve : 40 000 vrais coups et 27 405 couples construits sans retournement, aucun bloqué ; second programme d'accord sur 41 cas.
+**Au point dégénéré ($`\ell=13`$, $`u_0=2`$)**, qui reste valable d'après la nouvelle preuve : 40 000 vrais coups et 27 405 couples construits sans retournement, aucun bloqué ; second programme d'accord sur 41 cas.
 
 ## 5. Ce que cela ne dit pas
 
@@ -74,8 +74,8 @@ Ces deux calculs sont indépendants : l'un cherche des coups, l'autre prouve qu'
 
 ## 6. L'erreur de la première version
 
-La première preuve affirmait que $\psi$ conserve $\Gamma'$, en évaluant en $u_0$ la relation $\rho(x^\tau)=R\thinspace {}^t\rho(x)R^{-1}$. ChatGPT a remarqué qu'au point utilisé, $\ell=13$ et $u_0=2$, on a $N(u_0)=65=0$ modulo 13 : $R$ n'y est plus inversible.
+La première preuve affirmait que $`\psi`$ conserve $`\Gamma'`$, en évaluant en $`u_0`$ la relation $`\rho(x^\tau)=R\thinspace {}^t\rho(x)R^{-1}`$. ChatGPT a remarqué qu'au point utilisé, $`\ell=13`$ et $`u_0=2`$, on a $`N(u_0)=65=0`$ modulo 13 : $`R`$ n'y est plus inversible.
 
-La remarque est juste, et plus encore : l'affirmation elle-même est **fausse** en ce point. Sur 300 générateurs de $\Gamma'$ tirés au hasard pour 2295, 16 sortent de $\Gamma'$.
+La remarque est juste, et plus encore : l'affirmation elle-même est **fausse** en ce point. Sur 300 générateurs de $`\Gamma'`$ tirés au hasard pour 2295, 16 sortent de $`\Gamma'`$.
 
 La conclusion est pourtant vraie, car la preuve n'a pas besoin de cette stabilité (partie 2). Par prudence, les 37 cas ont tout de même été refaits en un point régulier.
