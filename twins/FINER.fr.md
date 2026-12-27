@@ -22,8 +22,8 @@ $$\Gamma'=\lbrace x\in\Gamma_t: \bar\rho(T^txT^{-t})=\pm\bar D^{-1}\bar\rho(x)\b
 
 *Preuve.* La preuve du théorème 5 n'utilise que ceci : le groupe contient $`T`$, $`-1`$, et, pour chaque couple compatible $`(x,y)`$ de rapport $`\kappa`$, les deux éléments $`x`$ et $`y^\tau`$. **Il n'est pas nécessaire que $`\psi`$ conserve $`\Gamma'`$ tout entier.**
 
-1. *$`x`$ est dans $`\Gamma'`$*, car $`\Gamma'`$ contient $`G_\kappa`$.
-2. *$`y^\tau`$ est dans $`G_\kappa`$, donc dans $`\Gamma'`$.* On raisonne ici avec la vraie variable $`u`$, avant toute évaluation. Il existe une matrice diagonale $`R`$, inversible sur $`\mathbb Q(u)`$, avec $`\rho(z^\tau)=R\thinspace {}^t\rho(z)R^{-1}`$ pour tout $`z`$. En transposant $`\rho(y)=\pm D^{-1}\rho(x)D`$, on obtient $`\rho(y^\tau)=\pm D\rho(x^\tau)D^{-1}`$, c'est-à-dire $`\rho(x^\tau)=\pm D^{-1}\rho(y^\tau)D`$. Le couple $`(y^\tau,x^\tau)`$ est donc compatible, avec le même $`\kappa`$.
+1. $`x`$ est dans $`\Gamma'`$. En effet, ce groupe contient $`G_\kappa`$.
+2. $`y^\tau`$ est dans $`G_\kappa`$, donc dans $`\Gamma'`$. On raisonne ici avec la vraie variable $`u`$, avant toute évaluation. Il existe une matrice diagonale $`R`$, inversible sur $`\mathbb Q(u)`$, avec $`\rho(z^\tau)=R\thinspace {}^t\rho(z)R^{-1}`$ pour tout $`z`$. En transposant $`\rho(y)=\pm D^{-1}\rho(x)D`$, on obtient $`\rho(y^\tau)=\pm D\rho(x^\tau)D^{-1}`$, c'est-à-dire $`\rho(x^\tau)=\pm D^{-1}\rho(y^\tau)D`$. Le couple $`(y^\tau,x^\tau)`$ est donc compatible, avec le même $`\kappa`$.
 
 Ensuite, pour chaque facteur $`(x_i,y_i)`$, les éléments $`x_i`$ et $`y_i^\tau`$ ont la même classe dans $`H(\Gamma')`$ : s'ils sont de trace $`0,\pm1,\pm2`$, leurs classes sont nulles ; si c'est une brique, $`y_i^\tau=\pm T^{-i}x_iT^{i}`$, et $`T\in\Gamma'`$. On conclut en faisant le produit, comme dans le théorème 5.
 
