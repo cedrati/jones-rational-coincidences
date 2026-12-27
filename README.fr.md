@@ -47,14 +47,22 @@ python3 programs/check_knots.py      # les deux nœuds et le coup 2 ; il faut sy
 | [`PROOF.md`](PROOF.md) | La preuve, en quatre étapes |
 | [`programs/`](programs/README.md) | Les vérifications exactes et leurs résultats |
 | [`lean/`](lean/README.md) | L’argument de parité, vérifié par Lean, pour des morceaux de toute taille |
+| [`twins/`](twins/README.md) | Un théorème et une conjecture sur ce qui pourrait remplacer les deux coups |
 | [`census/`](census/README.md) | Toutes les coïncidences jusqu’au déterminant 20 000 (un calcul, pas une preuve) |
 | [`REVIEWS.md`](REVIEWS.md) | Ce qui a été vérifié, par qui, et ce qui a été corrigé |
+
+## Par quoi remplacer les deux coups ?
+
+Nous avons continué, et écrit deux notes. Leur statut est différent.
+
+- **Un théorème.** Si les nœuds $p/q$ et $p/q'$ ont le même polynôme de Jones, alors $p$ divise $(q'-q)(qq'-1)$. Donc, quand $p$ est premier, deux nœuds rationnels différents n’ont jamais le même polynôme. [Lire la note A](twins/THEOREM.fr.md). Nous n’affirmons pas qu’il est nouveau.
+- **Une conjecture.** Tous les cas viendraient d’une seule brique (un morceau et le même lu à l’envers) et de deux gestes : *assembler* deux morceaux, et *retourner* l’un des deux nœuds. Cela marche pour 32 792 paires sur 32 793 en dessous de 20 000. Une paire est ouverte : 13671/2180 et 13671/3575. [Lire la note B](twins/CONJECTURE.fr.md).
 
 ## Ce que cela ne dit pas
 
 - Les deux coups sont des théorèmes corrects. Seule est fausse l’idée qu’ils *suffisent*.
 - Les deux nœuds viennent d’un troisième coup, mais il n’est pas de nous : il découle d’un lemme du même article (lemme 6.3). Les deux coups publiés n’utilisent pas tous les cas de ce lemme.
-- Nous ne connaissons pas de liste complète de coups.
+- Nous ne connaissons pas de liste complète de coups qui soit prouvée. La note B ne donne qu’une conjecture.
 - Une recherche limitée n’a trouvé aucun contre-exemple antérieur. Cela ne prouve pas qu’il n’y en a pas.
 
 ## Citer et réutiliser

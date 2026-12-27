@@ -47,7 +47,7 @@ Exact computations ([`check_knots.py`](programs/check_knots.py)) show:
 - the two Jones polynomials are equal, and are not symmetric under $t \mapsto 1/t$, so mirror images do not enter;
 - among all $q$ modulo 943, only 173, 196, 255 and 278 give this polynomial.
 
-Since $173 \cdot 278 \equiv 196 \cdot 255 \equiv 1$ modulo 943, these four numbers make two knots. They are different, because 196 is neither 173 nor 278. The determinant can be read on the Jones polynomial. So no other rational knot has this polynomial.
+Since $173 \cdot 278 \equiv 196 \cdot 255 \equiv 1$ modulo 943, these four numbers make two knots. They are different, because 196 is neither 173 nor 278. The determinant can be read on the Jones polynomial. So no other rational knot has this polynomial. (A later theorem, [note A](twins/THEOREM.md), gives "at most two knots" without this search.)
 
 The moves keep the Jones polynomial. So a sequence of moves that starts from one of the two knots stays in this pair. **If the two knots are joined by a sequence of moves, they are joined by a single move.**
 
@@ -161,4 +161,4 @@ Block 0 is reversed. Block 1 is replaced by another sequence with the same Jones
 
 For $d = 1$ we get $943/173$ and $943/255$, that is our two knots.
 
-So the conjecture fails because the two templates do not use all the cases of the authors' own lemma. This section explains the example, but the proof does not need it. We do not know if the Key Lemma gives all the coincidences.
+So the conjecture fails because the two templates do not use all the cases of the authors' own lemma. This section explains the example, but the proof does not need it. We do not know if the Key Lemma gives all the coincidences. [Note B](twins/CONJECTURE.md) proposes another description, as a conjecture.

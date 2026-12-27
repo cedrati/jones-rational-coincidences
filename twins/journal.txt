@@ -1,0 +1,20 @@
+$ python3 homcheck.py
+135 53 62 e2,e3,cusps 0 0 24 t= -1/15 index 360 genus 19.0 DIFFERENT
+943 173 255 e2,e3,cusps 0 0 24 t= -2/23 index 552 genus 35.0 DIFFERENT
+943 173 196 e2,e3,cusps 2 0 42 t= -1/41 index 1722 genus 123.0 DIFFERENT
+$ python3 homcheck_first.py
+135 53 62 t= 1/15 index,cusps,genus,different: (360, 24, 19, True)
+943 173 255 t= 2/23 index,cusps,genus,different: (552, 24, 35, True)
+943 173 196 t= 1/41 index,cusps,genus,different: (1722, 42, 123, True)
+$ python3 verify.py constructions.txt.gz selftest
+1722 damaged trees, 1722 refused
+$ python3 verify.py constructions.txt.gz
+32792 trees verified {'L': 85353, 'J': 52561, 'F': 6410}
+$ ./census2 3 20000
+knots up to mirror 20278562, buckets 4946017, pairs 32793
+zero values 0; largest degree bound 19991, so exponents k up to 39982, table up to 200000
+rc 0
+$ ./census 3 20000 | ./same_jones 0, then comparison of the lists
+knots up to mirror 20278562
+classes 31972 pairs 32793 unexplained 0 sizes 2:31712 3:164 4:94 5:1 6:1
+32793 32793 True without construction: {(13671, 2180, 3575)} set()

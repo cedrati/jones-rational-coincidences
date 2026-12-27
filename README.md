@@ -47,14 +47,22 @@ python3 programs/check_knots.py      # the two knots, and move 2; needs sympy
 | [`PROOF.md`](PROOF.md) | The proof, in four steps |
 | [`programs/`](programs/README.md) | Exact checks, and their output |
 | [`lean/`](lean/README.md) | The parity argument, checked by Lean, for pieces of any size |
+| [`twins/`](twins/README.md) | A theorem and a conjecture on what could replace the two moves |
 | [`census/`](census/README.md) | All the coincidences up to determinant 20,000 (a computation, not a proof) |
 | [`REVIEWS.md`](REVIEWS.md) | What was checked, by whom, and what was corrected |
+
+## What could replace the two moves?
+
+We went on, and wrote two notes. Their status is different.
+
+- **A theorem.** If the knots $p/q$ and $p/q'$ have the same Jones polynomial, then $p$ divides $(q'-q)(qq'-1)$. So when $p$ is prime, two different rational knots never have the same polynomial. [Read note A](twins/THEOREM.md). We do not claim that it is new.
+- **A conjecture.** All the cases would come from one brick (a piece and the same piece read backwards) and two moves: *join* two pieces, and *flip* one of the two knots. This works for 32,792 pairs out of 32,793 below 20,000. One pair is open: 13671/2180 and 13671/3575. [Read note B](twins/CONJECTURE.md).
 
 ## What this does not say
 
 - The two moves are correct theorems. Only the claim that they are *enough* is false.
 - The two knots come from a third move, but this move is not ours: it follows from a lemma in the same paper (Lemma 6.3). The two published moves do not use all the cases of this lemma.
-- We do not know a complete list of moves.
+- We do not know a proved complete list of moves. Note B gives only a conjecture.
 - We found no earlier counterexample in a limited search. This is not a proof that there is none.
 
 ## Cite and reuse

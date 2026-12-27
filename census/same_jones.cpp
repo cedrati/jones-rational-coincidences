@@ -11,7 +11,7 @@ vector<long> seq(long p,long q){vector<long>a;int s=1;while(q){a.push_back(s*(p/
 struct K{vector<long>n;u m[2];set<array<u,2>>al;};
 int RAD=4,EX=2;static vector<vector<long>> ball;// words y: list, 0-coded S as 9999, else T^k
 static M word(const Pt&p,const vector<long>&n){M r=p.E;for(long k:n)r=mm(mm(r,p.Z(k)),p.E);return r;}
-void fill(K&k){for(int i=0;i<2;i++)k.m[i]=word(pt[i],k.n).d;}
+void fill(K&k){for(int i=0;i<2;i++){k.m[i]=word(pt[i],k.n).d;if(!k.m[i]){fputs("ZERO VALUE: change the evaluation points\n",stderr);exit(1);}}}
 void cuts(K&k){vector<array<u,2>>all;size_t L=k.n.size();vector<array<vector<pair<M,M>>,1>>dummy;
  // prefixes: after j entries and part b of entry j+1
  M pre[2]={pt[0].E,pt[1].E};M full[2]={word(pt[0],k.n),word(pt[1],k.n)};
