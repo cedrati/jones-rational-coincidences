@@ -131,7 +131,7 @@ Pour qu'un tiers puisse contrôler aussi les **absences**, voici ce qui est énu
 **Pourquoi aucun jumeau ne peut être manqué, si le programme est correct.** Les polynômes sont comparés par leur valeur en un point, modulo un grand nombre premier. Deux polynômes égaux ont toujours la même valeur : ce test peut créer un faux jumeau, jamais en perdre un vrai. Deux points demandent un contrôle, désormais fait par les programmes :
 
 - **Division par zéro.** Les comparaisons à une unité près utilisent un quotient. Les programmes s'arrêtent ou le signalent si une valeur est nulle. Il n'y en a aucune.
-- **Fenêtre des exposants.** Le nœud est donné par un mot $ST^{a_1}ST^{a_2}\cdots S$. Chaque coefficient de $\rho(S)$ est de degré au plus 1, en $u$ comme en $u^{-1}$, et $\rho(T^a)$ de degré $\lvert a\rvert$. Avec $D=\sum\lvert a_i\rvert+\#S$, les exposants de $J$ sont donc entre $-D-1$ et $D+1$, et le décalage $k$ entre deux polynômes vérifie $\lvert k\rvert\le2D+2$. Le maximum rencontré est $D=19\thinspace 991$, soit $\lvert k\rvert\le39\thinspace 984$. La table va jusqu'à $200\thinspace 000$.
+- **Fenêtre des exposants.** Le nœud est donné par un mot $ST^{a_1}ST^{a_2}\cdots S$. Chaque coefficient de $\rho(S)$ est de degré au plus 1, en $u$ comme en $u^{-1}$, et $\rho(T^a)$ de degré $\lvert a\rvert$. Soit $D$ la somme des $\lvert a_i\rvert$ plus le nombre de lettres $S$. Les exposants de $J$ sont alors entre $-D-1$ et $D+1$, et le décalage $k$ entre deux polynômes vérifie $\lvert k\rvert\le2D+2$. Le maximum rencontré est $D=19\thinspace 991$, soit $\lvert k\rvert\le39\thinspace 984$. La table va jusqu'à $200\thinspace 000$.
 
 **Deux recensements indépendants.**
 
