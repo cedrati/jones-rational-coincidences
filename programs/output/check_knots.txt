@@ -1,0 +1,9 @@
+1. Jones equal: True ; class: [173, 196, 255, 278]
+   inverses: 278 255 ; Jones not palindromic: True
+2. alpha1 = [(x**8 + 2*x**7 + 3*x**6 + 4*x**5 + 4*x**4 + 3*x**3 + 3*x**2 + 2*x + 1, 1, 23), (x**9 + 2*x**8 + 4*x**7 + 6*x**6 + 8*x**5 + 7*x**4 + 6*x**3 + 4*x**2 + 2*x + 1, 1, 41)]
+   alpha2 = [(x**8 + 2*x**7 + 3*x**6 + 4*x**5 + 4*x**4 + 3*x**3 + 3*x**2 + 2*x + 1, 1, 23), (x**9 + 2*x**8 + 4*x**7 + 6*x**6 + 7*x**5 + 8*x**4 + 6*x**3 + 4*x**2 + 2*x + 1, 1, 41)]
+   r,s not self-reciprocal: True True ; r,r*,s,s* different: True
+   alpha2 is r s* or r* s: True
+   exponents 1: True
+3. rational knots with bracket equal to r, r*, s or s*: []
+4. Template II blocks: V = D^-1 U D for the four kinds: [True, True, True, True] ; upper right entry divisible by a: [True, True, True, True]

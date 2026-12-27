@@ -1,0 +1,64 @@
+# Two knots that the two moves do not explain
+
+*[Version française](README.fr.md)*
+
+**In one sentence.** In 2021, Ruth Lawrence and Ori Rosenstein conjectured that two moves explain every case where two rational knots have the same Jones polynomial. We give two knots for which this is false.
+
+<p align="center"><img src="figures/knots.svg" alt="Drawings of the rational knots 943/173 and 943/196, with 18 crossings each, and their common Jones polynomial" width="860"></p>
+
+| | |
+| --- | --- |
+| **Result** | A counterexample to Conjecture 7.13 of [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (arXiv, version 1) |
+| **Proof** | [Written, step by step](PROOF.md), with exact programs. One step is checked by [Lean](lean/README.md) |
+| **Reviews** | By AI only: [who checked what](REVIEWS.md). **No human has reviewed it yet** |
+| **Not checked** | The journal version of the paper, and the thesis that it cites, could state the conjecture in another way |
+
+## The question
+
+**A knot** is a closed loop of string. To tell knots apart, mathematicians compute quantities that do not change when we move the string. The **Jones polynomial** (1984) is a famous one. It is like a fingerprint. But sometimes two different knots have the same fingerprint.
+
+**Rational knots** are the simplest large family. Each one comes from a fraction, such as 943/173. The fraction tells how to twist the strands: in the picture, 943/173 gives 5 twists, then 2, then 4, then 1, 1, 2 and 3.
+
+When do two rational knots have the same Jones polynomial? Lawrence and Rosenstein found two moves that change the knot and keep the polynomial.
+
+<p align="center"><img src="figures/moves.svg" alt="Move 1 puts the pieces in the opposite order. Move 2 replaces a sequence n by n star in every block" width="860"></p>
+
+They checked that these moves explain all the cases below determinant 900 (the determinant is the top number of the fraction). They conjectured that it is always so. **The first pair that escapes, in our search, is just above: 943.**
+
+## Why no move works
+
+<p align="center"><img src="figures/plan.svg" alt="Plan of the proof: a single move would be needed; move 1 is excluded by a parity, move 2 by the absence of a small knot" width="860"></p>
+
+The key is a game that anyone can play by hand. Write each knot as a list of numbers: 6, 2, 6, 3, 2, 4 for the first one, and 5, 6, 2, 2, 4, 4 for the second one. Each number is a run of steps to the right on a ruler with 23 positions. Between two runs, a fixed rule tells where to start again. Two of the steps are marked. Count how often you use them.
+
+<p align="center"><img src="figures/parity.svg" alt="The walks of the two knots on 23 positions. The first uses marked steps once, the second twice" width="860"></p>
+
+If move 1 joined the two knots, the two lists would be made of the same pieces, in opposite orders, and each piece would be a closed walk. Then the two counts would be both odd or both even. They are not. The [proof](PROOF.md) explains each word of this argument.
+
+## Check it yourself
+
+```bash
+python3 programs/certificate.py      # the parities; no library needed, 3 seconds
+python3 programs/check_knots.py      # the two knots, and move 2; needs sympy
+```
+
+| File | What it does |
+| --- | --- |
+| [`PROOF.md`](PROOF.md) | The proof, in four steps |
+| [`programs/`](programs/README.md) | Exact checks, and their output |
+| [`lean/`](lean/README.md) | The parity argument, checked by Lean, for pieces of any size |
+| [`census/`](census/README.md) | All the coincidences up to determinant 20,000 (a computation, not a proof) |
+| [`REVIEWS.md`](REVIEWS.md) | What was checked, by whom, and what was corrected |
+
+## What this does not say
+
+- The two moves are correct theorems. Only the claim that they are *enough* is false.
+- The two knots come from a third move, but this move is not ours: it follows from a lemma in the same paper (Lemma 6.3). The two published moves do not use all the cases of this lemma.
+- We do not know a complete list of moves.
+- We found no earlier counterexample in a limited search. This is not a proof that there is none.
+
+## Authors
+
+Olivier Cedrati and Claude (Anthropic), December 2026. The question came from [homometrie](https://github.com/cedrati/homometrie), a study of different sets with the same distances: the same kind of question, for points on a line.
+
+If you find a mistake, please open an issue. Text and figures: [CC BY 4.0](LICENSE-TEXT.md). Code: [Apache 2.0](LICENSE).

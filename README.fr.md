@@ -1,0 +1,64 @@
+# Deux nœuds que les deux coups n’expliquent pas
+
+*[English version](README.md)*
+
+**En une phrase.** En 2021, Ruth Lawrence et Ori Rosenstein ont conjecturé que deux coups expliquent tous les cas où deux nœuds rationnels ont le même polynôme de Jones. Nous donnons deux nœuds pour lesquels c’est faux.
+
+<p align="center"><img src="figures/knots_fr.svg" alt="Dessins des nœuds rationnels 943/173 et 943/196, à 18 croisements chacun, et leur polynôme de Jones commun" width="860"></p>
+
+| | |
+| --- | --- |
+| **Résultat** | Un contre-exemple à la conjecture 7.13 de [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (arXiv, version 1) |
+| **Preuve** | [Écrite pas à pas](PROOF.md) (en anglais), avec des programmes exacts. Une étape est vérifiée par [Lean](lean/README.md) |
+| **Relectures** | Par des IA seulement : [qui a vérifié quoi](REVIEWS.md). **Aucun humain ne l’a encore relue** |
+| **Pas vérifié** | La version parue dans la revue, et la thèse que l’article cite, pourraient énoncer la conjecture autrement |
+
+## La question
+
+**Un nœud** est une boucle de ficelle fermée. Pour distinguer les nœuds, on calcule des quantités qui ne changent pas quand on déplace la ficelle. Le **polynôme de Jones** (1984) est l’une des plus connues. C’est une sorte d’empreinte digitale. Mais il arrive que deux nœuds différents aient la même empreinte.
+
+**Les nœuds rationnels** forment la grande famille la plus simple. Chacun vient d’une fraction, par exemple 943/173. La fraction dit comment tordre les brins : sur le dessin, 943/173 donne 5 torsions, puis 2, puis 4, puis 1, 1, 2 et 3.
+
+Quand deux nœuds rationnels ont-ils le même polynôme de Jones ? Lawrence et Rosenstein ont trouvé deux coups qui changent le nœud et gardent le polynôme.
+
+<p align="center"><img src="figures/moves_fr.svg" alt="Le coup 1 remet les morceaux dans l’ordre inverse. Le coup 2 remplace une suite n par n étoile dans chaque bloc" width="860"></p>
+
+Ils ont vérifié que ces coups expliquent tous les cas de déterminant inférieur à 900 (le déterminant est le nombre du haut de la fraction). Ils ont conjecturé que c’est toujours vrai. **La première paire qui échappe, dans notre recherche, est juste au-dessus : 943.**
+
+## Pourquoi aucun coup ne marche
+
+<p align="center"><img src="figures/plan_fr.svg" alt="Plan de la preuve : un seul coup suffirait ; le coup 1 est exclu par une parité, le coup 2 par l’absence d’un petit nœud" width="860"></p>
+
+L’idée centrale est un jeu que l’on peut faire à la main. On écrit chaque nœud comme une liste de nombres : 6, 2, 6, 3, 2, 4 pour le premier, et 5, 6, 2, 2, 4, 4 pour le second. Chaque nombre est une série de pas vers la droite sur une règle de 23 positions. Entre deux séries, une règle fixe dit d’où repartir. Deux des pas sont marqués. On compte combien de fois on les utilise.
+
+<p align="center"><img src="figures/parity_fr.svg" alt="Les trajets des deux nœuds sur 23 positions. Le premier utilise une fois un pas marqué, le second deux fois" width="860"></p>
+
+Si le coup 1 reliait les deux nœuds, les deux listes seraient faites des mêmes morceaux, dans des ordres opposés, et chaque morceau serait un trajet fermé. Les deux comptes seraient alors tous les deux pairs, ou tous les deux impairs. Ce n’est pas le cas. La [preuve](PROOF.md) explique chaque mot de cet argument.
+
+## À vérifier soi-même
+
+```bash
+python3 programs/certificate.py      # les parités ; aucune bibliothèque, 3 secondes
+python3 programs/check_knots.py      # les deux nœuds et le coup 2 ; il faut sympy
+```
+
+| Fichier | Contenu |
+| --- | --- |
+| [`PROOF.md`](PROOF.md) | La preuve, en quatre étapes |
+| [`programs/`](programs/README.md) | Les vérifications exactes et leurs résultats |
+| [`lean/`](lean/README.md) | L’argument de parité, vérifié par Lean, pour des morceaux de toute taille |
+| [`census/`](census/README.md) | Toutes les coïncidences jusqu’au déterminant 20 000 (un calcul, pas une preuve) |
+| [`REVIEWS.md`](REVIEWS.md) | Ce qui a été vérifié, par qui, et ce qui a été corrigé |
+
+## Ce que cela ne dit pas
+
+- Les deux coups sont des théorèmes corrects. Seule est fausse l’idée qu’ils *suffisent*.
+- Les deux nœuds viennent d’un troisième coup, mais il n’est pas de nous : il découle d’un lemme du même article (lemme 6.3). Les deux coups publiés n’utilisent pas tous les cas de ce lemme.
+- Nous ne connaissons pas de liste complète de coups.
+- Une recherche limitée n’a trouvé aucun contre-exemple antérieur. Cela ne prouve pas qu’il n’y en a pas.
+
+## Auteurs
+
+Olivier Cedrati et Claude (Anthropic), décembre 2026. La question vient de [homometrie](https://github.com/cedrati/homometrie), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne.
+
+Si vous trouvez une erreur, ouvrez une « issue ». Textes et figures : [CC BY 4.0](LICENSE-TEXT.md). Code : [Apache 2.0](LICENSE).

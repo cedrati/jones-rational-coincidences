@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>The two moves of Lawrence and Rosenstein</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="640" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="23" fill="#1f2a36" text-anchor="middle" font-weight="650" >The two moves of Lawrence and Rosenstein</text>
+<rect x="30.0" y="66.0" width="900.0" height="236.0" rx="12" fill="none" stroke="#d9dee4" stroke-width="1.5" />
+<text x="54.0" y="98.0" font-size="18" fill="#1f2a36" text-anchor="start" font-weight="650" >Move 1: put the pieces in the opposite order (Theorem 7.10)</text>
+<text x="54.0" y="123.0" font-size="15.5" fill="#5b6876" text-anchor="start" font-weight="400" >The pieces A, B, C are not turned over. They must be “pivoting” together. Circles are twists.</text>
+<rect x="191.0" y="146.0" width="150.0" height="46.0" rx="9" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="266.0" y="175.0" font-size="18" fill="#2563a8" text-anchor="middle" font-weight="600" >A</text>
+<path d="M341.0 169.0L405.0 169.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="373.0" cy="169.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="373.0" y="174.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >2</text>
+<rect x="405.0" y="146.0" width="110.0" height="46.0" rx="9" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="460.0" y="175.0" font-size="18" fill="#d4691e" text-anchor="middle" font-weight="600" >B</text>
+<path d="M515.0 169.0L579.0 169.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="547.0" cy="169.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="547.0" y="174.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >5</text>
+<rect x="579.0" y="146.0" width="190.0" height="46.0" rx="9" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="674.0" y="175.0" font-size="18" fill="#2f8557" text-anchor="middle" font-weight="600" >C</text>
+<rect x="191.0" y="236.0" width="190.0" height="46.0" rx="9" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="286.0" y="265.0" font-size="18" fill="#2f8557" text-anchor="middle" font-weight="600" >C</text>
+<path d="M381.0 259.0L445.0 259.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="413.0" cy="259.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="413.0" y="264.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >5</text>
+<rect x="445.0" y="236.0" width="110.0" height="46.0" rx="9" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="500.0" y="265.0" font-size="18" fill="#d4691e" text-anchor="middle" font-weight="600" >B</text>
+<path d="M555.0 259.0L619.0 259.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="587.0" cy="259.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="587.0" y="264.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >2</text>
+<rect x="619.0" y="236.0" width="150.0" height="46.0" rx="9" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="694.0" y="265.0" font-size="18" fill="#2563a8" text-anchor="middle" font-weight="600" >A</text>
+<path d="M179 172C147 190 147 236 177 254" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="30.0" y="322.0" width="900.0" height="236.0" rx="12" fill="none" stroke="#d9dee4" stroke-width="1.5" />
+<text x="54.0" y="354.0" font-size="18" fill="#1f2a36" text-anchor="start" font-weight="650" >Move 2: replace n by n* everywhere, on the spot (Theorem 6.8)</text>
+<text x="54.0" y="379.0" font-size="15.5" fill="#5b6876" text-anchor="start" font-weight="400" >All the blocks are built from one sequence n. The sequence n* is n, reversed, with the signs changed.</text>
+<rect x="131.0" y="402.0" width="190.0" height="46.0" rx="9" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="226.0" y="431.0" font-size="18" fill="#2563a8" text-anchor="middle" font-weight="600" >n , 1 , −n</text>
+<path d="M321.0 425.0L385.0 425.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="353.0" cy="425.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="353.0" y="430.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >2</text>
+<rect x="385.0" y="402.0" width="190.0" height="46.0" rx="9" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="480.0" y="431.0" font-size="18" fill="#2563a8" text-anchor="middle" font-weight="600" >n , 0 , −n</text>
+<path d="M575.0 425.0L639.0 425.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="607.0" cy="425.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="607.0" y="430.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >5</text>
+<rect x="639.0" y="402.0" width="190.0" height="46.0" rx="9" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="734.0" y="431.0" font-size="18" fill="#2563a8" text-anchor="middle" font-weight="600" >n , 3 , −n</text>
+<rect x="131.0" y="492.0" width="190.0" height="46.0" rx="9" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="226.0" y="521.0" font-size="18" fill="#d4691e" text-anchor="middle" font-weight="600" >n* , 1 , −n*</text>
+<path d="M321.0 515.0L385.0 515.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="353.0" cy="515.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="353.0" y="520.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >2</text>
+<rect x="385.0" y="492.0" width="190.0" height="46.0" rx="9" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="480.0" y="521.0" font-size="18" fill="#d4691e" text-anchor="middle" font-weight="600" >n* , 0 , −n*</text>
+<path d="M575.0 515.0L639.0 515.0" fill="none" stroke="#5b6876" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="607.0" cy="515.0" r="13" fill="#ffffff" stroke="#5b6876" stroke-width="1.5"/>
+<text x="607.0" y="520.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >5</text>
+<rect x="639.0" y="492.0" width="190.0" height="46.0" rx="9" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="734.0" y="521.0" font-size="18" fill="#d4691e" text-anchor="middle" font-weight="600" >n* , 3 , −n*</text>
+<path d="M119 428C87 446 87 492 117 510" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<text x="480.0" y="596.0" font-size="16" fill="#1f2a36" text-anchor="middle" font-weight="400" >Both moves keep the Jones polynomial. Conjecture 7.13 says that they explain every case</text>
+<text x="480.0" y="620.0" font-size="16" fill="#1f2a36" text-anchor="middle" font-weight="400" >where two rational knots have the same Jones polynomial.</text></svg>

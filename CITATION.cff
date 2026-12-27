@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Two knots that the two moves do not explain: a counterexample to a conjecture on Jones rational coincidences"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: Cedrati
+    given-names: Olivier
+repository-code: "https://github.com/cedrati/jones-rational-coincidences"
+date-released: 2026-12-27
+keywords:
+  - knot theory
+  - Jones polynomial
+  - rational knots
+  - two-bridge knots
+  - counterexample
+  - Lean 4
+license:
+  - Apache-2.0
+  - CC-BY-4.0
