@@ -57,8 +57,12 @@ python3 programs/check_knots.py      # les deux nœuds et le coup 2 ; il faut sy
 - Nous ne connaissons pas de liste complète de coups.
 - Une recherche limitée n’a trouvé aucun contre-exemple antérieur. Cela ne prouve pas qu’il n’y en a pas.
 
-## Auteurs
+## Citer et réutiliser
 
-Olivier Cedrati et Claude (Anthropic), décembre 2026. La question vient de [homometrie](https://github.com/cedrati/homometrie), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne.
+Par **Olivier Cedrati**, 2026, avec Claude (Anthropic). Voir [`CITATION.cff`](CITATION.cff). Code et preuve Lean : [Apache 2.0](LICENSE). Textes, figures et données : [CC BY 4.0](LICENSE-TEXT.md).
 
-Si vous trouvez une erreur, ouvrez une « issue ». Textes et figures : [CC BY 4.0](LICENSE-TEXT.md). Code : [Apache 2.0](LICENSE).
+La question vient de [homometrie](https://github.com/cedrati/homometrie), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne.
+
+**Une erreur ?** [Ouvrez une « issue »](https://github.com/cedrati/jones-rational-coincidences/issues), en français ou en anglais.
+
+**Contact :** Olivier Cedrati, [olivier@cedrati.fr](mailto:olivier@cedrati.fr)

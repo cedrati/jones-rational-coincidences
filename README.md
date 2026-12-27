@@ -57,8 +57,14 @@ python3 programs/check_knots.py      # the two knots, and move 2; needs sympy
 - We do not know a complete list of moves.
 - We found no earlier counterexample in a limited search. This is not a proof that there is none.
 
-## Authors
+## Cite and reuse
 
-Olivier Cedrati and Claude (Anthropic), December 2026. The question came from [homometrie](https://github.com/cedrati/homometrie), a study of different sets with the same distances: the same kind of question, for points on a line.
+**Keywords:** knot theory · Jones polynomial · rational knots · two-bridge knots · continued fractions · modular group · counterexample · Lean 4 · Mathlib · formal verification · AI-assisted research
 
-If you find a mistake, please open an issue. Text and figures: [CC BY 4.0](LICENSE-TEXT.md). Code: [Apache 2.0](LICENSE).
+By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITATION.cff). Code and Lean proof: [Apache 2.0](LICENSE). Text, figures and data: [CC BY 4.0](LICENSE-TEXT.md).
+
+The question came from [homometrie](https://github.com/cedrati/homometrie), a study of different sets with the same distances: the same kind of question, for points on a line.
+
+**Found a mistake?** Please [open an issue](https://github.com/cedrati/jones-rational-coincidences/issues), in English or French.
+
+**Contact:** Olivier Cedrati, [olivier@cedrati.fr](mailto:olivier@cedrati.fr)
