@@ -1,9 +1,10 @@
 import Lake
 open Lake DSL
 
-package parity where
+package obstruction where
 
 require mathlib from git "https://github.com/leanprover-community/mathlib4" @ "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
 
 @[default_target]
-lean_lib Parity
+lean_lib Obstruction where
+  roots := #[`Parity, `Obstruction, `Orientations, `Criterion, `Pair943, `Counterexample, `Paper]

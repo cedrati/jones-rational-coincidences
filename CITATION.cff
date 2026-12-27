@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/cedrati/jones-rational-coincidences"
 date-released: 2026-12-27
 keywords:
+  - formal verification
   - knot theory
   - Jones polynomial
   - rational knots

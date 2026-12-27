@@ -1,19 +1,52 @@
-# The parity argument in Lean
+# The counterexample, checked by Lean
 
-[`Parity.lean`](Parity.lean) checks step 3 of the [proof](../PROOF.md). It uses Lean 4.37.0 and Mathlib. No `sorry`, no `native_decide`, no added axiom ([output](Parity.log)).
+Lean 4.37.0 and Mathlib. No `sorry`, no `native_decide`, no added axiom. The output of the compilation, with `#print axioms`, is in [`compilation.log`](compilation.log).
 
-| Theorem | In words |
+## The statement
+
+[`Counterexample.lean`](Counterexample.lean), theorem `counterexample`:
+
+1. the sequence [6, 2, 6, 3, 2, 4] presents the knot 943/173, and [5, 6, 2, 2, 4, 4] presents 943/196;
+2. they have the same polynomial `J`;
+3. no sequence presents both knots: they are different;
+4. **no chain of moves** of Theorems 7.10 and 6.8 leads from one knot to the other, in both directions, with chains and sequences of any length.
+
+No list of knots is assumed. Lean proves that every sequence of the chain still presents 943/173.
+
+## The idea
+
+- **A constraint.** A move keeps the trace of a matrix. This gives an equation modulo 943 with only four solutions: our two knots, each written in two ways.
+- **A counter.** Each knot walks on a graph where **one edge is marked**. Count $+1$ when the walk takes it in one direction, $-1$ in the other. No move can change this count.
+- **Two different counts**, in the two orientations that must be examined:
+
+| Orientation | Size of the graph | Count for 943/173 | Count for 943/196 |
+| --- | --- | --- | --- |
+| $t=-1/41$ | 1,722 | 0 | 1 |
+| $t=-2/23$ | 552 | 1 | −1 |
+
+## The files
+
+| File | Content |
 | --- | --- |
-| `depends_only_on_matrix` | In a group where $s^{2} = (st)^{3} = 1$, two words with the same integer matrix, up to sign, have the same value |
-| `fix_of_dvd` | If the lower left entry of the matrix is a multiple of $\ell$, the word is a closed walk from the home |
-| `same_pieces` | The same closed walks, in the opposite order, have the same parity |
-| `fractions`, `inverses` | The four words present 943/173, 943/278, 943/196 and 943/255 |
-| `no_pivot_23`, `no_pivot_41` | If the numerators of all the pieces are multiples of 23 (or all of 41), the opposite order never leads from the first knot to the second. The number of pieces and their size are free |
+| [`Obstruction.lean`](Obstruction.lean) | The two moves on sequences, and Theorem 5 of [note B](../twins/CONJECTURE.md) |
+| [`Orientations.lean`](Orientations.lean) | The four orientations, and the version for smaller groups |
+| [`Criterion.lean`](Criterion.lean) | A weight on a graph gives an invariant; chains of moves |
+| [`Pair943.lean`](Pair943.lean) | The two counts, and `no_chain_943` |
+| [`Counterexample.lean`](Counterexample.lean) | The final statement, and two examples of the paper found again: Example 6.6 (move 1), and the first coincidence of its list, 49/22 and 49/36, up to mirror image (move 2) |
+| [`Paper.lean`](Paper.lean) | The link with the formulas of the paper: `J` is exactly the matrix expression of Theorem 4.2, and the condition on the pieces is exactly Definition 7.7 |
+| [`Parity.lean`](Parity.lean) | The first proof, by a parity, for move 1 only. `Orientations.lean` still uses one of its theorems |
 
-**What Lean does not check:** steps 1, 2 and 4. In particular, the reason why the numerators must be multiples of 23, or all of 41, is a written proof (step 2).
+## What Lean does not say
 
-To run it, in a project with Mathlib at the version given in [`lakefile.lean`](lakefile.lean):
+- That the matrix expression of Theorem 4.2 of the paper is the Jones polynomial of the knot, up to a unit. This is their theorem.
+- When two fractions give the same knot. This is Schubert's theorem (Theorem 4.1 of the paper).
+- That the type `Move` is a faithful reading of Theorems 7.10 and 6.8. Please check it: it is short, in `Criterion.lean`.
+- Anything about the journal version of the paper, or the thesis, which we have not read.
+
+## To run it
+
+In a project with Mathlib at the version given in [`lakefile.lean`](lakefile.lean):
 
 ```bash
-cd lean && lake exe cache get && lake env lean Parity.lean
+cd lean && lake exe cache get && lake build
 ```

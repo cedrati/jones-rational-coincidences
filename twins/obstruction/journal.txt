@@ -1,0 +1,17 @@
+results.txt reproduced, 32793 lines
+32793 pairs, blocked: 1015
+below 900 : groups 223 , not connected 0
+900 to 4999 : groups 3703 , not connected 77
+5000 to 19999 : groups 28046 , not connected 851
+constructions with a flip BLOCKED : 1014
+constructions with a flip not blocked : 4373
+constructions without flip not blocked : 27405
+the 928 groups agree with the reference file
+20000 moves of type 1, 20000 of type 2
+40000 true moves tested, none blocked
+150 cases ( 75 same, 75 different ), agreement: 150
+943 173 196 classes, nonzero weights, sum for g, sum for h reversed: (1722, 2, 1, 0) (552, 2, 1, 2)
+1075 232 318 classes, nonzero weights, sum for g, sum for h reversed: (750, 2, 1, 0) (1892, 2, 1, 0)
+1271 236 359 classes, nonzero weights, sum for g, sum for h reversed: (992, 2, 1, 0) (1722, 2, 1, 0)
+82 blocked pairs: an explicit weight was built and checked in both orientations
+ALL CHECKS PASSED

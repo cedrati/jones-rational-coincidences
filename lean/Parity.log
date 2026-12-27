@@ -1,4 +1,0 @@
-'Parity.depends_only_on_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Parity.no_pivot_23' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Parity.no_pivot_41' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Parity.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]

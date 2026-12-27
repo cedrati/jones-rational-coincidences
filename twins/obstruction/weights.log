@@ -1,0 +1,5 @@
+943 173 196 classes, nonzero weights, sum for g, sum for h reversed: (1722, 2, 1, 0) (552, 2, 1, 2)
+1075 232 318 classes, nonzero weights, sum for g, sum for h reversed: (750, 2, 1, 0) (1892, 2, 1, 0)
+1271 236 359 classes, nonzero weights, sum for g, sum for h reversed: (992, 2, 1, 0) (1722, 2, 1, 0)
+1015 blocked pairs: an explicit weight was built and checked in both orientations
+rc 0

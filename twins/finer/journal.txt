@@ -1,0 +1,70 @@
+== regular point l = 17, u0 = 3
+the 37 new pairs are blocked
+blocked pairs 1052 ; groups not connected 965 {'below 5000': 80, '5000 and above': 885}
+same list of groups as the reference (computed at another point)
+== first point l = 13, u0 = 2 (degenerate, valid by the new proof): pairs below 5000 and true moves
+4034 lines reproduced
+pairs blocked: 1052  of which not by the first test: 37
+below 900 : groups 223 , not connected 0
+900 to 4999 : groups 3703 , not connected 80
+5000 to 19999 : groups 28046 , not connected 885
+constructions with a flip BLOCKED : 1051
+constructions with a flip not blocked : 4336
+constructions without flip not blocked : 27405
+20000 moves of type 1, 20000 of type 2
+40000 true moves tested, none blocked
+41 cases {'different': 21, 'same': 20} agreement 41
+no torsion in 19 groups
+Not run here: python3 check37.py new37_results.txt constructions.txt.gz  (second program at the regular point, about 12 minutes)
+ALL CHECKS PASSED
+exit code 0
+$ python3 check37.py new37_results.txt constructions.txt.gz
+2295 472 727 264384 different expected different psi failures 0 
+3051 473 812 264384 different expected different psi failures 0 
+4185 718 1183 264384 different expected different psi failures 0 
+5319 914 1505 264384 different expected different psi failures 0 
+6021 913 1582 264384 different expected different psi failures 0 
+7155 1039 1834 264384 different expected different psi failures 0 
+7155 1228 2023 264384 different expected different psi failures 0 
+8289 1424 2345 264384 different expected different psi failures 0 
+9747 1478 2561 264384 different expected different psi failures 0 
+9909 1534 2635 264384 different expected different psi failures 0 
+10179 2102 3233 264384 different expected different psi failures 0 
+10179 2113 3244 264384 different expected different psi failures 0 
+10665 1546 2731 264384 different expected different psi failures 0 
+11097 1720 2953 264384 different expected different psi failures 0 
+11367 2344 3607 264384 different expected different psi failures 0 
+11367 2360 3623 264384 different expected different psi failures 0 
+13581 2804 4313 264384 different expected different psi failures 0 
+13959 2027 3578 264384 different expected different psi failures 0 
+14013 2125 3682 264384 different expected different psi failures 0 
+14121 2126 3695 264384 different expected different psi failures 0 
+14391 2111 3710 264384 different expected different psi failures 0 
+14391 2230 3829 264384 different expected different psi failures 0 
+14769 3046 4687 264384 different expected different psi failures 0 
+14823 3077 4724 264384 different expected different psi failures 0 
+15039 2194 3865 264384 different expected different psi failures 0 
+16227 2425 4228 264384 different expected different psi failures 0 
+16335 2797 4612 264384 different expected different psi failures 0 
+16605 2411 4256 264384 different expected different psi failures 0 
+16659 2860 4711 264384 different expected different psi failures 0 
+17793 3056 5033 264384 different expected different psi failures 0 
+18171 6313 8332 264384 different expected different psi failures 0 
+18333 2675 4712 264384 different expected different psi failures 0 
+18495 2866 4921 264384 different expected different psi failures 0 
+19035 3952 6067 264384 different expected different psi failures 0 
+19629 3370 5551 264384 different expected different psi failures 0 
+19683 4049 6236 264384 different expected different psi failures 0 
+19791 3064 5263 264384 different expected different psi failures 0 
+3699 677 1499 264384 same control psi failures 0 
+1107 209 455 264384 same control psi failures 0 
+3537 668 1454 264384 same control psi failures 0 
+2187 404 890 264384 same control psi failures 0 
+729 134 296 264384 same control psi failures 0 
+513 97 211 264384 same control psi failures 0 
+1539 287 629 264384 same control psi failures 0 
+3753 709 1543 264384 same control psi failures 0 
+3483 640 1414 264384 same control psi failures 0 
+2835 521 1151 264384 same control psi failures 0 
+47 cases, agreement 47 , psi failures 0
+rc 0

@@ -1,0 +1,52 @@
+Lean: Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Sun Dec 27 22:44:47 CET 2026
+== lean Parity.lean
+'Parity.depends_only_on_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.no_pivot_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.no_pivot_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+== lean Obstruction.lean
+'Obstruction.same_class_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.same_class_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.move1_jones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.move2_jones' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+== lean Orientations.lean
+'Obstruction.rep_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.move1_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.move2_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.orientations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Linked.sameClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Linked.sameSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+== lean Criterion.lean
+'Obstruction.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Move.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.weight_eq_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+== lean Pair943.lean
+'Obstruction.not_joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.no_chain_943' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.both_knots' does not depend on any axioms
+exit code 0
+== lean Counterexample.lean
+'Obstruction.same_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.example_6_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.example_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+== lean Paper.lean
+'Obstruction.paper_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0
+ff31ffc4c9f01c694b7a2942e709a10e397d10331a4cec7c297e1f9e6734a62b  Parity.lean
+798fcf62c5baf726438484c7188aa09ee71e189cc22cfe7e55541f86b8426a3b  Obstruction.lean
+2ebb937a9a218bdf87157a92c8d35c8660855853f75d8dcb8024d5d9d97fb1d8  Orientations.lean
+19349e72fe565080acf0f06a7845796a79e417304034cafe00e42852233e5c41  Criterion.lean
+40a5356235789cc5879e9089e4324741bc336879b5d4c1ab88042a51a328ca2d  Pair943.lean
+91035fa03c1ec2e2418ce164d562a4da18ae1371e19c21fa8535dfc3fcbb4af3  Counterexample.lean
+0fe668abc8935f1ce13894150ae9e35c609065ed95eb7fcd35d9d70997d5c95f  Paper.lean

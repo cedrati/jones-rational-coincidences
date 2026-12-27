@@ -9,9 +9,11 @@
 | | |
 | --- | --- |
 | **Résultat** | Un contre-exemple à la conjecture 7.13 de [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (arXiv, version 1) |
-| **Preuve** | [Écrite pas à pas](PROOF.md) (en anglais), avec des programmes exacts. Une étape est vérifiée par [Lean](lean/README.md) |
+| **Preuve** | [**Vérifiée par Lean**](lean/README.md), contre les deux coups et pour des chaînes de toute longueur. Aussi [écrite pas à pas](PROOF.md) (en anglais) |
+| **Pas un cas isolé** | En dessous de 5 000, [80 groupes de nœuds](twins/FINER.fr.md) échappent aux deux coups (un calcul, appuyé sur des théorèmes vérifiés par Lean) |
 | **Relectures** | Par des IA seulement : [qui a vérifié quoi](REVIEWS.md). **Aucun humain ne l’a encore relue** |
-| **Pas vérifié** | La version parue dans la revue, et la thèse que l’article cite, pourraient énoncer la conjecture autrement |
+| **Pas vérifié par Lean** | Deux théorèmes que nous citons : la formule de l’article pour le polynôme de Jones, et le théorème de Schubert |
+| **Pas lu** | La version parue dans la revue, et la thèse que l’article cite, pourraient énoncer la conjecture autrement |
 
 ## La question
 
@@ -33,7 +35,9 @@ L’idée centrale est un jeu que l’on peut faire à la main. On écrit chaque
 
 <p align="center"><img src="figures/parity_fr.svg" alt="Les trajets des deux nœuds sur 23 positions. Le premier utilise une fois un pas marqué, le second deux fois" width="860"></p>
 
-Si le coup 1 reliait les deux nœuds, les deux listes seraient faites des mêmes morceaux, dans des ordres opposés, et chaque morceau serait un trajet fermé. Les deux comptes seraient alors tous les deux pairs, ou tous les deux impairs. Ce n’est pas le cas. La [preuve](PROOF.md) explique chaque mot de cet argument.
+C’est l’argument de la [preuve écrite](PROOF.md), pour le coup 1. La preuve Lean utilise un compte semblable, sur deux graphes plus grands, qu’aucun des deux coups ne peut changer.
+
+Si le coup 1 reliait les deux nœuds, les deux listes seraient faites des mêmes morceaux, dans des ordres opposés, et chaque morceau serait un trajet fermé. Les deux comptes seraient alors tous les deux pairs, ou tous les deux impairs. Ce n’est pas le cas. La [preuve](PROOF.md) explique chaque mot de cet argument, et exclut le coup 2 autrement.
 
 ## À vérifier soi-même
 
@@ -46,17 +50,18 @@ python3 programs/check_knots.py      # les deux nœuds et le coup 2 ; il faut sy
 | --- | --- |
 | [`PROOF.md`](PROOF.md) | La preuve, en quatre étapes |
 | [`programs/`](programs/README.md) | Les vérifications exactes et leurs résultats |
-| [`lean/`](lean/README.md) | L’argument de parité, vérifié par Lean, pour des morceaux de toute taille |
-| [`twins/`](twins/README.md) | Un théorème et une conjecture sur ce qui pourrait remplacer les deux coups |
+| [`lean/`](lean/README.md) | Le contre-exemple entier, vérifié par Lean |
+| [`twins/`](twins/README.md) | Cinq notes : ce qui pourrait remplacer les deux coups, et quels nœuds leur échappent |
 | [`census/`](census/README.md) | Toutes les coïncidences jusqu’au déterminant 20 000 (un calcul, pas une preuve) |
 | [`REVIEWS.md`](REVIEWS.md) | Ce qui a été vérifié, par qui, et ce qui a été corrigé |
 
 ## Par quoi remplacer les deux coups ?
 
-Nous avons continué, et écrit deux notes. Leur statut est différent.
+Nous avons continué, et écrit [cinq notes](twins/README.md). Leur statut est différent. L’essentiel :
 
 - **Un théorème.** Si les nœuds $p/q$ et $p/q'$ ont le même polynôme de Jones, alors $p$ divise $(q'-q)(qq'-1)$. Donc, quand $p$ est premier, deux nœuds rationnels différents n’ont jamais le même polynôme. [Lire la note A](twins/THEOREM.fr.md). Nous n’affirmons pas qu’il est nouveau.
 - **Une conjecture.** Tous les cas viendraient d’une seule brique (un morceau et le même lu à l’envers) et de deux gestes : *assembler* deux morceaux, et *retourner* l’un des deux nœuds. Cela marche pour 32 792 paires sur 32 793 en dessous de 20 000. Une paire est ouverte : 13671/2180 et 13671/3575. [Lire la note B](twins/CONJECTURE.fr.md).
+- **Combien de cas échappent ?** Le même genre d’obstruction se calcule pour chaque paire. En dessous de 5 000, il y a 3 926 groupes de nœuds de même polynôme. Les deux coups en expliquent 3 846, et 80 échappent. En dessous de 20 000, au moins 965 échappent. [Lire la note C](twins/OBSTRUCTION.fr.md) et [la note E](twins/FINER.fr.md).
 
 ## Ce que cela ne dit pas
 

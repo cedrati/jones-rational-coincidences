@@ -27,9 +27,19 @@ These are [note A (theorem)](twins/THEOREM.md) and [note B (conjecture)](twins/C
 
 ChatGPT did not check all the 32,792 constructions, and did not read the final version of the notes.
 
+## The obstruction (notes C, D, E) and the Lean proof
+
+| When | Who | What | Result |
+| --- | --- | --- | --- |
+| 27 Dec. 2026 | ChatGPT | First version of note C | **The program did not reproduce its own log: true.** The log mixed two versions of the program. All was computed again with one program: same 928 groups. It also asked for complete proofs for move 2 and for the elliptic points. Done |
+| 27 Dec. 2026 | ChatGPT | Second version of note C | Proposed the general criterion, and asked if torsion is lost. Answer: there is none ([note D](twins/TORSION.md)). This question led to the finer test of [note E](twins/FINER.md) |
+| 27 Dec. 2026 | ChatGPT | Note E | **Found a gap in the proof, at the point that we used.** The property that we claimed there is even false. New proof, checked by Lean, and the 37 pairs computed again at a regular point: same result |
+| 27 Dec. 2026 | Lean 4 | The two moves, the four orientations, the criterion, chains of moves, and the counterexample 943 | Checked: see [`lean/`](lean/README.md) |
+| 27 Dec. 2026 | ChatGPT | The Lean statements, compared with the paper | The type `Move` covers the two theorems, and `IsKnot` is Schubert's condition. It did not run Lean. It asked for two lemmas that link the file to the formulas of the paper. Done, in `Paper.lean`; it has not read them yet |
+
 ## Still to do
 
 - A review by a specialist of knots.
 - A comparison with the journal version (J. Knot Theory Ramifications 34, 2025, article 2340015) and with the thesis of O. Rosenstein (Hebrew University of Jerusalem, 2021). We read only version 1 on arXiv.
 - A real search of the literature. Ours was limited.
-- Steps 1, 2 and 4 in Lean, and the two notes on twins.
+- The census in Lean, and the computation for the groups other than 943.

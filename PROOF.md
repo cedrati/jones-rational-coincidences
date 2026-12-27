@@ -3,6 +3,8 @@
 *Olivier Cedrati and Claude (Anthropic). 27 December 2026.*
 *Status: written proof with exact computer checks. The parity argument of step 3 is checked by Lean. Reviewed by AI only ([details](REVIEWS.md)).*
 
+*This is the first proof. A second proof, against both moves at the same time, is [completely checked by Lean](lean/README.md).*
+
 > **Theorem.** The rational knots $K_{943/173}$ and $K_{943/196}$ are different, also up to mirror image. They have the same Jones polynomial. No sequence of moves of Theorems 7.10 and 6.8 of [Lawrence and Rosenstein](https://arxiv.org/abs/2105.13897) leads from one to the other. So Conjecture 7.13 of that paper is false.
 
 We use the numbering of version 1 on arXiv. The two templates act on a whole sequence that presents the knot: this is how we read the conjecture.

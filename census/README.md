@@ -10,7 +10,7 @@
 
 **Data.** `coincidences.txt.gz`: one group per line, `p q1 q2 ...`. A sign $-$ before $q$ means that the mirror image must be taken.
 
-**Do the two moves explain them?** Below 900, yes: our search finds moves for the 223 groups, as the authors say. From 900 to 4,999, a longer search explains 3,623 groups. The other 80 are in [`not_explained_5000.txt`](not_explained_5000.txt). **Only one of them, 943, is proved to escape.** For the others, a larger search could still find a move.
+**Do the two moves explain them?** Below 900, yes: our search finds moves for the 223 groups, as the authors say. From 900 to 4,999, a longer search explains 3,623 groups. The other 80 are in [`not_explained_5000.txt`](not_explained_5000.txt). **All of them escape**: 943 by a proof checked by Lean, the 79 others by a computation on top of theorems checked by Lean ([note C](../twins/OBSTRUCTION.md), [note E](../twins/FINER.md)).
 
 **Programs.** `census.c` lists the candidates, and `same_jones.cpp` keeps the true coincidences. `census2.cpp` is a second census, written separately with another formula and another prime: it finds the same 32,793 pairs. The exact rules, and why no pair can be missed if the programs are correct, are in [note B](../twins/CONJECTURE.md#4-the-census-exact-rules).
 
