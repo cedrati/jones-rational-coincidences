@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>La preuve, étape par étape</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="470" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="23" fill="#1f2a36" text-anchor="middle" font-weight="650" >La preuve, étape par étape</text>
+<rect x="40.0" y="76.0" width="260.0" height="84.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="170.0" y="112.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >Même polynôme</text>
+<text x="170.0" y="136.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >pour a/p et b/p</text>
+<rect x="350.0" y="76.0" width="260.0" height="84.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="480.0" y="112.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >Même pente</text>
+<text x="480.0" y="136.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >en q = 1</text>
+<path d="M300.0 118.0L342.0 118.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="660.0" y="76.0" width="260.0" height="84.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="790.0" y="112.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >Même reste</text>
+<text x="790.0" y="136.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >1/a − a = 1/b − b, modulo p</text>
+<path d="M610.0 118.0L652.0 118.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M790 160V184H480V204" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="250.0" y="210.0" width="460.0" height="84.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="480.0" y="246.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >p divise (a − b) × (ab + 1)</text>
+<text x="480.0" y="270.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >p est premier : il divise l’un des deux facteurs</text>
+<path d="M480 294V318H250V340" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M480 294V318H710V340" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="50.0" y="346.0" width="400.0" height="84.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="250.0" y="382.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >p divise a − b</text>
+<text x="250.0" y="406.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >les fractions diffèrent d’un nombre entier</text>
+<rect x="510.0" y="346.0" width="400.0" height="84.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="710.0" y="382.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >p divise ab + 1</text>
+<text x="710.0" y="406.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >le cas déjà connu</text></svg>

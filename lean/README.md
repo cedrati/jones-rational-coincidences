@@ -1,4 +1,8 @@
-# The counterexample, checked by Lean
+# What Lean checks
+
+Two results: the counterexample 943 (first part), and [the denominators of q-deformed fractions](#the-denominators-of-q-deformed-fractions) (last part).
+
+# The counterexample
 
 Lean 4.37.0 and Mathlib. No `sorry`, no `native_decide`, no added axiom. The output of the compilation, with `#print axioms`, is in [`compilation.log`](compilation.log).
 
@@ -42,6 +46,17 @@ No list of knots is assumed. Lean proves that every sequence of the chain still 
 - When two fractions give the same knot. This is Schubert's theorem (Theorem 4.1 of the paper).
 - That the type `Move` is a faithful reading of Theorems 7.10 and 6.8. Please check it: it is short, in `Criterion.lean`.
 - Anything about the journal version of the paper, or the thesis, which we have not read.
+
+## The denominators of q-deformed fractions
+
+This is [another result](../denominators/README.md), independent of the counterexample.
+
+| File | Content |
+| --- | --- |
+| [`Arithmetic.lean`](Arithmetic.lean) | The matrices, the slope at $q=1$ and the divisibility |
+| [`Published.lean`](Published.lean) | The definition printed in arXiv:2403.08446, the proof that it gives exactly one polynomial for each rational, and the theorems `general`, `conjecture_1_2` and `prime_power` |
+
+Same axioms, no `sorry`. The output, the versions and the SHA-256 of the files are in [`compilation_denominators.log`](compilation_denominators.log). Lean does not say that `hj`, `Mneg`, `col` and `IsDen` are a faithful reading of the paper: please compare them. The "if" part of the conjecture is not in these files.
 
 ## To run it
 

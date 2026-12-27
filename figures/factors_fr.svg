@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>Pourquoi un nombre premier n’a pas de jumeaux</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="560" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="23" fill="#1f2a36" text-anchor="middle" font-weight="650" >Pourquoi un nombre premier n’a pas de jumeaux</text>
+<text x="480.0" y="72.0" font-size="17" fill="#5b6876" text-anchor="middle" font-weight="400" >Si p/q et p/q′ ont le même polynôme de Jones, p divise (q′ − q) × (qq′ − 1).</text>
+<text x="50.0" y="122.0" font-size="18" fill="#1f2a36" text-anchor="start" font-weight="650" >Un nombre premier est un seul bloc : il va dans une seule boîte</text>
+<rect x="80.0" y="160.0" width="120.0" height="56.0" rx="8" fill="#2563a8" stroke="#2563a8" stroke-width="1.5" />
+<text x="140.0" y="196.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700" >23</text>
+<path d="M200.0 180.0L336.0 166.0" fill="none" stroke="#2563a8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2563a8)"/>
+<path d="M200.0 196.0L336.0 238.0" fill="none" stroke="#2563a8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2563a8)" stroke-dasharray="7 7"/>
+<text x="262.0" y="252.0" font-size="16" fill="#5b6876" text-anchor="middle" font-weight="400" font-style="italic">ou</text>
+<rect x="342.0" y="138.0" width="270.0" height="52.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="477.0" y="170.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >q′ − q</text>
+<rect x="342.0" y="212.0" width="270.0" height="52.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="477.0" y="244.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >q × q′ − 1</text>
+<path d="M612.0 164.0L664.0 190.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M612.0 238.0L664.0 212.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="670.0" y="160.0" width="240.0" height="82.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="790.0" y="195.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >Même nœud</text>
+<text x="790.0" y="219.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >dans les deux cas</text>
+<path d="M50.0 292.0L910.0 292.0" fill="none" stroke="#d9dee4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="50.0" y="330.0" font-size="18" fill="#1f2a36" text-anchor="start" font-weight="650" >943 = 23 × 41 : deux blocs, et chacun peut aller dans sa boîte</text>
+<rect x="80.0" y="352.0" width="120.0" height="56.0" rx="8" fill="#2563a8" stroke="#2563a8" stroke-width="1.5" />
+<text x="140.0" y="388.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700" >23</text>
+<rect x="80.0" y="426.0" width="120.0" height="56.0" rx="8" fill="#d4691e" stroke="#d4691e" stroke-width="1.5" />
+<text x="140.0" y="462.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700" >41</text>
+<path d="M200.0 380.0L336.0 380.0" fill="none" stroke="#2563a8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2563a8)"/>
+<path d="M200.0 454.0L336.0 454.0" fill="none" stroke="#d4691e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ad4691e)"/>
+<rect x="342.0" y="348.0" width="270.0" height="64.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="477.0" y="374.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >q′ − q</text>
+<text x="477.0" y="398.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >196 − 173 = 23</text>
+<rect x="342.0" y="422.0" width="270.0" height="64.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="477.0" y="448.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >q × q′ − 1</text>
+<text x="477.0" y="472.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >173 × 196 − 1 = 41 × 827</text>
+<path d="M612.0 380.0L664.0 406.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M612.0 454.0L664.0 428.0" fill="none" stroke="#5b6876" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<rect x="670.0" y="376.0" width="240.0" height="82.0" rx="10" fill="#f8e3e1" stroke="#b3372f" stroke-width="2" />
+<text x="790.0" y="411.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="650" >Deux nœuds différents</text>
+<text x="790.0" y="435.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="400" >sont possibles</text>
+<text x="480.0" y="532.0" font-size="16.5" fill="#5b6876" text-anchor="middle" font-weight="400" >Possibles, pas certains : la règle donne des candidats. Pour 943, les deux nœuds existent bien.</text></svg>

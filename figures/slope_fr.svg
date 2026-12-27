@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>La pente se souvient de la fraction : l’exemple de 2/7</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="500" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="23" fill="#1f2a36" text-anchor="middle" font-weight="650" >La pente se souvient de la fraction : l’exemple de 2/7</text>
+<path d="M80.0 430.0L470.0 430.0" fill="none" stroke="#5b6876" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M80.0 430.0L80.0 84.0" fill="none" stroke="#5b6876" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<text x="476.0" y="452.0" font-size="17" fill="#5b6876" text-anchor="middle" font-weight="400" font-style="italic">q</text>
+<text x="96.0" y="92.0" font-size="17" fill="#5b6876" text-anchor="start" font-weight="400" font-style="italic">S(q)</text>
+<path d="M380.0 430.0L380.0 248.0" fill="none" stroke="#d9dee4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M80.0 248.0L380.0 248.0" fill="none" stroke="#d9dee4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="380.0" y="452.0" font-size="17" fill="#1f2a36" text-anchor="middle" font-weight="400" >1</text>
+<text x="66.0" y="254.0" font-size="17" fill="#1f2a36" text-anchor="end" font-weight="400" >7</text>
+<text x="66.0" y="410.0" font-size="17" fill="#1f2a36" text-anchor="end" font-weight="400" >1</text>
+<path d="M80.0 404.0L86.0 403.5L92.0 402.9L98.0 402.2L104.0 401.6L110.0 400.8L116.0 400.0L122.0 399.2L128.0 398.3L134.0 397.3L140.0 396.3L146.0 395.1L152.0 394.0L158.0 392.7L164.0 391.3L170.0 389.9L176.0 388.4L182.0 386.8L188.0 385.0L194.0 383.2L200.0 381.3L206.0 379.2L212.0 377.1L218.0 374.8L224.0 372.4L230.0 369.9L236.0 367.2L242.0 364.4L248.0 361.4L254.0 358.3L260.0 355.1L266.0 351.7L272.0 348.1L278.0 344.3L284.0 340.4L290.0 336.2L296.0 331.9L302.0 327.4L308.0 322.7L314.0 317.8L320.0 312.6L326.0 307.3L332.0 301.7L338.0 295.9L344.0 289.8L350.0 283.5L356.0 276.9L362.0 270.1L368.0 263.0L374.0 255.7L380.0 248.0L386.0 240.1L392.0 231.8L398.0 223.3L404.0 214.4L410.0 205.2L416.0 195.7L422.0 185.8L428.0 175.6L434.0 165.1L440.0 154.2" fill="none" stroke="#2563a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M266.0 396.2L470.0 131.0" fill="none" stroke="#d4691e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="380.0" cy="248.0" r="7" fill="#1f2a36"/>
+<text x="338.0" y="190.8" font-size="17" fill="#d4691e" text-anchor="end" font-weight="650" >pente 15</text>
+<rect x="510.0" y="104.0" width="410.0" height="82.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="528.0" y="137.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="650" >Le polynôme de 2/7</text>
+<text x="528.0" y="164.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="400" >S(q) = 1 + q + 2q² + 2q³ + q⁴</text>
+<rect x="510.0" y="198.0" width="410.0" height="82.0" rx="10" fill="#eef1f4" stroke="#5b6876" stroke-width="2" />
+<text x="528.0" y="231.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="650" >Sa hauteur en q = 1</text>
+<text x="528.0" y="258.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="400" >1 + 1 + 2 + 2 + 1 = 7, le dénominateur</text>
+<rect x="510.0" y="292.0" width="410.0" height="82.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<text x="528.0" y="325.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="650" >Deux fois sa pente en q = 1</text>
+<text x="528.0" y="352.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="400" >2 × 15 = 30, et 30 = 4 × 7 + 2 : reste 2</text>
+<rect x="510.0" y="386.0" width="410.0" height="82.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="2" />
+<text x="528.0" y="419.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="650" >Le même reste, à partir de 2 seul</text>
+<text x="528.0" y="446.0" font-size="17" fill="#1f2a36" text-anchor="start" font-weight="400" >2 × 4 = 7 + 1, donc 1/2 vaut 4, et 4 − 2 = 2</text></svg>

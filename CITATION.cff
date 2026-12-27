@@ -14,6 +14,7 @@ keywords:
   - rational knots
   - two-bridge knots
   - counterexample
+  - q-deformed rationals
   - Lean 4
 license:
   - Apache-2.0

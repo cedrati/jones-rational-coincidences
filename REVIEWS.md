@@ -37,9 +37,20 @@ ChatGPT did not check all the 32,792 constructions, and did not read the final v
 | 27 Dec. 2026 | Lean 4 | The two moves, the four orientations, the criterion, chains of moves, and the counterexample 943 | Checked: see [`lean/`](lean/README.md) |
 | 27 Dec. 2026 | ChatGPT | The Lean statements, compared with the paper | The type `Move` covers the two theorems, and `IsKnot` is Schubert's condition. It did not run Lean. It asked for two lemmas that link the file to the formulas of the paper. Done, in `Paper.lean`; it has not read them yet |
 
+## The note on denominators
+
+This is [the note on q-deformed fractions](denominators/README.md).
+
+| When | Who | What | Result |
+| --- | --- | --- | --- |
+| 27 Dec. 2026 | ChatGPT, first audit | The proof and `Arithmetic.lean` | The proof is confirmed. **Objection:** the file allowed a first digit 1, which the published definition does not. Asked for a link in Lean with this definition. Done, in `Published.lean` |
+| 27 Dec. 2026 | ChatGPT, second audit | `Published.lean` | No error found by reading. It could not run Lean, and asked for a complete log and a search of the literature. Done |
+| 27 Dec. 2026 | Lean 4 | The two files, from an empty folder | Checked: see [`the log`](lean/compilation_denominators.log) |
+
 ## Still to do
 
 - A review by a specialist of knots.
 - A comparison with the journal version (J. Knot Theory Ramifications 34, 2025, article 2340015) and with the thesis of O. Rosenstein (Hebrew University of Jerusalem, 2021). We read only version 1 on arXiv.
 - A real search of the literature. Ours was limited.
+- A review of the note on denominators by a specialist of q-deformed fractions, and by the authors of the conjecture.
 - The census in Lean, and the computation for the groups other than 943.

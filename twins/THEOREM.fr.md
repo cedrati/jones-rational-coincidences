@@ -70,7 +70,11 @@ Soient $g,h$ les matrices de p/q et p/q′, avec $J(h)=\pm u^kJ(g)$.
 
 Jabuka, Robins et Wang (*When are two Dedekind sums equal?*, arXiv:1103.0370) démontrent la même divisibilité quand deux sommes de Dedekind sont égales. **La divisibilité arithmétique est donc déjà publiée.** Une formule de Mullins relie ces objets au polynôme de Jones, mais elle fait aussi intervenir la signature du nœud, que ce polynôme ne détermine pas en général. Nous n'avons pas vérifié ce chemin.
 
-Nous présentons le théorème 1 comme une démonstration directe pour les polynômes de Jones, sans affirmer qu'il est nouveau. Le corollaire 4 demande lui aussi une recherche bibliographique.
+Nous présentons le théorème 1 comme une démonstration directe pour les polynômes de Jones, sans affirmer qu'il est nouveau.
+
+**Le corollaire 4 était déjà connu.** X. Ren et K. Yanagawa ([*Transposes in the q-deformed modular group and their applications to q-deformed rational numbers*](https://arxiv.org/abs/2502.02974), 2025, théorème 4.12) démontrent que le polynôme de Jones de p/q est symétrique exactement quand $q^2\equiv-1$ modulo $p$. D'après le théorème de Schubert, c'est la condition pour que le nœud soit égal à son image miroir. Nous avons trouvé leur article après avoir écrit cette note.
+
+Les dénominateurs des fractions quantiques suivent une règle semblable : voir [la note sur les dénominateurs](../denominators/README.fr.md).
 
 ## 5. Contrôle numérique
 

@@ -11,6 +11,7 @@
 | **Result** | A counterexample to Conjecture 7.13 of [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (arXiv, version 1) |
 | **Proof** | [**Checked by Lean**](lean/README.md), against both moves and for chains of any length. Also [written, step by step](PROOF.md) |
 | **Not only one pair** | Below 5,000, [80 groups of knots](twins/FINER.md) escape the two moves (a computation, on top of theorems checked by Lean) |
+| **A second result** | [One direction of a conjecture of 2025](denominators/README.md) on the denominators of q-deformed fractions, also **checked by Lean** |
 | **Reviews** | By AI only: [who checked what](REVIEWS.md). **No human has reviewed it yet** |
 | **Not checked by Lean** | Two theorems that we quote: the formula of the paper for the Jones polynomial, and Schubert's theorem |
 | **Not read** | The journal version of the paper, and the thesis that it cites, could state the conjecture in another way |
@@ -50,8 +51,9 @@ python3 programs/check_knots.py      # the two knots, and move 2; needs sympy
 | --- | --- |
 | [`PROOF.md`](PROOF.md) | The proof, in four steps |
 | [`programs/`](programs/README.md) | Exact checks, and their output |
-| [`lean/`](lean/README.md) | The whole counterexample, checked by Lean |
+| [`lean/`](lean/README.md) | The counterexample, and the note on denominators, checked by Lean |
 | [`twins/`](twins/README.md) | Five notes: what could replace the two moves, and which knots escape them |
+| [`denominators/`](denominators/README.md) | The note on q-deformed fractions, and its checks |
 | [`census/`](census/README.md) | All the coincidences up to determinant 20,000 (a computation, not a proof) |
 | [`REVIEWS.md`](REVIEWS.md) | What was checked, by whom, and what was corrected |
 
@@ -63,6 +65,18 @@ We went on, and wrote [five notes](twins/README.md). Their status is different. 
 - **A conjecture.** All the cases would come from one brick (a piece and the same piece read backwards) and two moves: *join* two pieces, and *flip* one of the two knots. This works for 32,792 pairs out of 32,793 below 20,000. One pair is open: 13671/2180 and 13671/3575. [Read note B](twins/CONJECTURE.md).
 - **How many pairs escape?** The same kind of obstruction can be computed for every pair. Below 5,000, there are 3,926 groups of knots with the same polynomial. The two moves explain 3,846 of them, and 80 escape. Below 20,000, at least 965 escape. [Read note C](twins/OBSTRUCTION.md) and [note E](twins/FINER.md).
 
+<p align="center"><img src="figures/factors.svg" alt="A prime number is one block and goes into one factor: the knots are the same. 943 is 23 times 41: 23 divides 196 minus 173, and 41 divides 173 times 196 minus 1, so two different knots are possible" width="860"></p>
+
+## The same idea for another conjecture
+
+The Jones polynomials of rational knots belong to a larger family: the polynomials of **q-deformed fractions**, introduced by Morier-Genoud and Ovsienko. Each fraction $a/p$ gets a polynomial as denominator. In 2025, five authors [conjectured](https://arxiv.org/abs/2403.08446) when two of these denominators are equal, for a prime $p$. They proved one direction. We prove the other one, by looking at the slope of the polynomial at $q=1$.
+
+<p align="center"><img src="figures/slope.svg" alt="The polynomial of 2/7: height 7 and slope 15 at q = 1. Twice the slope is 30, with remainder 2 modulo 7. The inverse of 2 is 4, and 4 minus 2 is also 2" width="860"></p>
+
+<p align="center"><img src="figures/chain.svg" alt="Same polynomial, same slope, same remainder; so p divides a product of two factors, and a prime number divides one of them" width="860"></p>
+
+The proof is short, and Lean checks it from the published definition. The formula for the slope was already known (J. Lasker). We found no earlier proof of the conjecture, in a limited search. [Read the note](denominators/README.md).
+
 ## What this does not say
 
 - The two moves are correct theorems. Only the claim that they are *enough* is false.
@@ -72,7 +86,7 @@ We went on, and wrote [five notes](twins/README.md). Their status is different. 
 
 ## Cite and reuse
 
-**Keywords:** knot theory · Jones polynomial · rational knots · two-bridge knots · continued fractions · modular group · counterexample · Lean 4 · Mathlib · formal verification · AI-assisted research
+**Keywords:** knot theory · Jones polynomial · rational knots · two-bridge knots · continued fractions · q-deformed rationals · modular group · counterexample · Lean 4 · Mathlib · formal verification · AI-assisted research
 
 By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITATION.cff). Code and Lean proof: [Apache 2.0](LICENSE). Text, figures and data: [CC BY 4.0](LICENSE-TEXT.md).
 

@@ -72,7 +72,11 @@ Let $g,h$ be the matrices of $p/q$ and $p/q'$, with $J(h)=\pm u^kJ(g)$.
 
 Jabuka, Robins and Wang ([*When are two Dedekind sums equal?*](https://arxiv.org/abs/1103.0370), 2011) prove the same divisibility when two Dedekind sums are equal. **So the arithmetic statement is already published.** A formula of Mullins links these sums to the Jones polynomial, but it also uses the signature of the knot, which this polynomial does not determine in general. We did not check this path.
 
-We present Theorem 1 as a direct proof for Jones polynomials, and we do not claim that it is new. Corollary 4 also needs a search of the literature.
+We present Theorem 1 as a direct proof for Jones polynomials, and we do not claim that it is new.
+
+**Corollary 4 was already known.** X. Ren and K. Yanagawa ([*Transposes in the q-deformed modular group and their applications to q-deformed rational numbers*](https://arxiv.org/abs/2502.02974), 2025, Theorem 4.12) prove that the Jones polynomial of $p/q$ is symmetric exactly when $q^2\equiv-1$ modulo $p$. By Schubert's theorem, this is the condition for the knot to be equal to its mirror image. We found their paper after writing this note.
+
+The denominators of q-deformed fractions follow a similar rule: see [the note on denominators](../denominators/README.md).
 
 ## 5. A numerical check
 

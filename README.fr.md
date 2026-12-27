@@ -11,6 +11,7 @@
 | **Résultat** | Un contre-exemple à la conjecture 7.13 de [*Jones rational coincidences*](https://arxiv.org/abs/2105.13897) (arXiv, version 1) |
 | **Preuve** | [**Vérifiée par Lean**](lean/README.md), contre les deux coups et pour des chaînes de toute longueur. Aussi [écrite pas à pas](PROOF.md) (en anglais) |
 | **Pas un cas isolé** | En dessous de 5 000, [80 groupes de nœuds](twins/FINER.fr.md) échappent aux deux coups (un calcul, appuyé sur des théorèmes vérifiés par Lean) |
+| **Un second résultat** | [Un sens d’une conjecture de 2025](denominators/README.fr.md) sur les dénominateurs des fractions quantiques, lui aussi **vérifié par Lean** |
 | **Relectures** | Par des IA seulement : [qui a vérifié quoi](REVIEWS.md). **Aucun humain ne l’a encore relue** |
 | **Pas vérifié par Lean** | Deux théorèmes que nous citons : la formule de l’article pour le polynôme de Jones, et le théorème de Schubert |
 | **Pas lu** | La version parue dans la revue, et la thèse que l’article cite, pourraient énoncer la conjecture autrement |
@@ -50,8 +51,9 @@ python3 programs/check_knots.py      # les deux nœuds et le coup 2 ; il faut sy
 | --- | --- |
 | [`PROOF.md`](PROOF.md) | La preuve, en quatre étapes |
 | [`programs/`](programs/README.md) | Les vérifications exactes et leurs résultats |
-| [`lean/`](lean/README.md) | Le contre-exemple entier, vérifié par Lean |
+| [`lean/`](lean/README.md) | Le contre-exemple et la note sur les dénominateurs, vérifiés par Lean |
 | [`twins/`](twins/README.md) | Cinq notes : ce qui pourrait remplacer les deux coups, et quels nœuds leur échappent |
+| [`denominators/`](denominators/README.fr.md) | La note sur les fractions quantiques, et ses contrôles |
 | [`census/`](census/README.md) | Toutes les coïncidences jusqu’au déterminant 20 000 (un calcul, pas une preuve) |
 | [`REVIEWS.md`](REVIEWS.md) | Ce qui a été vérifié, par qui, et ce qui a été corrigé |
 
@@ -62,6 +64,18 @@ Nous avons continué, et écrit [cinq notes](twins/README.md). Leur statut est d
 - **Un théorème.** Si les nœuds $p/q$ et $p/q'$ ont le même polynôme de Jones, alors $p$ divise $(q'-q)(qq'-1)$. Donc, quand $p$ est premier, deux nœuds rationnels différents n’ont jamais le même polynôme. [Lire la note A](twins/THEOREM.fr.md). Nous n’affirmons pas qu’il est nouveau.
 - **Une conjecture.** Tous les cas viendraient d’une seule brique (un morceau et le même lu à l’envers) et de deux gestes : *assembler* deux morceaux, et *retourner* l’un des deux nœuds. Cela marche pour 32 792 paires sur 32 793 en dessous de 20 000. Une paire est ouverte : 13671/2180 et 13671/3575. [Lire la note B](twins/CONJECTURE.fr.md).
 - **Combien de cas échappent ?** Le même genre d’obstruction se calcule pour chaque paire. En dessous de 5 000, il y a 3 926 groupes de nœuds de même polynôme. Les deux coups en expliquent 3 846, et 80 échappent. En dessous de 20 000, au moins 965 échappent. [Lire la note C](twins/OBSTRUCTION.fr.md) et [la note E](twins/FINER.fr.md).
+
+<p align="center"><img src="figures/factors_fr.svg" alt="Un nombre premier est un seul bloc et va dans un seul facteur : les nœuds sont les mêmes. 943 vaut 23 fois 41 : 23 divise 196 moins 173, et 41 divise 173 fois 196 moins 1, donc deux nœuds différents sont possibles" width="860"></p>
+
+## La même idée pour une autre conjecture
+
+Les polynômes de Jones des nœuds rationnels appartiennent à une famille plus grande : les polynômes des **fractions quantiques** (*q-deformed rationals*), introduites par Morier-Genoud et Ovsienko. Chaque fraction $a/p$ reçoit un polynôme comme dénominateur. En 2025, cinq auteurs ont [conjecturé](https://arxiv.org/abs/2403.08446) quand deux de ces dénominateurs sont égaux, pour $p$ premier. Ils ont démontré un sens. Nous démontrons l’autre, en regardant la pente du polynôme en $q=1$.
+
+<p align="center"><img src="figures/slope_fr.svg" alt="Le polynôme de 2/7 : hauteur 7 et pente 15 en q = 1. Deux fois la pente font 30, de reste 2 modulo 7. L’inverse de 2 est 4, et 4 moins 2 font aussi 2" width="860"></p>
+
+<p align="center"><img src="figures/chain_fr.svg" alt="Même polynôme, même pente, même reste ; donc p divise un produit de deux facteurs, et un nombre premier divise l’un d’eux" width="860"></p>
+
+La preuve est courte, et Lean la vérifie à partir de la définition publiée. La formule de la pente était déjà connue (J. Lasker). Nous n’avons pas trouvé de preuve antérieure de la conjecture, dans une recherche limitée. [Lire la note](denominators/README.fr.md).
 
 ## Ce que cela ne dit pas
 

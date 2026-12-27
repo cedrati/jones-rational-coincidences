@@ -1,7 +1,7 @@
 """Draws the figures (SVG), in English and in French. Python 3, no library.   python3 make_figures.py"""
 INK, SOFT, LINE, BG = "#1f2a36", "#5b6876", "#d9dee4", "#ffffff"
 BLUE, ORANGE, GREEN, RED = "#2563a8", "#d4691e", "#2f8557", "#b3372f"
-TINT = {BLUE: "#e4eef8", ORANGE: "#fbeadd", GREEN: "#e2f1e8", RED: "#f8e3e1"}
+TINT = {BLUE: "#e4eef8", ORANGE: "#fbeadd", GREEN: "#e2f1e8", RED: "#f8e3e1", SOFT: "#eef1f4"}
 FONT = 'font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"'
 
 
@@ -261,9 +261,131 @@ FR = dict(
     f6=["Alors n donne lui-même un petit nœud,", "de déterminant 23 ou 41,", "avec un polynôme précis parmi quatre."],
     f7=["Les parités sont différentes", "l’une est impaire, l’autre est paire"], f8=["Ce nœud n’existe pas", "les 62 fractions ont été vérifiées"],
     f9="Aucun des deux coups ne marche : la conjecture est fausse.")
+# ---------------------------------------------------------------- prime factors: where can they go?
+def factors(L, name):
+    s = Svg(960, 560, L["g_title"])
+    s.text(480, 42, L["g_title"], 23, INK, weight=650)
+    s.text(480, 72, L["g_sub"], 17, SOFT)
+    def block(x, y, w, t, col):
+        s.rect(x, y, w, 56, col, col, 8)
+        s.text(x + w / 2, y + 36, t, 22, BG, weight=700)
+    def bx(x, y, w, h, col, lines):
+        s.rect(x, y, w, h, TINT[col], col, 10, 2)
+        for i, t in enumerate(lines):
+            s.text(x + w / 2, y + h / 2 + 6 + 24 * (i - (len(lines) - 1) / 2), t, 16.5, INK, weight=650 if i == 0 else 400)
+    # prime
+    s.text(50, 122, L["g1"], 18, INK, "start", 650)
+    block(80, 160, 120, "23", BLUE)
+    s.line(200, 180, 336, 166, BLUE, 2.4, arrow(BLUE))
+    s.line(200, 196, 336, 238, BLUE, 2.4, arrow(BLUE) + ' stroke-dasharray="7 7"')
+    s.text(262, 252, L["g_or"], 16, SOFT, extra='font-style="italic"')
+    bx(342, 138, 270, 52, BLUE, [L["g_b1"]])
+    bx(342, 212, 270, 52, BLUE, [L["g_b2"]])
+    s.line(612, 164, 664, 190, SOFT, 2.2, arrow(SOFT))
+    s.line(612, 238, 664, 212, SOFT, 2.2, arrow(SOFT))
+    bx(670, 160, 240, 82, GREEN, L["g_r1"])
+    s.line(50, 292, 910, 292, LINE, 1.5)
+    # 943
+    s.text(50, 330, L["g2"], 18, INK, "start", 650)
+    block(80, 352, 120, "23", BLUE)
+    block(80, 426, 120, "41", ORANGE)
+    s.line(200, 380, 336, 380, BLUE, 2.4, arrow(BLUE))
+    s.line(200, 454, 336, 454, ORANGE, 2.4, arrow(ORANGE))
+    bx(342, 348, 270, 64, BLUE, [L["g_b1"], "196 \u2212 173 = 23"])
+    bx(342, 422, 270, 64, ORANGE, [L["g_b2"], L["g_calc"]])
+    s.line(612, 380, 664, 406, SOFT, 2.2, arrow(SOFT))
+    s.line(612, 454, 664, 428, SOFT, 2.2, arrow(SOFT))
+    bx(670, 376, 240, 82, RED, L["g_r2"])
+    s.text(480, 532, L["g_foot"], 16.5, SOFT)
+    s.save(name)
+
+
+# ---------------------------------------------------------------- the slope of the denominator
+def slope(L, name):
+    s = Svg(960, 500, L["s_title"])
+    s.text(480, 42, L["s_title"], 23, INK, weight=650)
+    X = lambda q: 80 + 300 * q
+    Y = lambda v: 430 - 26 * v
+    f = lambda q: 1 + q + 2 * q ** 2 + 2 * q ** 3 + q ** 4
+    s.line(80, 430, 470, 430, SOFT, 1.6, arrow(SOFT))
+    s.line(80, 430, 80, 84, SOFT, 1.6, arrow(SOFT))
+    s.text(476, 452, "q", 17, SOFT, extra='font-style="italic"')
+    s.text(96, 92, "S(q)", 17, SOFT, "start", extra='font-style="italic"')
+    s.line(X(1), 430, X(1), Y(7), LINE, 2, 'stroke-dasharray="5 6"')
+    s.line(80, Y(7), X(1), Y(7), LINE, 2, 'stroke-dasharray="5 6"')
+    s.text(X(1), 452, "1", 17)
+    s.text(66, Y(7) + 6, "7", 17, INK, "end")
+    s.text(66, Y(1) + 6, "1", 17, INK, "end")
+    pts = [i / 60 * 1.2 for i in range(61)]
+    s.path("M" + "L".join("%.1f %.1f" % (X(q), Y(f(q))) for q in pts), BLUE, 4)
+    t = lambda q: 7 + 15 * (q - 1)
+    s.line(X(0.62), Y(t(0.62)), X(1.3), Y(t(1.3)), ORANGE, 3)
+    s.add('<circle cx="%.1f" cy="%.1f" r="7" fill="%s"/>' % (X(1), Y(7), INK))
+    s.text(X(0.86), Y(9.2), L["s_sl"], 17, ORANGE, "end", 650)
+    y = 104
+    for i, (h, d, col) in enumerate(L["s_steps"]):
+        s.rect(510, y, 410, 82, TINT[col], col, 10, 2)
+        s.text(528, y + 33, h, 17, INK, "start", 650)
+        s.text(528, y + 60, d, 17, INK, "start")
+        y += 94
+    s.save(name)
+
+
+# ---------------------------------------------------------------- the proof in four steps
+def chain(L, name):
+    s = Svg(960, 470, L["c_title"])
+    s.text(480, 42, L["c_title"], 23, INK, weight=650)
+    def box(x, y, w, h, col, lines):
+        s.rect(x, y, w, h, TINT[col], col, 10, 2)
+        for i, t in enumerate(lines):
+            s.text(x + w / 2, y + h / 2 + 6 + 24 * (i - (len(lines) - 1) / 2), t, 16.5, INK, weight=650 if i == 0 else 400)
+    for i, (ls, col) in enumerate(zip(L["c_top"], (BLUE, BLUE, BLUE))):
+        box(40 + 310 * i, 76, 260, 84, col, ls)
+        if i:
+            s.line(40 + 310 * i - 50, 118, 40 + 310 * i - 8, 118, SOFT, 2.2, arrow(SOFT))
+    s.path("M790 160V184H480V204", SOFT, 2.2, extra=arrow(SOFT))
+    box(250, 210, 460, 84, ORANGE, L["c_mid"])
+    s.path("M480 294V318H250V340", SOFT, 2.2, extra=arrow(SOFT))
+    s.path("M480 294V318H710V340", SOFT, 2.2, extra=arrow(SOFT))
+    box(50, 346, 400, 84, GREEN, L["c_l"])
+    box(510, 346, 400, 84, GREEN, L["c_r"])
+    s.save(name)
+
+
+EN.update(
+    g_title="Why a prime number has no twins", g_sub="If p/q and p/q\u2032 have the same Jones polynomial, p must divide (q\u2032 \u2212 q) \u00d7 (qq\u2032 \u2212 1).",
+    g1="A prime number is one block: it goes into one box", g_or="or", g_b1="q\u2032 \u2212 q", g_b2="q \u00d7 q\u2032 \u2212 1",
+    g_r1=["Same knot", "in both cases"], g2="943 = 23 \u00d7 41: two blocks, and each can go into its own box",
+    g_calc="173 \u00d7 196 \u2212 1 = 41 \u00d7 827", g_r2=["Two different knots", "are possible"],
+    g_foot="Possible, not certain: the rule gives candidates. For 943 the two knots do exist.",
+    s_title="The slope remembers the fraction: the example of 2/7", s_sl="slope 15",
+    s_steps=[("The polynomial of 2/7", "S(q) = 1 + q + 2q\u00b2 + 2q\u00b3 + q\u2074", BLUE), ("Its height at q = 1", "1 + 1 + 2 + 2 + 1 = 7, the denominator", SOFT),
+             ("Twice its slope at q = 1", "2 \u00d7 15 = 30, and 30 = 4 \u00d7 7 + 2: remainder 2", ORANGE), ("The same remainder, from 2 alone", "2 \u00d7 4 = 7 + 1, so 1/2 is 4, and 4 \u2212 2 = 2", GREEN)],
+    c_title="The proof, step by step",
+    c_top=[["Same polynomial", "for a/p and b/p"], ["Same slope", "at q = 1"], ["Same remainder", "1/a \u2212 a = 1/b \u2212 b, modulo p"]],
+    c_mid=["p divides (a \u2212 b) \u00d7 (ab + 1)", "p is prime: it divides one of the two factors"],
+    c_l=["p divides a \u2212 b", "the fractions differ by a whole number"], c_r=["p divides ab + 1", "the case already known"])
+FR.update(
+    g_title="Pourquoi un nombre premier n\u2019a pas de jumeaux", g_sub="Si p/q et p/q\u2032 ont le même polynôme de Jones, p divise (q\u2032 \u2212 q) \u00d7 (qq\u2032 \u2212 1).",
+    g1="Un nombre premier est un seul bloc : il va dans une seule boîte", g_or="ou", g_b1="q\u2032 \u2212 q", g_b2="q \u00d7 q\u2032 \u2212 1",
+    g_r1=["Même nœud", "dans les deux cas"], g2="943 = 23 \u00d7 41 : deux blocs, et chacun peut aller dans sa boîte",
+    g_calc="173 \u00d7 196 \u2212 1 = 41 \u00d7 827", g_r2=["Deux nœuds différents", "sont possibles"],
+    g_foot="Possibles, pas certains : la règle donne des candidats. Pour 943, les deux nœuds existent bien.",
+    s_title="La pente se souvient de la fraction : l\u2019exemple de 2/7", s_sl="pente 15",
+    s_steps=[("Le polynôme de 2/7", "S(q) = 1 + q + 2q\u00b2 + 2q\u00b3 + q\u2074", BLUE), ("Sa hauteur en q = 1", "1 + 1 + 2 + 2 + 1 = 7, le dénominateur", SOFT),
+             ("Deux fois sa pente en q = 1", "2 \u00d7 15 = 30, et 30 = 4 \u00d7 7 + 2 : reste 2", ORANGE), ("Le même reste, à partir de 2 seul", "2 \u00d7 4 = 7 + 1, donc 1/2 vaut 4, et 4 \u2212 2 = 2", GREEN)],
+    c_title="La preuve, étape par étape",
+    c_top=[["Même polynôme", "pour a/p et b/p"], ["Même pente", "en q = 1"], ["Même reste", "1/a \u2212 a = 1/b \u2212 b, modulo p"]],
+    c_mid=["p divise (a \u2212 b) \u00d7 (ab + 1)", "p est premier : il divise l\u2019un des deux facteurs"],
+    c_l=["p divise a \u2212 b", "les fractions diffèrent d\u2019un nombre entier"], c_r=["p divise ab + 1", "le cas déjà connu"])
+
+
 if __name__ == "__main__":
     for L, e in ((EN, ""), (FR, "_fr")):
         knots(L, "knots%s.svg" % e)
         moves(L, "moves%s.svg" % e)
         parity(L, "parity%s.svg" % e)
         plan(L, "plan%s.svg" % e)
+        factors(L, "factors%s.svg" % e)
+        slope(L, "slope%s.svg" % e)
+        chain(L, "chain%s.svg" % e)
