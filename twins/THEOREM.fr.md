@@ -20,7 +20,7 @@ Deux nœuds rationnels différents sont **jumeaux** s'ils ont le même polynôme
 
 Soit $K=\mathbb Q(u)$. L'apostrophe désigne l'automorphisme de corps de $K$ qui échange $u$ et $u^{-1}$ ; on a donc $(xy)'=x'y'$, $(x/y)'=x'/y'$ et $x''=x$. On pose $\delta=u-u^{-1}$ et $N=u^2-1+u^{-2}=\delta^2+1$. Alors $\delta'=-\delta$ et $N'=N$.
 
-Soient $S=\begin{pmatrix}0&-1 \cr 1&0\end{pmatrix}$ et $T=\begin{pmatrix}1&1 \cr 0&1\end{pmatrix}$. On définit
+Soient $`S=\begin{pmatrix}0&-1 \cr 1&0\end{pmatrix}`$ et $`T=\begin{pmatrix}1&1 \cr 0&1\end{pmatrix}`$. On définit
 
 $$\rho(S)=\delta^{-1}\begin{pmatrix}1&1 \cr -N&-1\end{pmatrix},\qquad \rho(T)=\begin{pmatrix}u&0 \cr 0&u^{-1}\end{pmatrix}.$$
 
@@ -38,7 +38,7 @@ $$g=\begin{pmatrix}-q&\ast \cr p&d\end{pmatrix}\in\mathrm{SL}_2(\mathbb Z),$$
 
 et $J(g)$ est son polynôme de Jones, à une unité $\pm u^k$ près (c'est la matrice $X$ de [la preuve pour 943](../PROOF.md#the-tools)).
 
-> **Lemme.** Pour tout $x=\begin{pmatrix}\ast&\ast \cr c&\ast\end{pmatrix}$ dans $\mathrm{SL}_2(\mathbb Z)$ :
+> **Lemme.** Pour tout $`x=\begin{pmatrix}\ast&\ast \cr c&\ast\end{pmatrix}`$ dans $`\mathrm{SL}_2(\mathbb Z)`$ :
 > - (A) $\mathrm{tr}\thinspace \rho(x)$ est un polynôme de Laurent en $u$, qui vaut $\mathrm{tr}\thinspace x$ en $u=1$ ;
 > - (B) $J(x)=\mathrm{tr}\thinspace \rho(xT)-u\mathrm{tr}\thinspace \rho(x)$ ; c'est un polynôme de Laurent, qui vaut $c$ en $u=1$.
 

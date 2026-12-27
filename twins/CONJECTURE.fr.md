@@ -8,7 +8,7 @@ Lawrence et Rosenstein ([arXiv:2105.13897](https://arxiv.org/abs/2105.13897), co
 
 ## 1. Les couples compatibles
 
-Un **couple compatible** de rapport $\kappa\in K$, $\kappa\ne0$, est un couple $(x,y)$ d'éléments de $\mathrm{SL}_2(\mathbb Z)$, vus au signe près, avec
+Un **couple compatible** de rapport $`\kappa\in K`$, $`\kappa\ne0`$, est un couple $`(x,y)`$ d'éléments de $`\mathrm{SL}_2(\mathbb Z)`$, vus au signe près, avec
 
 $$\rho(y)=\pm D^{-1}\rho(x)D,\qquad D=\begin{pmatrix}1&0 \cr 0&\kappa\end{pmatrix}.$$
 
@@ -20,7 +20,7 @@ $$\rho(x)=\begin{pmatrix}a&b_x \cr Nb_x'&a'\end{pmatrix},\qquad\rho(y)=\begin{pm
 
 - **$b_x$ n'est pas nul, donc le quotient a un sens.** Si $b_x=0$, alors $aa'=1$. Or $J(x)=-\delta a'$ et $J(x)'=\delta a$ sont des polynômes de Laurent, d'après (B), et leur produit $-\delta^2$ a un zéro double en $u=1$. L'échange de $u$ et $u^{-1}$ conserve l'ordre du zéro en $u=1$. Chacun des deux a donc un zéro simple, et $J(x)$ s'annule en $u=1$. C'est impossible, car il y vaut le coefficient bas gauche de $x$. De même $b_y\ne0$.
 - **Le rapport.** Les déterminants valent 1, donc $Nb_xb_x'=aa'-1=Nb_yb_y'$. Comme $N\ne0$ dans $K$, on a $b_xb_x'=b_yb_y'$. On pose $\kappa=b_y/b_x$. L'apostrophe est un automorphisme de corps, donc $\kappa'=b_y'/b_x'=b_x/b_y=\kappa^{-1}$.
-- **Conclusion.** $D^{-1}\rho(x)D=\begin{pmatrix}a&\kappa b_x \cr \kappa^{-1}Nb_x'&a'\end{pmatrix}$. On a $\kappa b_x=b_y$ et $\kappa^{-1}b_x'=\kappa'b_x'=b_y'$ : c'est $\rho(y)$. ∎
+- **Conclusion.** $`D^{-1}\rho(x)D=\begin{pmatrix}a&\kappa b_x \cr \kappa^{-1}Nb_x'&a'\end{pmatrix}`$. On a $`\kappa b_x=b_y`$ et $`\kappa^{-1}b_x'=\kappa'b_x'=b_y'`$ : c'est $`\rho(y)`$. ∎
 
 Avec la note A (étapes 1 à 3), deux nœuds rationnels ont le même polynôme de Jones exactement quand leurs matrices forment un couple compatible, après un ajustement $h\mapsto hT^k$.
 
@@ -46,21 +46,21 @@ Les morceaux peuvent être **plus gros que le nœud final**. Il n'y a donc pas d
 
 ## 3. Pourquoi « retourner » est indispensable
 
-Soit $G=\mathrm{SL}_2(\mathbb Z)$. On fixe $\kappa$ avec $\kappa\kappa'=1$. Soit $G_\kappa$ l'ensemble des $x\in G$ pour lesquels il existe $\varphi(x)\in G$ avec $\rho(\varphi(x))=D^{-1}\rho(x)D$.
+Soit $`G=\mathrm{SL}_2(\mathbb Z)`$. On fixe $`\kappa`$ avec $`\kappa\kappa'=1`$. Soit $`G_\kappa`$ l'ensemble des $`x\in G`$ pour lesquels il existe $`\varphi(x)\in G`$ avec $`\rho(\varphi(x))=D^{-1}\rho(x)D`$.
 
 **$\varphi$ est bien défini.** Si $\rho(z)=1$, alors $J(z)=-\delta$ s'annule en $u=1$, donc $z=\pm T^k$ d'après (B), puis $z=1$ en regardant $\rho$. Donc $\rho$ est injective, $\varphi(x)$ est unique, $G_\kappa$ est un groupe, et $\varphi$ respecte les produits. Comme $\rho(T)$ est diagonale, $\varphi(T)=T$.
 
-> **Lemme 3.** Il existe un rationnel $t$ tel que $\varphi(x)=T^txT^{-t}$ pour tout $x\in G_\kappa$, où $T^t=\begin{pmatrix}1&t \cr 0&1\end{pmatrix}$.
+> **Lemme 3.** Il existe un rationnel $`t`$ tel que $`\varphi(x)=T^txT^{-t}`$ pour tout $`x\in G_\kappa`$, où $`T^t=\begin{pmatrix}1&t \cr 0&1\end{pmatrix}`$.
 
 *Preuve.*
 
-**Étape 1, un élément.** La conjugaison conserve $\mathrm{tr}\thinspace \rho(x)$. Par (A), $\mathrm{tr}\thinspace \varphi(x)=\mathrm{tr}\thinspace x$. De même pour $xT$, car $\varphi(xT)=\varphi(x)T$. Comme $\mathrm{tr}\thinspace (xT)-\mathrm{tr}\thinspace (x)=c$, le coefficient $c$ est conservé. Soit $x=\begin{pmatrix}a&b \cr c&d\end{pmatrix}$ avec $c\ne0$, et soit $a+tc$ le coefficient haut gauche de $\varphi(x)$, ce qui définit $t=t_x\in\mathbb Q$. La trace impose $d-tc$ en bas à droite, et le déterminant impose le dernier coefficient. D'autre part
+**Étape 1, un élément.** La conjugaison conserve $`\mathrm{tr}\thinspace \rho(x)`$. Par (A), $`\mathrm{tr}\thinspace \varphi(x)=\mathrm{tr}\thinspace x`$. De même pour $`xT`$, car $`\varphi(xT)=\varphi(x)T`$. Comme $`\mathrm{tr}\thinspace (xT)-\mathrm{tr}\thinspace (x)=c`$, le coefficient $`c`$ est conservé. Soit $`x=\begin{pmatrix}a&b \cr c&d\end{pmatrix}`$ avec $`c\ne0`$, et soit $`a+tc`$ le coefficient haut gauche de $`\varphi(x)`$, ce qui définit $`t=t_x\in\mathbb Q`$. La trace impose $`d-tc`$ en bas à droite, et le déterminant impose le dernier coefficient. D'autre part
 
 $$T^txT^{-t}=\begin{pmatrix}a+tc&\ast \cr c&d-tc\end{pmatrix}$$
 
 a le même déterminant : c'est $\varphi(x)$.
 
-**Étape 2, le même $t$ pour tous.** Soient $x_i=\begin{pmatrix}a_i&b_i \cr c_i&d_i\end{pmatrix}$, $i=1,2$, avec $c_i\ne0$, et $t_i=t_{x_i}$. Soit $E=\begin{pmatrix}0&1 \cr 0&0\end{pmatrix}$, de sorte que $T^n=1+nE$. Alors
+**Étape 2, le même $`t`$ pour tous.** Soient $`x_i=\begin{pmatrix}a_i&b_i \cr c_i&d_i\end{pmatrix}`$, $`i=1,2`$, avec $`c_i\ne0`$, et $`t_i=t_{x_i}`$. Soit $`E=\begin{pmatrix}0&1 \cr 0&0\end{pmatrix}`$, de sorte que $`T^n=1+nE`$. Alors
 
 $$\mathrm{tr}\thinspace (x_1T^nx_2)=\mathrm{tr}\thinspace (x_1x_2)+n\mathrm{tr}\thinspace (Ex_2x_1).$$
 
@@ -114,7 +114,7 @@ Comme $h=\pm\varphi(g)$, on a $[h^\tau]=[\psi(g)]=\sum[\psi(x_i)]=\sum[x_i]=[g]$
 
 Donc 943 ne s'obtient par aucun assemblage sans retournement, quelle qu'en soit la longueur, même en ajoutant les briques de trace $0,\pm1,\pm2$.
 
-**Ce que calcule le programme.** Le groupe $\mathrm{SL}_2(\mathbb Z)/\pm1$ est présenté par $S^2=(ST)^3=1$. On énumère les $m$ classes de $\Gamma_t\backslash G$, et on associe une inconnue à chaque paire (classe, générateur $S$ ou $T$). Pour chaque classe de départ, les relations $S^2$ et $(ST)^3$ donnent une équation : c'est la méthode de Reidemeister–Schreier. On ajoute une équation par pointe : la somme le long de chaque cycle de $T$ est nulle. Les points elliptiques sont traités par les mêmes équations, car $2$ et $3$ sont inversibles modulo le nombre premier choisi. Une solution est un homomorphisme $H\to\mathbb F_\ell$. Les classes de $g$ et $h^\tau$ sont différentes dès qu'une solution les distingue, et cela entraîne qu'elles sont différentes sur les entiers.
+**Ce que calcule le programme.** Le groupe $`\mathrm{SL}_2(\mathbb Z)/\pm1`$ est présenté par $`S^2=(ST)^3=1`$. On énumère les $`m`$ classes de $`\Gamma_t\backslash G`$, et on associe une inconnue à chaque paire (classe, générateur $`S`$ ou $`T`$). Pour chaque classe de départ, les relations $`S^2`$ et $`(ST)^3`$ donnent une équation : c'est la méthode de Reidemeister–Schreier. On ajoute une équation par pointe : la somme le long de chaque cycle de $`T`$ est nulle. Les points elliptiques sont traités par les mêmes équations, car $`2`$ et $`3`$ sont inversibles modulo le nombre premier choisi. Une solution est un homomorphisme $`H\to\mathbb F_\ell`$. Les classes de $`g`$ et $`h^\tau`$ sont différentes dès qu'une solution les distingue, et cela entraîne qu'elles sont différentes sur les entiers.
 
 **Contrôles.** Le genre obtenu coïncide avec celui de la formule de Riemann–Hurwitz, calculé à part. Deux programmes écrits séparément, `homcheck.py` (modulo 10007) et `homcheck_first.py` (modulo 32749), donnent les mêmes indices, genres et conclusions. Ils suivent la même méthode.
 

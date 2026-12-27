@@ -8,7 +8,7 @@ Lawrence and Rosenstein ([arXiv:2105.13897](https://arxiv.org/abs/2105.13897), C
 
 ## 1. Compatible pairs
 
-A **compatible pair** of ratio $\kappa\in K$, $\kappa\ne0$, is a pair $(x,y)$ of elements of $\mathrm{SL}_2(\mathbb Z)$, up to sign, with
+A **compatible pair** of ratio $`\kappa\in K`$, $`\kappa\ne0`$, is a pair $`(x,y)`$ of elements of $`\mathrm{SL}_2(\mathbb Z)`$, up to sign, with
 
 $$\rho(y)=\pm D^{-1}\rho(x)D,\qquad D=\begin{pmatrix}1&0 \cr 0&\kappa\end{pmatrix}.$$
 
@@ -46,7 +46,7 @@ The pieces can be **larger than the final knot**. So we know no bound for the se
 
 ## 3. Why the flip is needed
 
-Let $G=\mathrm{SL}_2(\mathbb Z)$. Fix $\kappa$ with $\kappa\kappa'=1$. Let $G_\kappa$ be the set of $x\in G$ for which there is $\varphi(x)\in G$ with $\rho(\varphi(x))=D^{-1}\rho(x)D$.
+Let $`G=\mathrm{SL}_2(\mathbb Z)`$. Fix $`\kappa`$ with $`\kappa\kappa'=1`$. Let $`G_\kappa`$ be the set of $`x\in G`$ for which there is $`\varphi(x)\in G`$ with $`\rho(\varphi(x))=D^{-1}\rho(x)D`$.
 
 **The map $\varphi$ is well defined.** If $\rho(z)=1$, then $J(z)=-\delta$ is zero at $u=1$. So $z=\pm T^k$ by (B), and then $z=1$ by looking at $\rho$. So $\rho$ is injective, $\varphi(x)$ is unique, $G_\kappa$ is a group and $\varphi$ respects products. Since $\rho(T)$ is diagonal, $\varphi(T)=T$.
 
@@ -60,7 +60,7 @@ $$T^txT^{-t}=\begin{pmatrix}a+tc&\ast \cr c&d-tc\end{pmatrix}$$
 
 has the same determinant. So it is $\varphi(x)$.
 
-**Step 2, the same $t$ for all.** For $i=1,2$ let $x_i$ have rows $(a_i,b_i)$ and $(c_i,d_i)$, with $c_i\ne0$, and put $t_i=t_{x_i}$. Let $E$ be the matrix with rows $(0,1)$ and $(0,0)$, so that $T^n=1+nE$. Then
+**Step 2, the same $`t`$ for all.** For $`i=1,2`$ let $`x_i`$ have rows $`(a_i,b_i)`$ and $`(c_i,d_i)`$, with $`c_i\ne0`$, and put $`t_i=t_{x_i}`$. Let $`E`$ be the matrix with rows $`(0,1)`$ and $`(0,0)`$, so that $`T^n=1+nE`$. Then
 
 $$\mathrm{tr}(x_1T^nx_2)=\mathrm{tr}(x_1x_2)+n\thinspace\mathrm{tr}(Ex_2x_1).$$
 
@@ -112,7 +112,7 @@ Since $h=\pm\varphi(g)$, the class of $h^\tau$ is the class of $\psi(g)$, that i
 
 So 943 is not obtained by any join without a flip, of any length, even if we add the bricks of trace $0$, $\pm1$, $\pm2$.
 
-**What the program computes.** The group $\mathrm{SL}_2(\mathbb Z)/\pm1$ has the presentation $S^2=(ST)^3=1$. We list the cosets of $\Gamma_t$ in $G$, and put one unknown for each pair (coset, generator $S$ or $T$). For each starting coset, the relations $S^2$ and $(ST)^3$ give one equation: this is the method of Reidemeister and Schreier. We add one equation for each cusp: the sum along each cycle of $T$ is zero. The elliptic points are covered by the same equations, because $2$ and $3$ are invertible modulo the chosen prime. A solution is a homomorphism from $H$ to a finite field. The classes of $g$ and $h^\tau$ are different as soon as one solution separates them, and then they are also different over the integers.
+**What the program computes.** The group $`\mathrm{SL}_2(\mathbb Z)/\pm1`$ has the presentation $`S^2=(ST)^3=1`$. We list the cosets of $`\Gamma_t`$ in $`G`$, and put one unknown for each pair (coset, generator $`S`$ or $`T`$). For each starting coset, the relations $`S^2`$ and $`(ST)^3`$ give one equation: this is the method of Reidemeister and Schreier. We add one equation for each cusp: the sum along each cycle of $`T`$ is zero. The elliptic points are covered by the same equations, because $`2`$ and $`3`$ are invertible modulo the chosen prime. A solution is a homomorphism from $`H`$ to a finite field. The classes of $`g`$ and $`h^\tau`$ are different as soon as one solution separates them, and then they are also different over the integers.
 
 **Checks.** The genus agrees with the Riemann–Hurwitz formula, computed apart. Two programs written separately, [`homcheck.py`](homcheck.py) (modulo 10007) and [`homcheck_first.py`](homcheck_first.py) (modulo 32749), give the same indices, genera and conclusions. They follow the same method.
 
