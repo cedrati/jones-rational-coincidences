@@ -92,6 +92,8 @@ By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITA
 
 The question came from [Homometry](https://github.com/cedrati/Homometry), a study of different sets with the same distances: the same kind of question, for points on a line. How these projects fit together: [my GitHub profile](https://github.com/cedrati).
 
+**Research in progress:** the [`research/`](research/README.md) folder holds the raw notebooks of the next steps (composite denominators, congruence laws, the threshold at 23). Work in progress, not reviewed.
+
 **Found a mistake?** Please [open an issue](https://github.com/cedrati/jones-rational-coincidences/issues), in English or French.
 
 **Contact:** Olivier Cedrati, [olivier@cedrati.fr](mailto:olivier@cedrati.fr)

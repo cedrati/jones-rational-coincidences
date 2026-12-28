@@ -1,0 +1,5 @@
+L=5 q in [2,10000): primes=1228 | hash-equal rep pairs: bad classes=0, good classes=1444 | good-class s: 121, with coincidence: 121 | hash-equal pairs violating (N,a*-a) equality: 0 | pairs with q<4000: 446
+
+real	0m6.259s
+user	0m6.241s
+sys	0m0.016s

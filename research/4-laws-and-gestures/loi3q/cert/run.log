@@ -1,0 +1,8 @@
+g++ -O2 -o cert3q cert3q.cpp   (g++ version below)
+validation: ./cert3q 3 5 200 1 -> 82 hash-equal pairs, identical line by line to eq12000.txt pairs for s=3q<600 (diff empty)
+./cert3q 3 5 100000 : L=3 q in [5,100000): primes=9590, (N,sigma1)-candidate pairs=5243982, hash-equal pairs in classes q!=+-1 mod L^2: 0, in good classes: 429138   (8m17s)
+./cert3q 5 3 40000  : L=5 q in [3,40000): primes=4201, (N,sigma1)-candidate pairs=959970, hash-equal pairs in classes q!=+-1 mod L^2: 0, in good classes: 7422   (1m48s)
+./cert3q 4 3 50000  : L=4 q in [3,50000): primes=5132, (N,sigma1)-candidate pairs=1395054, hash-equal pairs in classes q!=+-1 mod L^2: 0, in good classes: 32696   (1m20s)
+./cert3q 4 3 40 1   : q=17 (s=68): cand=0
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+998e3ad530ab33f2c4d8356edfb811f16916a8a63fa752b0b45f7cf0577dd18a  cert3q.cpp

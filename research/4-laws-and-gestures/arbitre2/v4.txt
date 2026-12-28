@@ -1,0 +1,18 @@
+GOOD CLASS WITHOUT COINCIDENCE: s=68 q=17
+EQ s=124 q=31 qmodL2=15 a=23 b=35 N=12,12 D=4,4
+EQ s=124 q=31 qmodL2=15 a=27 b=39 N=12,12 D=-4,-4
+EQ s=188 q=47 qmodL2=15 a=59 b=43 N=13,13 D=-8,-8
+EQ s=188 q=47 qmodL2=15 a=51 b=35 N=13,13 D=8,8
+EQ s=316 q=79 qmodL2=15 a=75 b=99 N=15,15 D=-16,-16
+EQ s=316 q=79 qmodL2=15 a=59 b=83 N=15,15 D=16,16
+EQ s=388 q=97 qmodL2=1 a=109 b=105 N=14,14 D=-20,-20
+EQ s=388 q=97 qmodL2=1 a=85 b=89 N=14,14 D=20,20
+EQ s=388 q=97 qmodL2=1 a=121 b=101 N=16,16 D=-28,-28
+EQ s=388 q=97 qmodL2=1 a=73 b=93 N=16,16 D=28,28
+EQ s=452 q=113 qmodL2=1 a=141 b=117 N=17,17 D=-32,-32
+EQ s=452 q=113 qmodL2=1 a=109 b=85 N=17,17 D=32,32
+EQ s=508 q=127 qmodL2=15 a=111 b=135 N=15,15 D=8,8
+EQ s=508 q=127 qmodL2=15 a=143 b=119 N=15,15 D=-8,-8
+EQ s=508 q=127 qmodL2=15 a=131 b=95 N=18,18 D=28,28
+EQ s=508 q=127 qmodL2=15 a=159 b=123 N=18,18 D=-28,-28
+L=4 q in [2,150): primes=34 | hash-equal rep pairs: bad classes=0, good classes=16 | good-class s: 7, with coincidence: 6 | hash-equal pairs violating (N,a*-a) equality: 0 | pairs with q<4000: 16

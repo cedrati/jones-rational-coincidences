@@ -1,0 +1,10 @@
+import sympy as sp
+q,K=sp.symbols('q K',positive=True)
+M2=sp.Matrix([[1+q,-q],[1,0]]); P,D=M2.diagonalize()
+def M2pow(X): return P*sp.diag(1,X)*P.inv()
+def Mc(C): return sp.Matrix([[(C-1)/(q-1), -C/q],[1,0]])
+def W(n_exp,m_exp): # A=q^n, B=q^m ; word M2^n M(m+2) M2^(n-1)
+    return (M2pow(n_exp)*Mc(m_exp*q**2)*M2pow(n_exp/q)).applyfunc(sp.factor)
+U=W(K*q**3,K); V=W(K*q,K*q**4)
+sp.pprint(U); sp.pprint(V)
+print((U-V).applyfunc(sp.factor))

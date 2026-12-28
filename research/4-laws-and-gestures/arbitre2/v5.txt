@@ -1,0 +1,3 @@
+EQ s=505 q=101 qmodL2=1 a=96 b=81 N=17,17 D=25,25
+EQ s=505 q=101 qmodL2=1 a=121 b=106 N=17,17 D=-25,-25
+L=5 q in [2,120): primes=29 | hash-equal rep pairs: bad classes=0, good classes=2 | good-class s: 1, with coincidence: 1 | hash-equal pairs violating (N,a*-a) equality: 0 | pairs with q<4000: 2

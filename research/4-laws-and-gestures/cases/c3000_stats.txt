@@ -1,0 +1,8 @@
+range 2 3000 fractions 2735387
+SS orbitpairs 3187
+JJ orbitpairs 2814
+JS orbitpairs 777
+JNS orbitpairs 0
+NJS orbitpairs 0
+Jones pairs: congr 3271307 +span 162827 +exact 145360 equal 22476
+Sigma pairs: congr 3729404 +N 184964 +exact 167660 equal 25272

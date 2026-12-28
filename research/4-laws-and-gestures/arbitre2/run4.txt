@@ -1,0 +1,6 @@
+GOOD CLASS WITHOUT COINCIDENCE: s=68 q=17
+L=4 q in [2,50000): primes=5132 | hash-equal rep pairs: bad classes=0, good classes=32696 | good-class s: 1277, with coincidence: 1276 | hash-equal pairs violating (N,a*-a) equality: 0 | pairs with q<4000: 1256
+
+real	1m21.948s
+user	1m21.854s
+sys	0m0.047s

@@ -1,0 +1,4 @@
+0 5000 pairs 4034 in family 2648
+5000 10000 pairs 7664 in family 5368
+10000 15000 pairs 9682 in family 7025
+15000 20000 pairs 11413 in family 8413
