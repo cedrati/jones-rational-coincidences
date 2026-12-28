@@ -52,7 +52,7 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | Both rules (fractions and knots) follow from one argument on the same 2 × 2 matrix | **Proved** |
 | A mixed type exists: a Jones polynomial equal to a quantum denominator | **Computed** (777 pairs below 3,000) |
 | "Golden family": if a² + a ≡ 1 mod s, the Jones polynomial of a equals the quantum denominator of a − 1, up to u; and conversely | **Proved and checked by Lean**: see [the golden note](../golden/README.md) (`8-golden`) |
-| Of the 382 other mixed classes below 3,000, 130 extend to one-parameter families; three are tested at length (F1, F2, F3; F3 contains a golden subfamily) | **Computed**; no proof yet |
+| Three families of other mixed coincidences (F1, F2, F3): $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, with a remainder that is a torus link $T(2,m)$ | **Proved and checked by Lean** ([`lean/F3.lean`](../lean/F3.lean), `10-families`). About 302 non-golden classes below 3,000 remain outside them |
 | No pair of fractions with equal denominators is a pair of twin knots | **Computed** |
 
 ## Ideas tested and refuted
@@ -81,6 +81,7 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | [`7-threshold-worlds/`](7-threshold-worlds/REPORT.md) | Where the difference between twin paths lives, and which families block |
 | [`8-golden/`](8-golden/proof/REPORT.md) | The golden theorem: proof and programs (`proof`), independent audit (`audit`), literature search (`literature`), notes on the Lean proof (`lean`). The Lean files are in [`lean/`](../lean/) |
 | [`9-prediction/`](9-prediction/REPORT.md) | Blind test of a blocking rule frozen before the test labels were computed (`rule.txt`, `frozen.sha256`) |
+| [`10-families/`](10-families/REPORT.md) | Families F1, F2, F3: proof, Lean notes, independent check, negative results |
 
 Each subfolder has a `REPORT.md` or `AUDIT.md` (in French) and its programs. The paths written inside the reports refer to the working environment where they were made; large data files are compressed (`.gz`). The programs are in Python or C++, with no special libraries except where stated.
 

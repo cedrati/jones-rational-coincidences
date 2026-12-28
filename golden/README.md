@@ -73,9 +73,45 @@ Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Output and SHA-256 in 
 - **A remark, not a result.** For every $\gamma$, $J(\gamma)=\Sigma(\gamma U^{-1})-\Sigma(\gamma\bar U)$. It is close to Wakui's formula, and we do not claim it.
 - **The literature search** (about twenty papers, see [research/8-golden](../research/8-golden/)) found neither the theorem nor its converse.
 
-## 6. Open questions
+## 6. Three more families, with a knot as remainder
 
-- **Other mixed coincidences.** Below $s=3000$, the census has 777 classes of coincidences between a Jones polynomial and a quantum denominator; 382 are not golden (classes, not couples $(s,a)$). 130 of them extend to one-parameter families; three are tested on long ranges (F1, F2, F3), and F3 contains a golden subfamily ($p=2$: $s=31, 59, 95,\ldots$). A general theorem may exist.
+*Added on 28 December 2026. Status: **proved and checked by Lean**, except where stated. Read by AI only.*
+
+The census below $s=3000$ has 777 classes of coincidences between a Jones polynomial and a quantum denominator; 382 are not golden (classes, not couples $(s,a)$). Three infinite families among them are now proved, with the **same form** as the golden theorem: $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, exactly.
+
+| Family | $s$ | $a$ (knot side) | $b$ (fraction side) | Range |
+| --- | --- | --- | --- | --- |
+| F1 | $n^3+2n^2+n+1$ | $n^2+n+1$ | $n^2$ | $n\ge2$ |
+| F2 | $n^3-2n^2+n-1$ | $n^2-2n$ | $n^2-n-1$ | $n\ge3$ |
+| F3 | $p^2mn-1$, with $m=k+1$, $n=k+p+1$ | $n(pm-1)$ | $a+p$ | $p\ge2$, $k\ge1$ |
+
+Examples: F1 with $n=2$ gives $s=19$, $a=7$, $b=4$; F3 with $p=3$, $k=1$ gives $s=89$, $a=25$, $b=28$.
+
+**The remainder is a knot.** In each case the proof gives a vector identity of the same shape as in §3,
+```math
+\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=\lambda\,e_1+u^{-1}\rho(\gamma_b)\thinspace e_1 .
+```
+For the golden family, $\lambda=1$. For F1, F2 and F3, $\lambda$ is, up to a power of $u$ and a mirror image, the Jones polynomial of the **torus link** $T(2,m)$ (the chain of $m$ half-twists between two strands), with $m=n+1$, $n-1$ and $p$. Since $T(2,1)$ is the trivial knot, all four families have the same shape: **a coincidence up to a small torus knot**.
+
+| Statement | Status |
+| --- | --- |
+| The vector identity, for all integers $p,k$ (F3) and $n$ (F1, F2) | **Checked by Lean**: `F3_vec`, `F1_vec`, `F2_vec` in [`lean/F3.lean`](../lean/F3.lean) |
+| $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, for any words representing the matrices | **Checked by Lean**: `F3_main`, `F1_main`, `F2_main` |
+| $\lambda$ is the Jones polynomial of $T(2,m)$ | **Proved** by a one-line computation, not in Lean; **computed** in 38 cases |
+| The families match the continued fractions $[p,k,1,k+p-1,1,p-1]\leftrightarrow[p,k+p+1,k,1,p-1]$ (F3), $[n,1,n,n]\leftrightarrow[n+2,n-1,n+1]$ (F1), $[n,n-2,1,n-2]\leftrightarrow[n-1,n+1,n-2]$ (F2) | **Computed** (sympy and numerically) |
+| 330 instances of F3 (all with $s<20{,}000$, and random ones up to $s\approx4\cdot10^{10}$), with another word for each matrix | **Computed**, exactly |
+
+Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Output in [`lean/compilation_F3.log`](../lean/compilation_F3.log). Working notes: [research/10-families](../research/10-families/REPORT.md).
+
+**What this does not say.**
+- **The proof is a computation, not an explanation.** It treats $u^p$ and $u^k$ as independent variables and checks an identity of rational functions. We did not find a mechanism like the golden relation $K+Q=I$ for these families.
+- **F3 does not contain the golden family.** They overlap only for $p=2$ ($s=31, 59, 95,\ldots$). For these $s$, both identities hold, with two different fractions on the right.
+- **Most of the census is still unexplained.** About 302 non-golden classes below 3,000 lie outside F1, F2 and F3, and 162 of the 369 exact non-golden pairs below 200 have a remainder that is not a torus link.
+- **Novelty:** a light search only.
+
+## 7. Open questions
+
+- **One mechanism?** We conjecture that a single "torus remainder" mechanism contains the golden family, F1, F2 and F3. We have no two-parameter family containing both the golden family and F3.
 - **The mirror converse**, and a version for links.
 
 ## References

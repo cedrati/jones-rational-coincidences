@@ -52,7 +52,7 @@ Les notes publiées règlent le cas des nombres **premiers** : un nombre premier
 | Les deux règles (fractions et nœuds) découlent d'un seul argument sur la même matrice 2 × 2 | **Prouvé** |
 | Un type mixte existe : un polynôme de Jones égal à un dénominateur quantique | **Calculé** (777 paires en dessous de 3 000) |
 | « Famille dorée » : si a² + a ≡ 1 mod s, le polynôme de Jones de a égale le dénominateur quantique de a − 1, au facteur u près ; et réciproquement | **Prouvé et vérifié par Lean** : voir [la note dorée](../golden/README.fr.md) (`8-golden`) |
-| Sur les 382 autres classes mixtes en dessous de 3 000, 130 se prolongent en familles à un paramètre ; trois sont testées longuement (F1, F2, F3 ; F3 contient une sous-famille dorée) | **Calculé** ; pas encore de preuve |
+| Trois familles d'autres coïncidences mixtes (F1, F2, F3) : $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, avec un reste qui est un entrelacs torique $T(2,m)$ | **Prouvé et vérifié par Lean** ([`lean/F3.lean`](../lean/F3.lean), `10-families`). Environ 302 classes non dorées en dessous de 3 000 restent hors de ces familles |
 | Aucune paire de fractions de même dénominateur n'est une paire de nœuds jumeaux | **Calculé** |
 
 ## Idées testées et réfutées
@@ -81,6 +81,7 @@ Les notes publiées règlent le cas des nombres **premiers** : un nombre premier
 | [`7-threshold-worlds/`](7-threshold-worlds/REPORT.md) | Où vit la différence entre les chemins jumeaux, et quelles familles bloquent |
 | [`8-golden/`](8-golden/proof/REPORT.md) | Le théorème doré : preuve et programmes (`proof`), audit indépendant (`audit`), recherche bibliographique (`literature`), notes sur la preuve Lean (`lean`). Les fichiers Lean sont dans [`lean/`](../lean/) |
 | [`9-prediction/`](9-prediction/REPORT.md) | Test à l'aveugle d'une règle de blocage figée avant le calcul des étiquettes de test (`rule.txt`, `frozen.sha256`) |
+| [`10-families/`](10-families/REPORT.md) | Familles F1, F2, F3 : preuve, notes Lean, vérification indépendante, résultats négatifs |
 
 Chaque sous-dossier contient un `REPORT.md` ou un `AUDIT.md` (en français) et ses programmes. Les chemins écrits dans les rapports renvoient à l'environnement de travail où ils ont été faits ; les gros fichiers de données sont compressés (`.gz`). Les programmes sont en Python ou en C++, sans bibliothèque particulière sauf mention contraire.
 

@@ -1,0 +1,24 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+All 16 other files of this folder compiled first, from an empty build folder, with lean -o.
+62eb1e09d7980c9f24f9516320676a4f6cf07e2fedd58bd84e86419008ad8e11  F3.lean
+e523669c779f9f19a18b4325ac3326d07ce4dd286865e69c3521764f288ee01f  Golden.lean
+$ lean -o F3.olean F3.lean
+'Obstruction.F3.rep_Tz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F3_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F1_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F2_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F3_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F1_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F2_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wJ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wJ2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.m_wK2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F3_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F1_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.F2_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.F3.SLZ_eq_of_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

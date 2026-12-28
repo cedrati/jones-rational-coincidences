@@ -73,9 +73,45 @@ Axiomes : seulement `propext`, `Classical.choice`, `Quot.sound`. Sortie et SHA-2
 - **Une remarque, pas un résultat.** Pour tout $\gamma$, $J(\gamma)=\Sigma(\gamma U^{-1})-\Sigma(\gamma\bar U)$. C'est proche de la formule de Wakui, et nous ne la revendiquons pas.
 - **La recherche bibliographique** (une vingtaine d'articles, voir [research/8-golden](../research/8-golden/)) n'a trouvé ni le théorème ni sa réciproque.
 
-## 6. Questions ouvertes
+## 6. Trois autres familles, avec un nœud pour reste
 
-- **Les autres coïncidences mixtes.** En dessous de $s=3000$, le recensement compte 777 classes de coïncidences entre un polynôme de Jones et un dénominateur quantique ; 382 ne sont pas dorées (des classes, pas des couples $(s,a)$). 130 d'entre elles se prolongent en familles à un paramètre ; trois sont testées sur de longues plages (F1, F2, F3), et F3 contient une sous-famille dorée ($p=2$ : $s=31, 59, 95,\ldots$). Un théorème général pourrait exister.
+*Ajouté le 28 décembre 2026. Statut : **prouvé et vérifié par Lean**, sauf mention contraire. Relu par des IA seulement.*
+
+En dessous de $s=3000$, le recensement compte 777 classes de coïncidences entre un polynôme de Jones et un dénominateur quantique ; 382 ne sont pas dorées (des classes, pas des couples $(s,a)$). Trois familles infinies parmi elles sont maintenant prouvées, avec **la même forme** que le théorème doré : $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, exactement.
+
+| Famille | $s$ | $a$ (côté nœud) | $b$ (côté fraction) | Domaine |
+| --- | --- | --- | --- | --- |
+| F1 | $n^3+2n^2+n+1$ | $n^2+n+1$ | $n^2$ | $n\ge2$ |
+| F2 | $n^3-2n^2+n-1$ | $n^2-2n$ | $n^2-n-1$ | $n\ge3$ |
+| F3 | $p^2mn-1$, avec $m=k+1$, $n=k+p+1$ | $n(pm-1)$ | $a+p$ | $p\ge2$, $k\ge1$ |
+
+Exemples : F1 avec $n=2$ donne $s=19$, $a=7$, $b=4$ ; F3 avec $p=3$, $k=1$ donne $s=89$, $a=25$, $b=28$.
+
+**Le reste est un nœud.** Dans chaque cas, la preuve donne une identité vectorielle de la même forme qu'au §3 :
+```math
+\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=\lambda\,e_1+u^{-1}\rho(\gamma_b)\thinspace e_1 .
+```
+Pour la famille dorée, $\lambda=1$. Pour F1, F2 et F3, $\lambda$ est, à une puissance de $u$ et à l'image miroir près, le polynôme de Jones de l'**entrelacs torique** $T(2,m)$ (la tresse de $m$ demi-tours entre deux brins), avec $m=n+1$, $n-1$ et $p$. Comme $T(2,1)$ est le nœud trivial, les quatre familles ont la même forme : **une coïncidence à un petit nœud torique près**.
+
+| Énoncé | Statut |
+| --- | --- |
+| L'identité vectorielle, pour tous entiers $p,k$ (F3) et $n$ (F1, F2) | **Vérifiée par Lean** : `F3_vec`, `F1_vec`, `F2_vec` dans [`lean/F3.lean`](../lean/F3.lean) |
+| $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, pour n'importe quels mots qui représentent les matrices | **Vérifié par Lean** : `F3_main`, `F1_main`, `F2_main` |
+| $\lambda$ est le polynôme de Jones de $T(2,m)$ | **Prouvé** par un calcul d'une ligne, pas en Lean ; **calculé** sur 38 cas |
+| Les familles correspondent aux fractions continues $[p,k,1,k+p-1,1,p-1]\leftrightarrow[p,k+p+1,k,1,p-1]$ (F3), $[n,1,n,n]\leftrightarrow[n+2,n-1,n+1]$ (F1), $[n,n-2,1,n-2]\leftrightarrow[n-1,n+1,n-2]$ (F2) | **Calculé** (sympy et numériquement) |
+| 330 cas de F3 (tous ceux avec $s<20\,000$, et des cas au hasard jusqu'à $s\approx4\cdot10^{10}$), avec un autre mot pour chaque matrice | **Calculé**, exactement |
+
+Axiomes : seulement `propext`, `Classical.choice`, `Quot.sound`. Sortie dans [`lean/compilation_F3.log`](../lean/compilation_F3.log). Notes de travail : [research/10-families](../research/10-families/REPORT.md).
+
+**Ce que cela ne dit pas.**
+- **La preuve est un calcul, pas une explication.** Elle traite $u^p$ et $u^k$ comme des variables indépendantes et vérifie une identité de fractions rationnelles. Nous n'avons pas trouvé de mécanisme comme la relation dorée $K+Q=I$ pour ces familles.
+- **F3 ne contient pas la famille dorée.** Elles ne se recoupent que pour $p=2$ ($s=31, 59, 95,\ldots$). Pour ces $s$, les deux identités sont vraies, avec deux fractions différentes à droite.
+- **L'essentiel du recensement reste inexpliqué.** Environ 302 classes non dorées en dessous de 3 000 sont hors de F1, F2 et F3, et 162 des 369 paires exactes non dorées en dessous de 200 ont un reste qui n'est pas un entrelacs torique.
+- **Nouveauté :** recherche légère seulement.
+
+## 7. Questions ouvertes
+
+- **Un seul mécanisme ?** Nous conjecturons qu'un même mécanisme « à reste torique » contient la famille dorée, F1, F2 et F3. Nous n'avons pas de famille à deux paramètres qui contienne à la fois la famille dorée et F3.
 - **La réciproque miroir**, et une version pour les entrelacs.
 
 ## Références

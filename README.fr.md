@@ -84,7 +84,7 @@ On compare d’habitude les deux familles ci-dessus chacune avec elle-même : de
 
 <p align="center"><img src="figures/golden_fr.svg" alt="Une matrice 2 par 2 : le polynôme de Jones du nœud est sur la diagonale, le dénominateur quantique d'une fraction sur l'antidiagonale. Quand a au carré plus a vaut 1 modulo s, ils coïncident. Exemple s = 11, a = 3 : les coefficients 1 2 2 2 2 1 1 sont les mêmes des deux côtés." width="860"></p>
 
-Pourquoi : la condition fait de la matrice de la fraction une matrice « dorée », et la représentation garde une forme hermitienne (Squier, 1984) qui fait passer le polynôme de la diagonale à l’antidiagonale. La réciproque est vraie aussi : si les deux polynômes coïncident à $\pm u^k$ près, alors $a^2+a\equiv1$. Les deux sont **vérifiés par Lean**. Les ingrédients sont classiques ; nous n’avons pas trouvé l’énoncé lui-même, dans une recherche limitée, et nous ne prétendons pas qu’il est nouveau. [Lire la note](golden/README.fr.md).
+Pourquoi : la condition fait de la matrice de la fraction une matrice « dorée », et la représentation garde une forme hermitienne (Squier, 1984) qui fait passer le polynôme de la diagonale à l’antidiagonale. La réciproque est vraie aussi : si les deux polynômes coïncident à $\pm u^k$ près, alors $a^2+a\equiv1$. Les deux sont **vérifiés par Lean**. Les ingrédients sont classiques ; nous n’avons pas trouvé l’énoncé lui-même, dans une recherche limitée, et nous ne prétendons pas qu’il est nouveau. [Lire la note](golden/README.fr.md). Trois autres familles infinies de la même forme sont aussi prouvées et vérifiées par Lean ; la coïncidence y vaut à un petit nœud torique près ([§6 de la note](golden/README.fr.md#6-trois-autres-familles-avec-un-nœud-pour-reste)).
 
 ## Ce que cela ne dit pas
 

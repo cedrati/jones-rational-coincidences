@@ -84,7 +84,7 @@ The two families above are usually compared with themselves: knots with knots, f
 
 <p align="center"><img src="figures/golden.svg" alt="A 2 by 2 matrix: the Jones polynomial of the knot sits on the diagonal, the quantum denominator of a fraction on the anti-diagonal. When a squared plus a is 1 modulo s, they agree. Example s = 11, a = 3: the coefficients 1 2 2 2 2 1 1 are the same on both sides." width="860"></p>
 
-Why: the condition makes the matrix of the fraction a "golden" matrix, and the representation keeps a hermitian form (Squier, 1984) that moves the polynomial from the diagonal to the anti-diagonal. The converse holds too: if the two polynomials agree up to $\pm u^k$, then $a^2+a\equiv1$. Both are **checked by Lean**. The ingredients are classical; we did not find the statement itself, in a limited search, and do not claim that it is new. [Read the note](golden/README.md).
+Why: the condition makes the matrix of the fraction a "golden" matrix, and the representation keeps a hermitian form (Squier, 1984) that moves the polynomial from the diagonal to the anti-diagonal. The converse holds too: if the two polynomials agree up to $\pm u^k$, then $a^2+a\equiv1$. Both are **checked by Lean**. The ingredients are classical; we did not find the statement itself, in a limited search, and do not claim that it is new. [Read the note](golden/README.md). Three more infinite families of the same form are also proved and checked by Lean; in them, the coincidence holds up to a small torus knot ([§6 of the note](golden/README.md#6-three-more-families-with-a-knot-as-remainder)).
 
 ## What this does not say
 
