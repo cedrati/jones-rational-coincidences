@@ -88,7 +88,7 @@ La preuve est courte, et Lean la vérifie à partir de la définition publiée. 
 
 Par **Olivier Cedrati**, 2026, avec Claude (Anthropic). Voir [`CITATION.cff`](CITATION.cff). Code et preuve Lean : [Apache 2.0](LICENSE). Textes, figures et données : [CC BY 4.0](LICENSE-TEXT.md).
 
-La question vient de [Homometry](https://github.com/cedrati/Homometry), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne. Comment ces projets se répondent : [mon profil GitHub](https://github.com/cedrati).
+La question vient de [Homometry](https://github.com/cedrati/Homometry), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne. Autres projets sur la même question, deux objets différents avec la même empreinte : [Cedra](https://github.com/cedrati/cedra) (des quasicristaux de même diffraction) et [Ableton Studio MCP](https://github.com/cedrati/ableton-studio-mcp) (les rotations Cedra, en musique).
 
 **Recherche en cours :** les notes qui ont suivi, sur les nombres composés, sont dans [`research/`](research/README.fr.md). C'est un travail en cours, non relu.
 

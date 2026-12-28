@@ -90,7 +90,7 @@ The proof is short, and Lean checks it from the published definition. The formul
 
 By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITATION.cff). Code and Lean proof: [Apache 2.0](LICENSE). Text, figures and data: [CC BY 4.0](LICENSE-TEXT.md).
 
-The question came from [Homometry](https://github.com/cedrati/Homometry), a study of different sets with the same distances: the same kind of question, for points on a line. How these projects fit together: [my GitHub profile](https://github.com/cedrati).
+The question came from [Homometry](https://github.com/cedrati/Homometry), a study of different sets with the same distances: the same kind of question, for points on a line. Other projects on the same question, two different objects with the same fingerprint: [Cedra](https://github.com/cedrati/cedra) (quasicrystals with the same diffraction) and [Ableton Studio MCP](https://github.com/cedrati/ableton-studio-mcp) (the Cedra rotations, in music).
 
 **Research in progress:** the notes that followed, on composite numbers, are in [`research/`](research/README.md). They are a work in progress, not reviewed.
 
