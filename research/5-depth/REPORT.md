@@ -33,6 +33,22 @@ Pour des paires de même $(N, a^\ast-a)$ et de polynômes différents, on compar
 
 **Ce qui était connu.** Kogiso et al. (arXiv:2403.08446, § 7) montrent que $S(-1)$, $S(\zeta_3)$, $S(i)$ ne prennent qu'un petit nombre de valeurs, que leurs résultats ne s'étendent pas aux ordres $\ge5$, et que les valeurs en $\zeta_6$ forment un ensemble infini.
 
+### 2 bis. Pourquoi la coupure est entre 5 et 6 : la représentation devient finie (ajout du 28 décembre 2026)
+
+**Le calcul (CALCULÉ, `finite.py`, `finite.log`).** On compte les éléments du groupe engendré par $\rho(S)$ et $\rho(T)$ quand $u=e^{i\pi/n}$, c'est-à-dire $q=u^2=\zeta_n$.
+
+| $n$ | 2 | 3 | 4 | 5 | 6 à 12 |
+| --- | --- | --- | --- | --- | --- |
+| Taille du groupe | 12 | 24 | 48 | 120 | plus de 3 000 (infini) |
+
+À un signe près, ce sont les groupes $S_3$, $A_4$, $S_4$, $A_5$ : les groupes de symétrie du triangle, du tétraèdre, de l'octaèdre et de l'icosaèdre.
+
+**Pourquoi (fait classique, PROUVÉ dans la littérature).** En $u=e^{i\pi/n}$, la matrice $\rho(T)$ a pour valeurs propres $u$ et $u^{-1}$, donc $\rho(T)^n=-I$. L'image de $\rho$ est ainsi, au signe près, un quotient du groupe triangulaire $\mathrm{PSL}_2(\mathbb Z)/\langle\langle T^n\rangle\rangle$, de type $(2,3,n)$. Ce groupe est fini exactement pour $n\le5$ : c'est le théorème de Coxeter (1957) sur les quotients du groupe de tresses à trois brins, qui sont finis seulement pour les solides de Platon. Pour $n\ge6$, il est infini ; pour $6\le n\le12$, le calcul trouve plus de 3 000 éléments dans l'image, ce qui est cohérent avec une image infinie mais ne la prouve pas.
+
+**Lien avec le tableau ci-dessus (ESQUISSE, non rédigée).** Quand l'image est finie, $\rho(\gamma)$ en $\zeta_n$ ne prend qu'un nombre fini de valeurs, déterminées par l'image de $\gamma$ dans un groupe fini. Les polynômes évalués en $\zeta_n$, à une puissance de $u$ près, ne peuvent donc prendre qu'un petit nombre de formes, et beaucoup d'égalités deviennent forcées. C'est la même coupure que celle du paragraphe précédent ($\Gamma(n)$ pour $n\le5$) et que celle des surfaces repliées (tétraèdre, octaèdre, icosaèdre). Il reste à écrire l'argument, en particulier le rôle du degré $N$ et de la puissance de $u$.
+
+**Remarque sur le nombre d'or.** En $n=5$, $u^2+u^{-2}=1/\varphi$ et les « entiers quantiques » vérifient $[2]=[3]=\varphi$ : c'est le point dit « de Fibonacci », classique en théorie quantique des nœuds. Le cas icosaédrique est donc le cas doré. Cela ne dit rien du théorème doré lui-même, qui est vrai pour tout $u$.
+
 ## 3. Idées testées et réfutées
 
 - **Un « effet Möbius » propre aux 96 paires de l'ordre 4** (égalité à un signe ou une rotation près aux racines de l'unité) : leurs profils sont ceux des paires ordinaires de même $(N, a^\ast-a)$. **Réfuté.**

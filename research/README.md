@@ -24,7 +24,7 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | These laws come from swapping two blocks whose denominators are multiples of the small factor | **Computed** for 3, 4, 5, 7, 11. From 13 on, another mechanism dominates |
 | The cut between 5 and 7 matches the triangle groups (2, 3, d): finite for d ≤ 5, hyperbolic for d ≥ 7 | The group fact is **classical**. The link with the laws is **conjectured** |
 | Equal degree and first four derivatives at q = 1 decide equality below **30,000**; three are not enough (first case 1115/3196 and 1251/3196). The fourth one is needed for only 96 of 3.6 million pairs | **Computed** (`5-depth`) |
-| With the same degree and the same a* − a, the values at q = −1, ζ₃ and i are always equal, and at ζ₅ whenever 5 does not divide s. The cut is between 5 and 6, as in the classical fact that the normal closure of Tⁿ is Γ(n) only for n ≤ 5 | **Computed**; the explanation is a sketch (`5-depth`) |
+| With the same degree and the same a* − a, the values at q = −1, ζ₃ and i are always equal, and at ζ₅ whenever 5 does not divide s. The cut is between 5 and 6, as in the classical fact that the normal closure of Tⁿ is Γ(n) only for n ≤ 5. At q = ζ_n, the representation has a finite image (12, 24, 48, 120 elements) exactly for n ≤ 5, by Coxeter's theorem on the triangle groups (2, 3, n) | **Computed**; the finite image is computed and classical; the explanation is a sketch (`5-depth`) |
 | The second derivative involves a weight-4 Dedekind sum | One form **proved**, the simplest form **computed** |
 | Squares of primes ℓ² with coincidences: 13, 29, 37, 89, 97, 109, … (36 primes below 12,000) | **Computed**. No arithmetic rule found |
 
