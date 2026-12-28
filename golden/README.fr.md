@@ -99,7 +99,7 @@ Pour la famille dorée, $\lambda=1$. Pour F1, F2 et F3, $\lambda$ est, à une pu
 | $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, pour n'importe quels mots qui représentent les matrices | **Vérifié par Lean** : `F3_main`, `F1_main`, `F2_main` |
 | $\lambda$ est le polynôme de Jones de $T(2,m)$ | **Prouvé** par un calcul d'une ligne, pas en Lean ; **calculé** sur 38 cas |
 | Les familles correspondent aux fractions continues $[p,k,1,k+p-1,1,p-1]\leftrightarrow[p,k+p+1,k,1,p-1]$ (F3), $[n,1,n,n]\leftrightarrow[n+2,n-1,n+1]$ (F1), $[n,n-2,1,n-2]\leftrightarrow[n-1,n+1,n-2]$ (F2) | **Calculé** (sympy et numériquement) |
-| 330 cas de F3 (tous ceux avec $s<20\,000$, et des cas au hasard jusqu'à $s\approx4\cdot10^{10}$), avec un autre mot pour chaque matrice | **Calculé**, exactement |
+| 330 cas de F3 (tous ceux avec $`s<20\,000`$, et des cas au hasard jusqu'à $s\approx4\cdot10^{10}$), avec un autre mot pour chaque matrice | **Calculé**, exactement |
 
 Axiomes : seulement `propext`, `Classical.choice`, `Quot.sound`. Sortie dans [`lean/compilation_F3.log`](../lean/compilation_F3.log). Notes de travail : [research/10-families](../research/10-families/REPORT.md).
 
