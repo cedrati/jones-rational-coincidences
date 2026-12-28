@@ -90,6 +90,8 @@ Par **Olivier Cedrati**, 2026, avec Claude (Anthropic). Voir [`CITATION.cff`](CI
 
 La question vient de [Homometry](https://github.com/cedrati/Homometry), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne. Comment ces projets se répondent : [mon profil GitHub](https://github.com/cedrati).
 
+**Recherche en cours :** les notes qui ont suivi, sur les nombres composés, sont dans [`research/`](research/README.fr.md). C'est un travail en cours, non relu.
+
 **Recherche en cours :** le dossier [`research/`](research/README.md) contient les cahiers bruts de la suite (dénominateurs composés, lois de congruence, seuil à 23). Travail en cours, non relu.
 
 **Une erreur ?** [Ouvrez une « issue »](https://github.com/cedrati/jones-rational-coincidences/issues), en français ou en anglais.

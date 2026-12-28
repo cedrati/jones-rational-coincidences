@@ -1,7 +1,0 @@
-'QRat.arithmetic_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.exists_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-real	0m4.604s
-user	0m1.349s
-sys	0m0.831s

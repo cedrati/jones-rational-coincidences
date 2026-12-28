@@ -4,7 +4,7 @@ from collections import defaultdict
 def kid(q,p):
     q%=p; i=pow(q,-1,p); return min(q,i,(-q)%p,(-i)%p)
 J=defaultdict(list)  # p -> list of sets
-for l in gzip.open('./census/coincidences.txt.gz','rt'):
+for l in gzip.open('/home/claude/jones/census/coincidences.txt.gz','rt'):
     t=l.split(); p=int(t[0])
     if p>=12000: continue
     J[p].append(set(kid(abs(int(x)),p) for x in t[1:]))

@@ -1,9 +1,0 @@
-'QRat.existsUnique_den' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.general' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.conjecture_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QRat.example_7_5' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-real	0m2.057s
-user	0m2.878s
-sys	0m0.311s

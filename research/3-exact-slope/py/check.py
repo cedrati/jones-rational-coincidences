@@ -11,8 +11,8 @@ for n in range(0,7):
     assert 0<=t and b<=t and 1<=sK-b<=r-t and 0<=sK<r and r*m11-m01*sK==1; cnt+=1
 print('invariants ok',cnt)
 # final formula via exact polynomials
-import sys; sys.path.insert(0,'research/1-threshold')
-exec(open('research/1-threshold/conj12.py').read().split('# the published')[0])
+import sys; sys.path.insert(0,'/home/claude/note42_seuil')
+exec(open('/home/claude/note42_seuil/conj12.py').read().split('# the published')[0])
 c2=0
 for s in range(2,80):
   for a in range(1,s):

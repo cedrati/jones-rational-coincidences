@@ -1,45 +1,70 @@
 # Research in progress
 
-> **Work in progress.** This folder is a lab notebook, not a result. It holds the raw work of 27–28 December 2026: reports written by AI agents (in French), audits, programs and data. **Nothing here has been reviewed by a human specialist.** Several statements are only computed, some are conjectures, and the notebooks contain mistakes that were found and corrected later. For the checked results, read the [main README](../README.md), the [twin notes](../twins/) and the [note on denominators](../denominators/README.md).
+*[Version française](README.fr.md)*
 
-## What is in it
+> **Work in progress. Nothing in this folder is a finished result.** These are the working notes, programs and audits of the research that followed the published notes. They were written by Claude agents (Anthropic) under the direction of Olivier Cedrati, on 27 and 28 December 2026, and have been read by AI only. Each claim carries its status: **proved**, **computed**, or **conjectured**. Errors found by the audits are kept, and marked at the top of the reports concerned.
 
-| Folder | Topic | Main report |
-| --- | --- | --- |
-| [`1-threshold`](1-threshold/) | Why the conjecture of Lawrence and Rosenstein first fails at 943 = 23 × 41: families and "parent" knots | [`ETAT.md`](1-threshold/ETAT.md) |
-| [`2-composite-denominators`](2-composite-denominators/) | When do two q-deformed fractions with a **composite** denominator have the same polynomial? Census below 12,000, derivatives, families | [`derivees`](2-composite-denominators/derivees/REPORT.md), [`briques`](2-composite-denominators/briques/REPORT.md), [`audit`](2-composite-denominators/arbitre/AUDIT.md) |
-| [`3-exact-slope`](3-exact-slope/) | The exact slope $2S'(1)=Ns+a^\ast-a$ (now published, Theorem 5), its Lean proof, the search of the literature | [`biblio`](3-exact-slope/biblio/REPORT.md), [`audit`](3-exact-slope/arbitre/AUDIT.md) |
-| [`4-laws-and-gestures`](4-laws-and-gestures/) | Congruence laws, the three "gestures", the same laws for knots, a mixed type Jones = q-denominator | see below |
+The published results are elsewhere in this repository: the counterexample [943](../README.md), and [the note on denominators](../denominators/README.md) (Conjecture 1.2 of Kogiso et al. for primes, the exact slope, both checked by Lean).
 
-In `4-laws-and-gestures`: [`loi3q`](4-laws-and-gestures/loi3q/REPORT.md) and [`REPORT2`](4-laws-and-gestures/loi3q/REPORT2.md) (laws for 3q, 4q, 5q, 7q, 11q), [`orphelins`](4-laws-and-gestures/orphelins/REPORT.md) (block pumping, the family of 169), [`seuil`](4-laws-and-gestures/seuil/REPORT.md) (knots: exact slope, laws, threshold), [`cases`](4-laws-and-gestures/cases/REPORT.md) (matrices sharing an entry), [`arbitre2`](4-laws-and-gestures/arbitre2/AUDIT.md) (independent audit).
+## The question
+
+The published notes settle **prime** numbers: a prime cannot be shared between two factors, so there are no unexpected coincidences, for knots (Jones polynomial) or for q-deformed fractions (quantum denominator). This folder studies **composite** numbers, where the factors can be shared, and where 943 = 23 × 41 lives.
 
 ## Where things stand
 
+### q-deformed fractions with a composite denominator
+
 | Statement | Status |
 | --- | --- |
-| Almost every coincidence of q-deformed denominators below 12,000 comes from three gestures: growing one digit, swapping two blocks, repeating a block. About 10 pairs remain unexplained | Computed. The identity behind each family is proved |
-| Laws: for $s=3q$ ($q$ prime), unexpected coincidences exist exactly when $q\equiv\pm1$ mod 9; for $5q$, mod 25; for $4q$, mod 16 except $q=17$ | "If": proved. "Only if": certified by computation for $q<10^5$, $5\cdot10^4$, $4\cdot10^4$. Not proved for all $q$ |
-| Laws for $7q$ ($\pm1,\pm2$ mod 7) and $11q$ ($\pm1,\pm2,\pm5$ mod 11) | "If": proved (with $q\ne2,5$). "Only if": computed |
-| They come from swapping two blocks whose denominators are multiples of the small prime | Computed for 3 to 11. From 13 on, another mechanism dominates |
-| Knots: no twins for $3r$; twins for $5r$ exactly when $r\equiv\pm1$ mod 25; $7r$: $\pm1,\pm2$ mod 7 with 5 exceptions | $3r$: proved. $5r$ "if": proved. The rest: computed |
-| The coincidence of 31/169 and 44/169 belongs to an infinite family made by repeating a block | Proved (Cayley–Hamilton) and checked |
-| "Golden family": if $a^2+a\equiv1$ mod $s$, a Jones polynomial equals a q-denominator | Conjecture, true in 539 of 539 cases tested |
-| For knots, the tool that detects blocked pairs is empty for the factor 5 (genus 0) | Proved |
-| The cut between 3, 4, 5 and 7 comes from the triangle groups (2, 3, d): finite for $d\le5$, hyperbolic for $d\ge7$ | The groups: known. The link with the laws: conjecture |
+| Almost all coincidences come from three moves: a digit that grows, two blocks swapped, a block repeated | **Computed**: all but 19 of the 49,134 pairs below 12,000 (about 10 up to symmetry). Each family found is checked by an exact identity |
+| The "slot formula" behind the families, and the rule for repeated blocks (Cayley–Hamilton) | **Proved** |
+| Law 3q: coincidences iff q ≡ ±1 mod 9 (q prime); same for 4q (mod 16, except 17) and 5q (mod 25) | "If": **proved**. "Only if": **certified computation** up to q < 100,000 (3q), 50,000 (4q), 40,000 (5q), checked twice. Not proved for all q |
+| Law 7q: q ≡ ±1, ±2 mod 7, q ∉ {2, 5} | "If": **proved**. "Only if": **computed** below 12,000 |
+| 11q: q ≡ ±1, ±2, ±5 mod 11, q ∉ {2, 5}, always gives coincidences | **Proved**. But the converse is **false**: s = 4873, 5357, 7711 are exceptions |
+| These laws come from swapping two blocks whose denominators are multiples of the small factor | **Computed** for 3, 4, 5, 7, 11. From 13 on, another mechanism dominates |
+| The cut between 5 and 7 matches the triangle groups (2, 3, d): finite for d ≤ 5, hyperbolic for d ≥ 7 | The group fact is **classical**. The link with the laws is **conjectured** |
+| Equal degree and first four derivatives at q = 1 decide equality below 12,000; three are not enough (first case 1115/3196 and 1251/3196) | **Computed** |
+| The second derivative involves a weight-4 Dedekind sum | One form **proved**, the simplest form **computed** |
+| Squares of primes ℓ² with coincidences: 13, 29, 37, 89, 97, 109, … (36 primes below 12,000) | **Computed**. No arithmetic rule found |
 
-## Known mistakes, kept on purpose
+### Knots (Jones polynomial)
 
-- **Blocked pairs.** `1-threshold/ETAT.md` first gave 23 and 557 blocked pairs (smaller factor 17, and 23 or more). This could not be reproduced. The audit counts **12 and 367**.
-- **The law for 7q** was first stated for all $q$. It is false for $q=2$ and $q=5$.
-- An argument in `loi3q/REPORT.md` (§4.3) is labelled proved, but it is only sketched.
-- The family statistics on blocked pairs in `seuil/REPORT.md` used a wrong count and must be redone.
+| Statement | Status |
+| --- | --- |
+| Exact slope of the Jones polynomial: an integer identity, not only a congruence | **Computed** on more than 20,000 knots. One lemma (centering) is not proved |
+| 3r never has twins | **Proved** |
+| 5r has twins iff r ≡ ±1 mod 25 | "If": **proved**, by two families checked with two independent Jones computations. "Only if": **computed** (547 primes) |
+| 7r has twins iff r ≡ ±1, ±2 mod 7, except r = 13, 19, 29, 71, 659 | **Computed** |
+| The detection surfaces have genus 0, 1, 6, 8, 17, 22, 35 for b = 5, 7, 11, 13, 17, 19, 23; so no blocking is possible for b = 5 | **Proved** |
+| Blocked pairs: 12 for smallest factor 17, 367 for ≥ 23 (p < 20,000) | **Computed**, after correction (see below) |
+| Why blocking starts near 23 | **Open** |
 
-## How to read it
+### Between the two worlds
 
-- The reports are in French. Each claim is marked **PROUVÉ** (proved), **CALCULÉ** (computed) or **CONJECTURÉ** (conjectured).
-- The programs were run in a temporary workspace. Some paths and Lean settings (`/tmp/...`) will not work as they are. The data files are given as they were produced; large ones are compressed (`.gz`).
-- Questions and corrections are welcome in the [issues](https://github.com/cedrati/jones-rational-coincidences/issues).
+| Statement | Status |
+| --- | --- |
+| Both rules (fractions and knots) follow from one argument on the same 2 × 2 matrix | **Proved** |
+| A mixed type exists: a Jones polynomial equal to a quantum denominator | **Computed** (777 pairs below 3,000) |
+| "Golden family": if a² + a ≡ 1 mod s, the Jones polynomial of a equals the quantum denominator of a − 1 | **Conjectured**. No failure in 539 tests, up to s = 3,000,000 |
+| No pair of fractions with equal denominators is a pair of twin knots | **Computed** |
 
----
+## Corrections made by the audits
 
-*En français :* ce dossier est un **cahier de laboratoire**, pas un résultat. Il contient le travail brut des 27 et 28 décembre 2026 : rapports d'agents IA (en français), audits, programmes et données. **Aucun spécialiste humain ne l'a relu.** Beaucoup d'énoncés sont seulement calculés, certains sont des conjectures, et les erreurs trouvées ensuite sont laissées visibles (voir « Known mistakes »). Les résultats vérifiés sont dans le [README principal](../README.fr.md), les [notes sur les jumeaux](../twins/) et la [note sur les dénominateurs](../denominators/README.fr.md).
+- **Blocked pairs.** Earlier notes gave 23 and 557. These numbers are not reproducible; the recount gives 12 and 367. Marked in `1-threshold-23/ETAT.md` and `4-laws-and-moves/seuil/REPORT.md`.
+- **Law 7q.** First stated as "q ≡ ±1, ±2 mod 7": false for q = 2 and 5. Corrected in `4-laws-and-moves/loi3q/REPORT.md`.
+- **An argument marked proved** (`loi3q/REPORT.md`, § 4.3) is only sketched.
+
+## Contents
+
+| Folder | Content |
+| --- | --- |
+| [`1-threshold-23/`](1-threshold-23/) | First scan of the threshold at 23, "parent" knots, families (27 Dec.) |
+| [`2-composite-denominators/`](2-composite-denominators/) | Census of coincidences for s < 12,000 (`eq12000.txt`), derivatives, families and blocks, first audit |
+| [`3-exact-slope/`](3-exact-slope/) | Literature search on the slope (Lasker), audit of the exact slope |
+| [`4-laws-and-moves/`](4-laws-and-moves/) | Congruence laws, repeated blocks (`orphelins`), threshold for knots (`seuil`), matrix entries (`cases`), second audit (`arbitre2`) |
+
+Each subfolder has a `REPORT.md` or `AUDIT.md` (in French) and its programs. The paths written inside the reports refer to the working environment where they were made; large data files are compressed (`.gz`). The programs are in Python or C++, with no special libraries except where stated.
+
+## What would help
+
+A review by a specialist of q-deformed rationals or of rational knots. Please [open an issue](https://github.com/cedrati/jones-rational-coincidences/issues), in English or French.

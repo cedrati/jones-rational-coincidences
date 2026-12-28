@@ -1,6 +1,9 @@
 # Briques — d'où viennent les coïncidences $S_{a/s}=S_{b/s}$ pour $s$ composé ?
 
-*Agent « briques », 28 déc. 2026. Dossier : `research/2-composite-denominators/briques/`. Rien n'a été écrit dans `.`, rien n'a été publié.*
+> **Corrections (audit du 28 déc. 2026, `../../3-exact-slope/audit/AUDIT.md`).** (1) La loi « 7q : q ≡ ±1, ±2 mod 7 » est **fausse telle qu'énoncée** : 14 et 35 n'ont aucune coïncidence. Énoncé corrigé, et sens « si » prouvé, dans `../../4-laws-and-moves/loi3q/REPORT.md` : q ≡ ±1, ±2 mod 7 et q ∉ {2, 5}. (2) « L'exception 17 s'explique » va trop loin : l'absence de coïncidence pour 68 est une recherche exhaustive, et elle se déduit des invariants prouvés (même degré, même a* − a). (3) L'exemple 228, annoncé prouvé, n'avait pas de script ; l'audit l'a prouvé symboliquement.
+
+
+*Agent « briques », 28 déc. 2026. Dossier : `/home/claude/note43_composes/briques/`. Rien n'a été écrit dans `/home/claude/jones`, rien n'a été publié.*
 
 Statuts : **PROUVÉ** (preuve écrite ici, ou identité symbolique vérifiée exactement), **CALCULÉ** (calcul exact sur une plage finie), **CONJECTURÉ**. Nous ne revendiquons aucune nouveauté : la recherche bibliographique a été très courte (KMRWY arXiv:2403.08446 ; littérature sur les « fence posets », dont $S$ est le polynôme de rang — McConville–Sagan–Smyth, Oğuz–Ravichandran — non lue en détail).
 

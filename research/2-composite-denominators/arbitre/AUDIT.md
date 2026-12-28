@@ -1,6 +1,6 @@
 # Audit contradictoire : dénominateurs des q-rationnels (28 déc. 2026)
 
-Tout se trouve dans `research/2-composite-denominators/arbitre/`. Les programmes ont été écrits sans reprendre le code de `census.cpp` ni celui de `check.py`. J'ai seulement lu `census.cpp` pour connaître sa convention de représentants et sa définition de « allowed ».
+Tout se trouve dans `/home/claude/note43_composes/arbitre/`. Les programmes ont été écrits sans reprendre le code de `census.cpp` ni celui de `check.py`. J'ai seulement lu `census.cpp` pour connaître sa convention de représentants et sa définition de « allowed ».
 
 ## Méthode (indépendante)
 

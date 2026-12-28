@@ -1,7 +1,7 @@
 from rho import *
 import sys
 nl=0;bad=0;dedeq=0;dedopp=0;dedother=0;pairs=0
-for line in open('research/2-composite-denominators/eq3000.txt'):
+for line in open('/home/claude/note43_composes/eq3000.txt'):
     v=list(map(int,line.split())); s=v[0]; A=v[1:]; nl+=1
     inv_={}
     data=[]
