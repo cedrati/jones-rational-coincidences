@@ -50,7 +50,7 @@ Lean 4.37, Mathlib b19a33db, `lean -M 5500 Lens.lean`. **Aucun `sorry`.** `#prin
 | `Lens.crt_step` | Restes chinois pour « être un carré modulo » |
 | **`Lens.square_of_dvd`** | $p$ impair, $\gcd(q,p)=1$, $p\mid(r-q)(qr-1)$ $\Rightarrow$ $\exists n,\ p\mid n^2-qr$. Récurrence par `Nat.recOnPosPrimePosCoprime` |
 | `Lens.isSquare_zmod` | La même chose dans `ZMod p` : `IsSquare (q*r : ZMod p)` |
-| **`Lens.square_of_trace`** | Le pont avec l'étape 5 de la note A : si $p\mid qd+1$, $p\mid rd'+1$ et $p\mid(d-q)-(d'-r)$ (égalité des traces de $[[-q,*],[p,d]]$ et $[[-r,*],[p,d']]$ modulo $p$), alors $qr$ est un carré modulo $p$ |
+| **`Lens.square_of_trace`** | Le pont avec l'étape 5 de la note A : si $p\mid qd+1$, $p\mid rd'+1$ et $p\mid(d-q)-(d'-r)$ (égalité des traces de $\begin{pmatrix}-q&\ast\cr p&d\end{pmatrix}$ et $\begin{pmatrix}-r&\ast\cr p&d'\end{pmatrix}$ modulo $p$), alors $qr$ est un carré modulo $p$ |
 
 **Ce que Lean ne dit pas :**
 - les étapes 1 à 4 de la note A (l'égalité des polynômes de Jones entraîne l'égalité des traces modulo $p$). Elles ne sont pas formalisées dans `/home/claude/jones/lean`, et `THEOREM.md` le dit : « Not yet checked by Lean » ;

@@ -6,7 +6,7 @@
 
 ## 1. Quatre dérivées suffisent jusqu'à 30 000 (CALCULÉ)
 
-Programme `depth.cpp` : un représentant par classe $\{a,-1/a\}$, regroupement par $(N, a^\ast-a)$, égalité de $S$ testée par hachage en deux points modulo $2^{61}-1$, puis premier ordre $k$ où les dérivées diffèrent (jets exacts modulo deux grands premiers). Sorties `w*.txt` (témoins) et `h*.txt` (histogrammes).
+Programme `depth.cpp` : un représentant par classe $\lbrace a,-1/a\rbrace$, regroupement par $(N, a^\ast-a)$, égalité de $S$ testée par hachage en deux points modulo $2^{61}-1$, puis premier ordre $k$ où les dérivées diffèrent (jets exacts modulo deux grands premiers). Sorties `w*.txt` (témoins) et `h*.txt` (histogrammes).
 
 | Dénominateurs | Paires à départager | Séparées à l'ordre 2 | à l'ordre 3 | à l'ordre 4 | à l'ordre ≥ 5 |
 | --- | --- | --- | --- | --- | --- |
