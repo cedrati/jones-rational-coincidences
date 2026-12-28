@@ -65,33 +65,63 @@ $$Z=\begin{pmatrix}1&-1 \cr 1&0\end{pmatrix}.$$
 
 Le théorème 3.5 de [KMRWY] donne la réciproque pour tout dénominateur. La description est donc complète aussi pour ces puissances.
 
-## 5. Les autres dénominateurs
+**Comptage.** Pour $p$ premier, les polynômes de $1/p,\dots,(p-1)/p$ prennent exactement $(p+1)/2$ valeurs différentes si $p\equiv1$ modulo 4, et $(p-1)/2$ si $p\equiv3$ modulo 4. [KMRWY] montre que ce comptage équivaut à la conjecture (leur (2.12)). Il est donc maintenant vrai. Exemple : 9 valeurs pour 17, 11 valeurs pour 23.
+
+## 5. Une règle plus forte : la pente exacte
+
+Le lemme 2 donne un reste. En fait, la pente est connue exactement.
+
+> **Théorème 5.** Soient $0<a<s$, avec $a$ premier avec $s$. Soient $N$ le degré du polynôme $S$ de $a/s$, et $a^\ast$ l’inverse de $a$ modulo $s$, pris entre 1 et $s-1$. Alors $S$ a pour coefficient dominant 1, et
+> $$2\thinspace S'(1)=N\thinspace s+a^\ast-a.$$
+
+> **Corollaire 6.** Si $a/s$ et $b/s$ ont le même polynôme ($0<a,b<s$), ils ont le même degré, et $a^\ast-a=b^\ast-b$ exactement, comme nombres entiers.
+
+*Exemple.* Pour $2/7$ : $N=4$ et $a^\ast=4$, donc $2S'(1)=28+4-2=30$, et on a bien $S'(1)=15$.
+
+*Preuve du théorème 5.* On écrit $x=a/s+1=c_1-1/(c_2-\cdots)$, et on note $K$ la liste des chiffres après le premier. Alors $S$ est le numérateur de la fraction donnée par $K$. Trois faits, prouvés par récurrence sur $K$ :
+
+1. ce numérateur a pour coefficient dominant 1 et pour degré $N=\sum_{i\ge2}(c_i-1)$ ;
+2. la relation du lemme 2 vaut avec $k=N$ ;
+3. en $q=1$, la matrice produit de $K$ a des coefficients entre des bornes fixes, donc son coefficient en bas à gauche vaut $s-a$, et celui en haut à droite $a^\ast-s$.
+
+On assemble ces trois faits. ∎
+
+**Le corollaire 6 est strictement plus fort que le théorème 1.** Pour $s=72$, les fractions $47/72$ et $11/72$ vérifient le théorème 1 et ont le même degré 12, mais $a^\ast-a$ vaut $-24$ pour l’une et $48$ pour l’autre. En dessous de $s=3000$, parmi les 932 679 paires permises par le théorème 1 (comptées aux symétries connues près), le corollaire 6 en exclut 890 755, soit 95,5 % (calculé).
+
+## 6. Les autres dénominateurs
 
 La règle est nécessaire, pas suffisante.
 
 - **Elle permet d’autres paires.** [KMRWY] montre que $5/24$ et $11/24$ ont le même polynôme. Ici $(5-11)(5\cdot11+1)=-6\cdot56$ : le facteur 3 de 24 va dans le premier nombre, et le facteur 8 dans le second.
 - **Elle ne les crée pas.** 8 divise $(1-3)(1\cdot3+1)=-8$, mais $1/8$ et $3/8$ ont des polynômes différents.
 
-**Questions ouvertes.** Pour un dénominateur composé, quelles paires permises par la règle ont vraiment le même polynôme ? Lasker calcule aussi la dérivée seconde en $q=1$ : donne-t-elle une autre condition ? Nous ne l’avons pas étudié.
+**Observations (calculées, non prouvées).**
 
-## 6. Ce qui est prouvé, et comment
+- **Dérivées.** En dessous de $s=12000$, deux polynômes sont égaux exactement quand ils ont le même degré et les quatre mêmes premières dérivées en $q=1$, sous une forme adaptée. Trois ne suffisent pas : $1115/3196$ et $1251/3196$ ont le même degré et les trois mêmes premières dérivées, mais des polynômes différents.
+- **Lois de congruence.** En dessous de $s=12000$, avec $q$ premier : $3q$ a des coïncidences que la conjecture ne prévoit pas exactement quand $q\equiv\pm1$ modulo 9 ; $5q$ exactement quand $q\equiv\pm1$ modulo 25 ; $4q$ exactement quand $q\equiv\pm1$ modulo 16, sauf $q=17$. Aucune puissance de 2 n’a de telles coïncidences.
+
+**Questions ouvertes.** Une règle complète pour les dénominateurs composés. Une preuve de ces lois.
+
+## 7. Ce qui est prouvé, et comment
 
 | Énoncé | Statut |
 | --- | --- |
-| Lemme 2, théorème 1, corollaires 3 et 4 | Prouvés ci-dessus, et vérifiés par Lean |
+| Lemme 2, théorème 1, corollaires 3 et 4, théorème 5, corollaire 6 | Prouvés ci-dessus, et vérifiés par Lean |
+| Le comptage de la section 4 | Découle du corollaire 3 et de [KMRWY]. Vérifié pour tous les premiers inférieurs à 2000 |
 | La définition de la section 1 donne exactement un polynôme pour chaque rationnel | Vérifié par Lean |
 | Le sens « si » de la conjecture | Théorème de [KMRWY]. Nous ne l’avons pas refait en Lean |
-| 48 517 fractions avec $s<400$, et 10 655 paires avec $s<260$ | Calculé ([`check.py`](check.py)). C’est un contrôle, pas une preuve |
+| 48 517 fractions avec $s<400$, et 10 655 paires avec $s<260$ ; le théorème 5 sur les mêmes 48 517 fractions | Calculé ([`check.py`](check.py)). C’est un contrôle, pas une preuve |
 
 - [`Arithmetic.lean`](../lean/Arithmetic.lean) : les matrices, la pente et la divisibilité.
 - [`Published.lean`](../lean/Published.lean) : la définition publiée, et les énoncés finaux `general`, `conjecture_1_2` et `prime_power`. Une valeur imprimée dans l’article, pour $7/5$, est retrouvée comme test.
-- [`compilation_denominators.log`](../lean/compilation_denominators.log) : versions, commandes, et empreintes SHA-256 des deux fichiers.
+- [`Exact.lean`](../lean/Exact.lean) : le théorème 5 (`exact_slope`) et le corollaire 6 (`equal_den`).
+- [`compilation_denominators.log`](../lean/compilation_denominators.log) : versions, commandes, et empreintes SHA-256 des trois fichiers.
 
 Lean vérifie les preuves. Il ne peut pas vérifier que nos définitions sont celles de l’article. À comparer : `hj`, `Mneg`, `col` et `IsDen`, au début de `Published.lean`.
 
-## 7. Ce qui était déjà connu
+## 8. Ce qui était déjà connu
 
-- **La pente.** Le lemme 2 découle des formules de J. Lasker pour les dérivées en $q=1$ ([L], lemme 6.1 et corollaire 6.2). Notre preuve est directe, mais la formule n’est pas nouvelle.
+- **La pente.** Le théorème 5 est, aux conventions près, le lemme 6.1 de J. Lasker [L], dans la version arXiv. Il y est énoncé pour le numérateur. Lu pour le dénominateur, avec la profondeur égale à notre degré $N$, c’est exactement le théorème 5. La formule n’est donc pas nouvelle. Notre apport est une preuve directe, vérifiée par Lean, et son usage pour la conjecture. Nous n’avons pas pu accorder le corollaire 6.2 de [L] avec nos calculs : pour $1/3$, il donne $3/2$, alors que $S'(1)=3$. Nous n’avons pas lu la version parue dans la revue, qui peut différer.
 - **La conjecture.** Nous avons cherché les articles qui citent [KMRWY] ou [L]. Nous n’y avons trouvé ni preuve de la conjecture, ni usage de la pente pour elle. La recherche était limitée : cela ne prouve pas qu’il n’y en a pas.
 
 **Le lien avec les nœuds.** La même famille de polynômes donne les polynômes de Jones des nœuds rationnels. La [note A](../twins/THEOREM.fr.md) démontre pour eux une règle semblable, avec $ab-1$ à la place de $ab+1$.

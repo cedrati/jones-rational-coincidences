@@ -65,33 +65,63 @@ $$Z=\begin{pmatrix}1&-1 \cr 1&0\end{pmatrix}.$$
 
 Theorem 3.5 of [KMRWY] gives the converse for every denominator. So the description is complete for these prime powers too.
 
-## 5. Other denominators
+**Counting.** For a prime $p$, the polynomials of $1/p,\dots,(p-1)/p$ take exactly $(p+1)/2$ different values if $p\equiv1$ modulo 4, and $(p-1)/2$ if $p\equiv3$ modulo 4. [KMRWY] shows that this count is equivalent to the conjecture (their (2.12)). So it now holds. Example: 9 values for 17, 11 values for 23.
+
+## 5. A stronger rule: the exact slope
+
+Lemma 2 gives a remainder. In fact the slope is known exactly.
+
+> **Theorem 5.** Let $0<a<s$, with $a$ prime to $s$. Let $N$ be the degree of the polynomial $S$ of $a/s$, and $a^\ast$ the inverse of $a$ modulo $s$, taken between 1 and $s-1$. Then $S$ has leading coefficient 1, and
+> $$2\thinspace S'(1)=N\thinspace s+a^\ast-a.$$
+
+> **Corollary 6.** If $a/s$ and $b/s$ have the same polynomial ($0<a,b<s$), then they have the same degree, and $a^\ast-a=b^\ast-b$ exactly, as integers.
+
+*Example.* For $2/7$: $N=4$ and $a^\ast=4$, so $2S'(1)=28+4-2=30$, and indeed $S'(1)=15$.
+
+*Proof of Theorem 5.* Write $x=a/s+1=c_1-1/(c_2-\cdots)$, and let $K$ be the list of the digits after the first one. Then $S$ is the numerator of the fraction given by $K$. Three facts, proved by induction on $K$:
+
+1. this numerator has leading coefficient 1 and degree $N=\sum_{i\ge2}(c_i-1)$;
+2. the relation of Lemma 2 holds with $k=N$;
+3. at $q=1$, the product matrix of $K$ has entries between fixed bounds, so its lower left entry is $s-a$ and its upper right entry is $a^\ast-s$.
+
+Put these together. ∎
+
+**Corollary 6 is strictly stronger than Theorem 1.** For $s=72$, the fractions $47/72$ and $11/72$ satisfy Theorem 1 and have the same degree 12, but $a^\ast-a$ is $-24$ for one and $48$ for the other. Below $s=3000$, among the 932,679 pairs allowed by Theorem 1 (counted up to the known symmetries), Corollary 6 excludes 890,755, that is 95.5 % (computed).
+
+## 6. Other denominators
 
 The rule is necessary, not sufficient.
 
 - **It allows more pairs.** [KMRWY] shows that $5/24$ and $11/24$ have the same polynomial. Here $(5-11)(5\cdot11+1)=-6\cdot56$: the factor 3 of 24 goes into the first number, and the factor 8 into the second.
 - **It does not create them.** 8 divides $(1-3)(1\cdot3+1)=-8$, but $1/8$ and $3/8$ have different polynomials.
 
-**Open questions.** Which pairs allowed by the rule really have the same polynomial, for a composite denominator? Lasker also computes the second derivative at $q=1$: does it give another condition? We have not studied it.
+**Observations (computed, not proved).**
 
-## 6. What is proved, and how
+- **Derivatives.** Below $s=12000$, two polynomials are equal exactly when they have the same degree and the same first four derivatives at $q=1$, in a suitable form. Three are not enough: $1115/3196$ and $1251/3196$ have the same degree and the same first three derivatives, but different polynomials.
+- **Congruence laws.** Below $s=12000$, with $q$ prime: $3q$ has coincidences that the conjecture does not predict exactly when $q\equiv\pm1$ modulo 9; $5q$ exactly when $q\equiv\pm1$ modulo 25; $4q$ exactly when $q\equiv\pm1$ modulo 16, except $q=17$. No power of 2 has such coincidences.
+
+**Open questions.** A complete rule for composite denominators. A proof of these laws.
+
+## 7. What is proved, and how
 
 | Statement | Status |
 | --- | --- |
-| Lemma 2, Theorem 1, Corollaries 3 and 4 | Proved above, and checked by Lean |
+| Lemma 2, Theorem 1, Corollaries 3 and 4, Theorem 5, Corollary 6 | Proved above, and checked by Lean |
+| The counting in Section 4 | Follows from Corollary 3 and [KMRWY]. Checked for all primes below 2000 |
 | The definition of Section 1 gives exactly one polynomial for each rational | Checked by Lean |
 | The "if" part of the conjecture | Theorem of [KMRWY]. We did not redo it in Lean |
-| 48,517 fractions with $s<400$, and 10,655 pairs with $s<260$ | Computed ([`check.py`](check.py)). This is a check, not a proof |
+| 48,517 fractions with $s<400$, and 10,655 pairs with $s<260$; Theorem 5 on the same 48,517 fractions | Computed ([`check.py`](check.py)). This is a check, not a proof |
 
 - [`Arithmetic.lean`](../lean/Arithmetic.lean): the matrices, the slope and the divisibility.
 - [`Published.lean`](../lean/Published.lean): the published definition, and the final statements `general`, `conjecture_1_2` and `prime_power`. A value printed in the paper, for $7/5$, is found again as a test.
-- [`compilation_denominators.log`](../lean/compilation_denominators.log): versions, commands, and SHA-256 of the two files.
+- [`Exact.lean`](../lean/Exact.lean): Theorem 5 (`exact_slope`) and Corollary 6 (`equal_den`).
+- [`compilation_denominators.log`](../lean/compilation_denominators.log): versions, commands, and SHA-256 of the three files.
 
 Lean checks the proofs. It cannot check that our definitions are those of the paper. Please compare them: `hj`, `Mneg`, `col` and `IsDen`, at the start of `Published.lean`.
 
-## 7. What was already known
+## 8. What was already known
 
-- **The slope.** Lemma 2 follows from the formulas of J. Lasker for the derivatives at $q=1$ ([L], Lemma 6.1 and Corollary 6.2). Our proof is direct, but the formula is not new.
+- **The slope.** Theorem 5 is, up to conventions, Lemma 6.1 of J. Lasker [L], in the arXiv version. There it is stated for the numerator. Read for the denominator, with the depth equal to our degree $N$, it is exactly Theorem 5. So the formula is not new. Our contribution is a direct proof, checked by Lean, and its use for the conjecture. We could not reconcile Corollary 6.2 of [L] with our computations: for $1/3$ it gives $3/2$, while $S'(1)=3$. We did not read the journal version, which may differ.
 - **The conjecture.** We looked for papers that cite [KMRWY] or [L]. We found no proof of the conjecture, and no use of the slope for it. The search was limited: this does not prove that there is none.
 
 **The link with knots.** The same family of polynomials gives the Jones polynomials of rational knots. [Note A](../twins/THEOREM.md) proves a similar rule for them, with $ab-1$ in place of $ab+1$.

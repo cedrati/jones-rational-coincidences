@@ -2,6 +2,7 @@ Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8
 Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a v4.37.0
 ef37b6069a544aadbafe25ff6bbfdcbe2b83ffb0ae7c820e79786abf2d89dd36  Arithmetic.lean
 11f1c0faa8f07fb526da1e17844c44cf5e6e2bd61170fb2320c309575ef0a091  Published.lean
+a04645ff8f5f9bdb05bfdb09fae36d5ba711c0f819860d0b334c2601cb725c0f  Exact.lean
 $ lean -o Arithmetic.olean Arithmetic.lean
 'QRat.arithmetic_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QRat.exists_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -13,4 +14,11 @@ $ lean -o Published.olean Published.lean
 'QRat.conjecture_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QRat.prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QRat.example_7_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -o Exact.olean Exact.lean
+'QRat.exact_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QRat.exact_slope'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QRat.equal_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QRat.equal_den'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QRat.inverse_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0

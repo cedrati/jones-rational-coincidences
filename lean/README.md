@@ -55,6 +55,7 @@ This is [another result](../denominators/README.md), independent of the countere
 | --- | --- |
 | [`Arithmetic.lean`](Arithmetic.lean) | The matrices, the slope at $q=1$ and the divisibility |
 | [`Published.lean`](Published.lean) | The definition printed in arXiv:2403.08446, the proof that it gives exactly one polynomial for each rational, and the theorems `general`, `conjecture_1_2` and `prime_power` |
+| [`Exact.lean`](Exact.lean) | The exact slope: `exact_slope` and `equal_den` (Theorem 5 and Corollary 6 of the note) |
 
 Same axioms, no `sorry`. The output, the versions and the SHA-256 of the files are in [`compilation_denominators.log`](compilation_denominators.log). Lean does not say that `hj`, `Mneg`, `col` and `IsDen` are a faithful reading of the paper: please compare them. The "if" part of the conjecture is not in these files.
 

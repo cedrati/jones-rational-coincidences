@@ -1,4 +1,4 @@
-Lemma 2: exact for the 48517 fractions with s < 400
+Lemma 2 and Theorem 5: exact for the 48517 fractions with s < 400
 Theorem 1: exact for the 10655 pairs a < b < s < 260 with the same denominator
 Among them, 464 pairs with ab + 1 not a multiple of s (s is then composite)
 Not sufficient: s = 8, a = 1, b = 3

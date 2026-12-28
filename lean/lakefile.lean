@@ -7,4 +7,4 @@ require mathlib from git "https://github.com/leanprover-community/mathlib4" @ "b
 
 @[default_target]
 lean_lib Obstruction where
-  roots := #[`Parity, `Obstruction, `Orientations, `Criterion, `Pair943, `Counterexample, `Paper, `Arithmetic, `Published]
+  roots := #[`Parity, `Obstruction, `Orientations, `Criterion, `Pair943, `Counterexample, `Paper, `Arithmetic, `Published, `Exact]

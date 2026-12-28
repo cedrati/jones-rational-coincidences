@@ -38,8 +38,9 @@ for s in range(2, 400):
             S = denominator(a, s)
             assert sum(S) == s
             assert (2 * sum(i * v for i, v in enumerate(S)) - (pow(a, -1, s) - a)) % s == 0
+            assert S[-1] == 1 and 2 * sum(i * v for i, v in enumerate(S)) == (len(S) - 1) * s + pow(a, -1, s) - a
             n += 1
-print("Lemma 2: exact for the %d fractions with s < 400" % n)
+print("Lemma 2 and Theorem 5: exact for the %d fractions with s < 400" % n)
 
 pairs = other = 0
 for s in range(2, 260):

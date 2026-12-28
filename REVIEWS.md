@@ -45,7 +45,10 @@ This is [the note on q-deformed fractions](denominators/README.md).
 | --- | --- | --- | --- |
 | 27 Dec. 2026 | ChatGPT, first audit | The proof and `Arithmetic.lean` | The proof is confirmed. **Objection:** the file allowed a first digit 1, which the published definition does not. Asked for a link in Lean with this definition. Done, in `Published.lean` |
 | 27 Dec. 2026 | ChatGPT, second audit | `Published.lean` | No error found by reading. It could not run Lean, and asked for a complete log and a search of the literature. Done |
-| 27 Dec. 2026 | Lean 4 | The two files, from an empty folder | Checked: see [`the log`](lean/compilation_denominators.log) |
+| 28 Dec. 2026 | A Claude agent, with its own programs | All the data, the counts and the Lean definitions | No error found. New negative result: three derivatives at $q=1$ do not determine the polynomial |
+| 28 Dec. 2026 | A second Claude agent, with its own programs | Theorem 5 and its proof, and the observations of Section 6 | Confirmed, on all fractions with $s<2000$. **One law was wrong as first stated** (for $7q$): it is not in the note |
+| 28 Dec. 2026 | A Claude agent | The literature on the slope | Lemma 6.1 of Lasker, read for the denominator, is Theorem 5. His Corollary 6.2 does not agree with our computations |
+| 28 Dec. 2026 | Lean 4 | The three files, from an empty folder | Checked: see [`the log`](lean/compilation_denominators.log) |
 
 ## Still to do
 
