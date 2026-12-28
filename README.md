@@ -90,7 +90,7 @@ The proof is short, and Lean checks it from the published definition. The formul
 
 By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITATION.cff). Code and Lean proof: [Apache 2.0](LICENSE). Text, figures and data: [CC BY 4.0](LICENSE-TEXT.md).
 
-The question came from [homometrie](https://github.com/cedrati/homometrie), a study of different sets with the same distances: the same kind of question, for points on a line.
+The question came from [Homometry](https://github.com/cedrati/Homometry), a study of different sets with the same distances: the same kind of question, for points on a line. How these projects fit together: [my GitHub profile](https://github.com/cedrati).
 
 **Found a mistake?** Please [open an issue](https://github.com/cedrati/jones-rational-coincidences/issues), in English or French.
 

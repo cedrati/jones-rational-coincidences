@@ -88,7 +88,7 @@ La preuve est courte, et Lean la vérifie à partir de la définition publiée. 
 
 Par **Olivier Cedrati**, 2026, avec Claude (Anthropic). Voir [`CITATION.cff`](CITATION.cff). Code et preuve Lean : [Apache 2.0](LICENSE). Textes, figures et données : [CC BY 4.0](LICENSE-TEXT.md).
 
-La question vient de [homometrie](https://github.com/cedrati/homometrie), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne.
+La question vient de [Homometry](https://github.com/cedrati/Homometry), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne. Comment ces projets se répondent : [mon profil GitHub](https://github.com/cedrati).
 
 **Une erreur ?** [Ouvrez une « issue »](https://github.com/cedrati/jones-rational-coincidences/issues), en français ou en anglais.
 
