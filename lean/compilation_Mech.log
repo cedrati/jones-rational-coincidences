@@ -1,0 +1,15 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+All 17 other files of this folder compiled first, from an empty build folder, with lean -o.
+a679d64bcc453623f53cd375583a98689c8c23242e14d31be73129f6c132e773  Mech.lean
+62eb1e09d7980c9f24f9516320676a4f6cf07e2fedd58bd84e86419008ad8e11  F3.lean
+e523669c779f9f19a18b4325ac3326d07ce4dd286865e69c3521764f288ee01f  Golden.lean
+$ lean -o Mech.olean Mech.lean
+'Obstruction.Mech.univ_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.univ_laurent_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.univ_vec_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.F4v.F4_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.F4v.F5_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.F4v.F4_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mech.F4v.F5_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

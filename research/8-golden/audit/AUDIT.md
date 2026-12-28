@@ -1,6 +1,6 @@
 # Audit adverse de `note50_doree/REPORT.md` (« famille dorée »)
 
-> **Archive, 28 décembre 2026.** Cet audit précède la preuve Lean finale. La phrase « aucun théorème Lean n'énonce $J_a=u^{-1}\Sigma_{a-1}$ » n'est plus vraie : voir [`lean/Golden.lean`](../../../lean/Golden.lean) (`golden_T`, `golden_any`, `golden_converse`). Les chemins `/home/claude/…` désignent l'environnement de travail.
+> **Archive, 28 décembre 2026.** Cet audit précède la preuve Lean finale. La phrase « aucun théorème Lean n'énonce $J_a=u^{-1}\Sigma_{a-1}$ » n'est plus vraie : voir [`lean/Golden.lean`](../../../lean/Golden.lean) (`golden_T`, `golden_any`, `golden_converse`). Les chemins `/home/claude/…` désignent l'environnement de travail. F3 ne contient qu'une partie de la famille dorée ($p=2$), et non toute la famille comme écrit plus bas.
 
 *Agent « note52_audit_doree », 28 déc. 2026.*
 

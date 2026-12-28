@@ -1,6 +1,6 @@
 # What Lean checks
 
-Five results (the fifth with three more families): the counterexample 943 (first part), [the denominators of q-deformed fractions](#the-denominators-of-q-deformed-fractions), [note A on twin knots](#note-a-twin-knots), [the golden theorem](#the-golden-theorem), and [an arithmetic lemma on lens spaces](#lens-spaces-work-in-progress) (work in progress).
+Five results (the golden theorem comes with five more families and a general identity): the counterexample 943 (first part), [the denominators of q-deformed fractions](#the-denominators-of-q-deformed-fractions), [note A on twin knots](#note-a-twin-knots), [the golden theorem](#the-golden-theorem), and [an arithmetic lemma on lens spaces](#lens-spaces-work-in-progress) (work in progress).
 
 # The counterexample
 
@@ -72,7 +72,8 @@ Same axioms, no `sorry`. The output, the versions and the SHA-256 of the files a
 | [`Presentation.lean`](Presentation.lean) | $\rho$ depends only on the matrix: a normal form for words in $S$ and $T$, and the presentation $S^4=1$, $(ST)^3=S^2$ of $\mathrm{SL}_2(\mathbb Z)$ (`rep_congr`, `exists_word`) |
 | [`Doree.lean`](Doree.lean) | The quantum golden relation $K+Q=I$ and the vector identity |
 | [`Twisted.lean`](Twisted.lean) | Every matrix $`\begin{pmatrix}a&b\cr c&a+1\end{pmatrix}`$ of determinant 1 is $`gU\bar g^{-1}`$ (Euclidean descent) |
-| [`F3.lean`](F3.lean) | Three more families with the same form (§6 of the note): `F1_main`, `F2_main`, `F3_main`, and the vector identities `F1_vec`, `F2_vec`, `F3_vec`. Output in [`compilation_F3.log`](compilation_F3.log) |
+| [`Mech.lean`](Mech.lean) | The identity $\mathrm{tr}(\rho(\gamma)Z)J(\gamma)=N_6\Sigma(\gamma\bar\gamma)$ for every word (§7 of the note): `univ_laurent`, `univ_laurent_top`; families F4 and F5: `F4_main`, `F5_main`. Output in [`compilation_Mech.log`](compilation_Mech.log) |
+| [`F3.lean`](F3.lean) | Families F1, F2, F3, with the same form (§6 of the note): `F1_main`, `F2_main`, `F3_main`, and the vector identities `F1_vec`, `F2_vec`, `F3_vec`. Output in [`compilation_F3.log`](compilation_F3.log) |
 | [`Golden.lean`](Golden.lean) | Bar, unitarity, `golden_T`, `golden_any`, `golden_converse`, examples $s=5$, $11$, and $7$ (impossible) |
 
 Same axioms, no `sorry`, no `native_decide`. Output, versions and SHA-256 in [`compilation_golden.log`](compilation_golden.log). The mirror case of the converse is only computed.

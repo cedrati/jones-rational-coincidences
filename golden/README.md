@@ -73,50 +73,87 @@ Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Output and SHA-256 in 
 - **A remark, not a result.** For every $\gamma$, $J(\gamma)=\Sigma(\gamma U^{-1})-\Sigma(\gamma\bar U)$. It is close to Wakui's formula, and we do not claim it.
 - **The literature search** (about twenty papers, see [research/8-golden](../research/8-golden/)) found neither the theorem nor its converse.
 
-## 6. Three more families, with a knot as remainder
+## 6. More families, with a knot as remainder
 
 *Added on 28 December 2026. Status: **proved and checked by Lean**, except where stated. Read by AI only.*
 
-The census below $s=3000$ has 777 classes of coincidences between a Jones polynomial and a quantum denominator; 382 are not golden (classes, not couples $(s,a)$). Three infinite families among them are now proved, with the **same form** as the golden theorem: $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, exactly.
+The census below $s=3000$ has 777 pairs (knot, fraction) where a Jones polynomial coincides with a quantum denominator; 382 are not golden. Five infinite families are now proved, with the **same form** as the golden theorem: $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, exactly.
 
 | Family | $s$ | $a$ (knot side) | $b$ (fraction side) | Range |
 | --- | --- | --- | --- | --- |
 | F1 | $n^3+2n^2+n+1$ | $n^2+n+1$ | $n^2$ | $n\ge2$ |
 | F2 | $n^3-2n^2+n-1$ | $n^2-2n$ | $n^2-n-1$ | $n\ge3$ |
 | F3 | $p^2mn-1$, with $m=k+1$, $n=k+p+1$ | $n(pm-1)$ | $a+p$ | $p\ge2$, $k\ge1$ |
+| F4 | $n^3x+n^3-n^2x^2+n^2x+2n^2-2nx^2-nx+n-x^2-x+1$ | $(n-x)(nx+n+x+2)$ | $a-n-1$ | $0\le x\le n-1$ |
+| F5 | $q^5+4q^4+5q^3+4q^2+4q+1$ | $q^4+4q^3+4q^2+2q+3$ | $a+q+1$ | $q\ge2$ |
 
-Examples: F1 with $n=2$ gives $s=19$, $a=7$, $b=4$; F3 with $p=3$, $k=1$ gives $s=89$, $a=25$, $b=28$.
+Examples: F1 with $n=2$ gives $s=19$, $a=7$, $b=4$; F3 with $p=3$, $k=1$ gives $s=89$, $a=25$, $b=28$; F4 with $n=3$, $x=1$ gives $s=65$, $a=18$, $b=14$; F5 with $q=2$ gives $s=161$, $a=71$, $b=74$. **F4 contains F1**: it is the case $x=n-1$.
 
-**The remainder is a knot.** In each case the proof gives a vector identity of the same shape as in §3,
+**The remainder is a knot or a link.** In each case the proof gives a vector identity of the same shape as in §3,
 ```math
 \rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=\lambda\,e_1+u^{-1}\rho(\gamma_b)\thinspace e_1 .
 ```
-For the golden family, $\lambda=1$. For F1, F2 and F3, $\lambda$ is, up to a power of $u$ and a mirror image, the Jones polynomial of the **torus link** $T(2,m)$ (the chain of $m$ half-twists between two strands), with $m=n+1$, $n-1$ and $p$. Since $T(2,1)$ is the trivial knot, all four families have the same shape: **a coincidence up to a small torus knot**.
+For the golden family, $\lambda=1$. For the five families, $\lambda$ is, up to a power of $u$ and a mirror image, the Jones polynomial of the **torus link** $T(2,m)$ (the chain of $m$ half-twists between two strands), with $m=n+1$ (F1 and F4), $n-1$ (F2), $p$ (F3) and $q+1$ (F5). Since $T(2,1)$ is the trivial knot, the golden family and these five have the same shape: **an exact coincidence, with a torus knot or link as remainder**.
 
 | Statement | Status |
 | --- | --- |
-| The vector identity, for all integers $p,k$ (F3) and $n$ (F1, F2) | **Checked by Lean**: `F3_vec`, `F1_vec`, `F2_vec` in [`lean/F3.lean`](../lean/F3.lean) |
-| $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, for any words representing the matrices | **Checked by Lean**: `F3_main`, `F1_main`, `F2_main` |
-| $\lambda$ is the Jones polynomial of $T(2,m)$ | **Proved** by a one-line computation, not in Lean; **computed** in 38 cases |
-| The families match the continued fractions $[p,k,1,k+p-1,1,p-1]\leftrightarrow[p,k+p+1,k,1,p-1]$ (F3), $[n,1,n,n]\leftrightarrow[n+2,n-1,n+1]$ (F1), $[n,n-2,1,n-2]\leftrightarrow[n-1,n+1,n-2]$ (F2) | **Computed** (sympy and numerically) |
+| The vector identity, for all integer values of the parameters | **Checked by Lean**: `F3_vec`, `F1_vec`, `F2_vec` in [`lean/F3.lean`](../lean/F3.lean); `F4_vec`, `F5_vec` in [`lean/Mech.lean`](../lean/Mech.lean) |
+| $J(\gamma_a)=u^{-1}\Sigma(\gamma_b)$, for any words representing the matrices | **Checked by Lean**: `F1_main` to `F5_main`, in the ranges of the table |
+| $\lambda$ is the Jones polynomial of $T(2,m)$ | **Proved** by a one-line computation, not in Lean; **computed** in 38 cases for F3 |
+| The families match the continued fractions $[p,k,1,k+p-1,1,p-1]\leftrightarrow[p,k+p+1,k,1,p-1]$ (F3), $[n,1,n,n]\leftrightarrow[n+2,n-1,n+1]$ (F1), $[n,n-2,1,n-2]\leftrightarrow[n-1,n+1,n-2]$ (F2), $[n,1,x,n-1-x,1,n]\leftrightarrow[n+1,n-1-x,1,x,n+1]$ (F4), $[q,q+1,1,q,q-1,q+2]\leftrightarrow[q,q+3,q-1,q,q+2]$ (F5) | **Computed** (sympy and numerically) |
 | 330 instances of F3 (all with $s<20{,}000$, and random ones up to $s\approx4\cdot10^{10}$), with another word for each matrix | **Computed**, exactly |
 
-Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Output in [`lean/compilation_F3.log`](../lean/compilation_F3.log). Working notes: [research/10-families](../research/10-families/REPORT.md).
+Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Output in [`lean/compilation_F3.log`](../lean/compilation_F3.log) and [`lean/compilation_Mech.log`](../lean/compilation_Mech.log). Working notes: [research/10-families](../research/10-families/REPORT.md) and [research/11-identity](../research/11-identity/REPORT.md).
 
 **What this does not say.**
-- **The proof is a computation, not an explanation.** It treats $u^p$ and $u^k$ as independent variables and checks an identity of rational functions. We did not find a mechanism like the golden relation $K+Q=I$ for these families.
+- **The proof is a computation, not an explanation.** It treats powers such as $u^p$ and $u^k$ as independent variables and checks an identity of rational functions. We did not find a mechanism like the golden relation $K+Q=I$ for these families, and the identity of §7 does not give them.
 - **F3 does not contain the golden family.** They overlap only for $p=2$ ($s=31, 59, 95,\ldots$). For these $s$, both identities hold, with two different fractions on the right.
-- **Most of the census is still unexplained.** About 302 non-golden classes below 3,000 lie outside F1, F2 and F3, and 162 of the 369 exact non-golden pairs below 200 have a remainder that is not a torus link.
+- **Most of the census is still unexplained.** Counted by polynomial instead of by pair, there are 767 classes below 3,000: 395 golden, 92 non-golden in F1 to F5, and 280 outside. Of these 280, 31 have a torus remainder and 249 do not (**computed**).
 - **Novelty:** a light search only.
 
-## 7. Open questions
+## 7. One identity for every fraction, and the golden case inside it
 
-- **One mechanism?** We conjecture that a single "torus remainder" mechanism contains the golden family, F1, F2 and F3. We have no two-parameter family containing both the golden family and F3.
+*Added on 28 December 2026. Status: **the identity is checked by Lean**; its consequences are written proofs. Read by AI only.*
+
+The golden theorem is the simplest case of an identity that holds for **every** matrix $\gamma$ of $\mathrm{SL}_2(\mathbb Z)$, so for every fraction. Put
+```math
+Z=\begin{pmatrix}1&-\delta\cr -\delta&-1\end{pmatrix},\qquad N_6=\delta^2+1=u^2-1+u^{-2},\qquad P(\gamma)=\frac{\mathrm{tr}\,(\rho(\gamma)Z)}{N_6}.
+```
+
+> **Identity.** For every $\gamma$ in $\mathrm{SL}_2(\mathbb Z)$,
+> $$P(\gamma)\thinspace J(\gamma)=\Sigma(\gamma\bar\gamma).$$
+
+In words: **the Jones polynomial, times a simple factor $P$, is a quantum denominator**, that of $\gamma\bar\gamma$, up to a sign and a power of $u$. When $a^\ast=a$, that is $a^2\equiv1$, both sides are zero and the identity says nothing.
+
+**Why.** $Z$ is the quantum version of the reflection $\mathrm{diag}(1,-1)$: unitarity gives $Z\rho(\gamma)Z^{-1}=\rho(\bar\gamma)$, and $Z^2=N_6I$. So $K=\rho(\gamma)Z$ satisfies $K^2=N_6\thinspace\rho(\gamma\bar\gamma)$ and $\det K=-N_6$. The rule of Cayley–Hamilton for 2 × 2 matrices, $K^2=\mathrm{tr}(K)K-\det(K)I$, applied to $e_1$, is the identity: the second coordinate of $Ke_1$ is $J(\gamma)$, because $Ze_1$ is the vector $(1,-\delta)$ of §3.
+
+**What $P$ is.** A Laurent polynomial with integer coefficients, unchanged by $u\leftrightarrow u^{-1}$, with $P=a-a^\ast$ at $u=1$. (Symmetry: $\mathrm{tr}(\rho(\bar\gamma)Z)=\mathrm{tr}(Z\rho(\gamma))$. Integrality: $\mathrm{tr}(K)^2=N_6(\mathrm{tr}\thinspace\rho(\gamma\bar\gamma)-2)$, and $u^2N_6=u^4-u^2+1$ is irreducible.)
+
+**The golden case is exactly $P=-1$.**
+- If $P=-1$, then $a-a^\ast=-1$, so $a^2+a\equiv1$.
+- Conversely, if $a^\ast=a+1$, step 2 of §3 gives $\gamma=gU\bar g^{-1}$; $P$ does not change under this operation, and $P(U)=-1$.
+- Then the identity reads $J(\gamma_a)=-\Sigma(\gamma_a\bar\gamma_a)=u^{-1}\Sigma(\gamma_{a-1})$: this is the golden theorem again. The relation $K+Q=I$ of §3 is Cayley–Hamilton with $P=-1$.
+
+| Statement | Status |
+| --- | --- |
+| $\mathrm{tr}(\rho(\gamma)Z)\thinspace J(\gamma)=N_6\thinspace\Sigma(\gamma\bar\gamma)$, for every word | **Checked by Lean**: `univ_laurent` in [`lean/Mech.lean`](../lean/Mech.lean) (and `univ_laurent_top` for the numerators) |
+| $P$ is an integer Laurent polynomial, symmetric, equal to $a-a^\ast$ at $u=1$ | **Proved** on paper; **computed** in 148 cases |
+| Golden if and only if $P=-1$ | **Proved** on paper, with step 2 of §3 (checked by Lean) |
+
+**What was already known.** The matrix $Z$ and the extension of the quantum action to determinant $-1$ are in Jouteur [J], in another normalisation, with the symmetry of the traces in determinant $-1$ and the positivity of their coefficients, up to sign and a power of $q$. She also quantises the equation $x^2+x-1=0$. Jouteur, Paris-Romaskevich and Thomas [JPT] obtain the Jones polynomial of the same fraction with such a matrix. We did not find the identity itself in a light search; its proof is short, and we do not claim that it is new.
+
+**A limit (proved on paper).** This identity alone gives a coincidence with the same $s$ only when $a-a^\ast=\pm1$ modulo $s$, that is, for the golden family and its mirror form. It does not give F1 to F5. Another idea is needed.
+
+## 8. Open questions
+
+- **One mechanism for the torus remainders?** We do not know a common reason for F1 to F5. A regularity is observed (**computed**, 2,062 exact pairs out of 2,062 below 3,000): when the remainder is the torus link $T(2,m)$ with $\lvert m\rvert\ge2$, then $s\equiv\pm1 \pmod m$. (That $m=\pm(a-b)$ is automatic: set $u=1$.)
 - **The mirror converse**, and a version for links.
 
 ## References
 
 - **[KMRWY]** T. Kogiso, K. Miyamoto, X. Ren, M. Wakui, K. Yanagawa, *Arithmetic on q-deformed rational numbers*, Arnold Math. J. 11(3), 2025. [arXiv:2403.08446](https://arxiv.org/abs/2403.08446)
+- **[J]** P. Jouteur, *Symmetries of the q-deformed real projective line*, 2025. [arXiv:2503.02122](https://arxiv.org/abs/2503.02122)
+- **[JPT]** P. Jouteur, O. Paris-Romaskevich, A. Thomas, *Nuancing the uniqueness of q-rationals*, 2026. [arXiv:2607.22308](https://arxiv.org/abs/2607.22308)
 - **[LR]** R. Lawrence, O. Rosenstein, *Jones rational coincidences*, J. Knot Theory Ramifications 34(3), 2025. [arXiv:2105.13897](https://arxiv.org/abs/2105.13897)
 - **[MO]** S. Morier-Genoud, V. Ovsienko, *q-deformed rationals and q-continued fractions*, 2020. [arXiv:1812.00170](https://arxiv.org/abs/1812.00170)
 - **[S]** C. Squier, *The Burau representation is unitary*, Proc. AMS 90(2), 1984.
