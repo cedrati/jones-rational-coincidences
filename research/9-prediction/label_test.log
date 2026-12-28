@@ -1,0 +1,116 @@
+test worlds 155 Counter({'UNDETERMINED': 74, 'NON-BLOCKING': 67, 'BLOCKING': 14}) | future label (pairs p>1000 only): Counter({'UNDETERMINED': 74, 'NON-BLOCKING': 67, 'BLOCKING': 14})
+
+== ALL pairs: 81 determined, 14 BLOCKING
+ R00 b>=23                                      TP 13 FP 42 FN  1 TN  25 bal 0.651 acc 0.469
+ R01 b prime >=23                               TP 11 FP 38 FN  3 TN  29 bal 0.609 acc 0.494
+ R02 proper, b prime >=23                       TP 11 FP 36 FN  3 TN  31 bal 0.624 acc 0.519
+ R03 genus X0(b^2) >= 30                        TP 13 FP 42 FN  1 TN  25 bal 0.651 acc 0.469
+ R04 cf length 2 and b>=23                      TP  1 FP 11 FN 13 TN  56 bal 0.454 acc 0.704
+ R05 q^2 = +-1 mod c                            TP  0 FP  0 FN 14 TN  67 bal 0.500 acc 0.827
+ R06 world n <= 2 and b>=23                     TP  4 FP  2 FN 10 TN  65 bal 0.628 acc 0.852
+ R07 probe V+ rank >0, C=500                    TP  3 FP  0 FN 11 TN  67 bal 0.607 acc 0.864
+*R08 probe V+ rank >0, C=1000                   TP  7 FP  0 FN  7 TN  67 bal 0.750 acc 0.914
+ R09 probe V+ rank >0, C=2000                   TP 11 FP  0 FN  3 TN  67 bal 0.893 acc 0.963
+ R10 probe image rank >=4, C=2000               TP 13 FP  5 FN  1 TN  62 bal 0.927 acc 0.926
+ R11 probe image rank >=5, C=2000               TP 12 FP  1 FN  2 TN  66 bal 0.921 acc 0.963
+ R12 probe image rank >=4 and b>=23, C=2000     TP 12 FP  3 FN  2 TN  64 bal 0.906 acc 0.938
+ R13 probe: >=2 separated elements, C=2000      TP 11 FP  0 FN  3 TN  67 bal 0.893 acc 0.963
+
+== pairs p>1000: 81 determined, 14 BLOCKING
+ R00 b>=23                                      TP 13 FP 42 FN  1 TN  25 bal 0.651 acc 0.469
+ R01 b prime >=23                               TP 11 FP 38 FN  3 TN  29 bal 0.609 acc 0.494
+ R02 proper, b prime >=23                       TP 11 FP 36 FN  3 TN  31 bal 0.624 acc 0.519
+ R03 genus X0(b^2) >= 30                        TP 13 FP 42 FN  1 TN  25 bal 0.651 acc 0.469
+ R04 cf length 2 and b>=23                      TP  1 FP 11 FN 13 TN  56 bal 0.454 acc 0.704
+ R05 q^2 = +-1 mod c                            TP  0 FP  0 FN 14 TN  67 bal 0.500 acc 0.827
+ R06 world n <= 2 and b>=23                     TP  4 FP  2 FN 10 TN  65 bal 0.628 acc 0.852
+ R07 probe V+ rank >0, C=500                    TP  3 FP  0 FN 11 TN  67 bal 0.607 acc 0.864
+*R08 probe V+ rank >0, C=1000                   TP  7 FP  0 FN  7 TN  67 bal 0.750 acc 0.914
+ R09 probe V+ rank >0, C=2000                   TP 11 FP  0 FN  3 TN  67 bal 0.893 acc 0.963
+ R10 probe image rank >=4, C=2000               TP 13 FP  5 FN  1 TN  62 bal 0.927 acc 0.926
+ R11 probe image rank >=5, C=2000               TP 12 FP  1 FN  2 TN  66 bal 0.921 acc 0.963
+ R12 probe image rank >=4 and b>=23, C=2000     TP 12 FP  3 FN  2 TN  64 bal 0.906 acc 0.938
+ R13 probe: >=2 separated elements, C=2000      TP 11 FP  0 FN  3 TN  67 bal 0.893 acc 0.963
+
+per world (determined):
+45/4   b= 3 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=8
+35/8   b= 5 n= 2 pr=0 NON-BLOCKING  fut=NON-B pairs   14 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=12
+45/8   b= 5 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=8
+35/4   b= 7 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=12
+49/6   b= 7 n= 2 pr=0 NON-BLOCKING  fut=NON-B pairs   52 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=80
+49/13  b= 7 n= 3 pr=0 NON-BLOCKING  fut=NON-B pairs   52 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=80
+49/20  b= 7 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs   52 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=80
+33/2   b=11 n= 5 pr=0 NON-BLOCKING  fut=NON-B pairs   12 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+33/4   b=11 n= 4 pr=0 NON-BLOCKING  fut=NON-B pairs   29 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=16
+33/5   b=11 n= 5 pr=0 NON-BLOCKING  fut=NON-B pairs   17 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+44/7   b=11 n= 3 pr=0 NON-BLOCKING  fut=NON-B pairs  244 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=132
+55/6   b=11 n= 3 pr=0 NON-BLOCKING  fut=NON-B pairs   24 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=12
+39/2   b=13 n= 6 pr=0 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+39/4   b=13 n= 2 pr=0 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+39/5   b=13 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+39/7   b=13 n= 6 pr=0 NON-BLOCKING  fut=NON-B pairs   19 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+39/16  b=13 n= 2 pr=0 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=4
+45/2   b=15 n= 7 pr=0 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+45/7   b=15 n= 2 pr=0 NON-BLOCKING  fut=NON-B pairs   23 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+34/5   b=17 n= 1 pr=0 BLOCKING      fut=BLOCK pairs   23 blk  16 first 6511 | V+1000=2 V+2000=2 img2000=7 nel1000=24
+34/9   b=17 n= 5 pr=0 NON-BLOCKING  fut=NON-B pairs  103 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=60
+51/5   b=17 n= 5 pr=0 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+51/7   b=17 n= 5 pr=0 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=16
+51/8   b=17 n= 8 pr=0 NON-BLOCKING  fut=NON-B pairs   80 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=56
+51/11  b=17 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs   79 blk   0 first None | V+1000=0 V+2000=0 img2000=6 nel1000=48
+57/13  b=19 n= 3 pr=0 NON-BLOCKING  fut=NON-B pairs   46 blk   0 first None | V+1000=0 V+2000=0 img2000=4 nel1000=28
+46/7   b=23 n=10 pr=0 NON-BLOCKING  fut=NON-B pairs   41 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=24
+46/17  b=23 n= 1 pr=0 NON-BLOCKING  fut=NON-B pairs   19 blk   0 first None | V+1000=0 V+2000=0 img2000=4 nel1000=20
+50/13  b=25 n= 7 pr=0 BLOCKING      fut=BLOCK pairs    7 blk   4 first 6125 | V+1000=0 V+2000=0 img2000=4 nel1000=12
+35/2   b=35 n=16 pr=1 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+35/3   b=35 n= 9 pr=1 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+37/2   b=37 n=17 pr=1 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+37/3   b=37 n=15 pr=1 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+37/4   b=37 n=13 pr=1 NON-BLOCKING  fut=NON-B pairs   12 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+37/5   b=37 n=10 pr=1 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+37/7   b=37 n= 9 pr=1 NON-BLOCKING  fut=NON-B pairs   10 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+37/8   b=37 n= 6 pr=1 NON-BLOCKING  fut=NON-B pairs   33 blk   0 first None | V+1000=0 V+2000=0 img2000=4 nel1000=28
+37/10  b=37 n=16 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=4
+37/13  b=37 n= 7 pr=1 BLOCKING      fut=BLOCK pairs   45 blk   1 first 19721 | V+1000=0 V+2000=0 img2000=6 nel1000=28
+41/2   b=41 n=19 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+41/3   b=41 n=11 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+41/4   b=41 n=14 pr=1 NON-BLOCKING  fut=NON-B pairs   11 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+41/5   b=41 n=13 pr=1 NON-BLOCKING  fut=NON-B pairs   51 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=16
+41/6   b=41 n= 1 pr=1 BLOCKING      fut=BLOCK pairs   20 blk   4 first 11521 | V+1000=0 V+2000=2 img2000=8 nel1000=12
+41/11  b=41 n= 4 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+41/12  b=41 n=12 pr=1 NON-BLOCKING  fut=NON-B pairs   10 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+41/13  b=41 n= 6 pr=1 BLOCKING      fut=BLOCK pairs  125 blk  24 first 4469 | V+1000=0 V+2000=2 img2000=10 nel1000=44
+41/16  b=41 n= 2 pr=1 BLOCKING      fut=BLOCK pairs   37 blk  13 first 2993 | V+1000=2 V+2000=2 img2000=8 nel1000=28
+43/2   b=43 n=20 pr=1 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+43/3   b=43 n=17 pr=1 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+43/4   b=43 n= 7 pr=1 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+43/5   b=43 n=21 pr=1 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+43/6   b=43 n=13 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=0 nel1000=4
+43/8   b=43 n=19 pr=1 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+43/9   b=43 n=15 pr=1 BLOCKING      fut=BLOCK pairs   42 blk  17 first 1763 | V+1000=1 V+2000=1 img2000=5 nel1000=20
+43/10  b=43 n= 3 pr=1 NON-BLOCKING  fut=NON-B pairs    6 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+43/12  b=43 n= 6 pr=1 BLOCKING      fut=BLOCK pairs   28 blk  11 first 1075 | V+1000=2 V+2000=2 img2000=8 nel1000=28
+43/15  b=43 n= 8 pr=1 NON-BLOCKING  fut=NON-B pairs   16 blk   0 first None | V+1000=0 V+2000=0 img2000=4 nel1000=8
+47/2   b=47 n=22 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/3   b=47 n=13 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/4   b=47 n= 8 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/5   b=47 n=14 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=4
+47/6   b=47 n= 2 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/7   b=47 n=20 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/9   b=47 n=12 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/10  b=47 n=23 pr=1 NON-BLOCKING  fut=NON-B pairs   13 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+47/11  b=47 n=19 pr=1 NON-BLOCKING  fut=NON-B pairs    9 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/13  b=47 n=16 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+47/15  b=47 n= 7 pr=1 BLOCKING      fut=BLOCK pairs   12 blk   3 first 13489 | V+1000=2 V+2000=2 img2000=6 nel1000=16
+49/4   b=49 n=16 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+49/9   b=49 n= 2 pr=1 BLOCKING      fut=BLOCK pairs   78 blk  23 first 2107 | V+1000=1 V+2000=1 img2000=5 nel1000=32
+49/17  b=49 n= 9 pr=1 NON-BLOCKING  fut=NON-B pairs    8 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+53/7   b=53 n=22 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+53/11  b=53 n=18 pr=1 BLOCKING      fut=BLOCK pairs   28 blk   9 first 6413 | V+1000=0 V+2000=2 img2000=8 nel1000=12
+53/12  b=53 n=19 pr=1 BLOCKING      fut=BLOCK pairs   13 blk   7 first 1643 | V+1000=0 V+2000=2 img2000=6 nel1000=8
+53/14  b=53 n= 5 pr=1 NON-BLOCKING  fut=NON-B pairs   22 blk   0 first None | V+1000=0 V+2000=0 img2000=3 nel1000=20
+53/17  b=53 n= 8 pr=1 BLOCKING      fut=BLOCK pairs    6 blk   1 first 16907 | V+1000=0 V+2000=0 img2000=2 nel1000=8
+59/9   b=59 n=22 pr=1 NON-BLOCKING  fut=NON-B pairs    7 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=12
+59/11  b=59 n=27 pr=1 NON-BLOCKING  fut=NON-B pairs    5 blk   0 first None | V+1000=0 V+2000=0 img2000=2 nel1000=8
+59/24  b=59 n= 8 pr=1 NON-BLOCKING  fut=NON-B pairs   18 blk   0 first None | V+1000=0 V+2000=0 img2000=1 nel1000=12
+59/25  b=59 n= 1 pr=1 BLOCKING      fut=BLOCK pairs   23 blk   7 first 1711 | V+1000=2 V+2000=2 img2000=8 nel1000=32

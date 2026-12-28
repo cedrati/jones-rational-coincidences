@@ -380,6 +380,63 @@ FR.update(
     c_l=["p divise a \u2212 b", "les fractions diffèrent d\u2019un nombre entier"], c_r=["p divise ab + 1", "le cas déjà connu"])
 
 
+# ---------------------------------------------------------------- the golden family: one polynomial, two readings
+def golden(L, name):
+    s = Svg(960, 640, L["d_title"])
+    s.text(480, 42, L["d_title"], 23, INK, weight=650)
+    s.text(480, 72, L["d_sub"], 17, SOFT)
+    # the matrix
+    x0, y0, c = 290, 104, 200
+    for i in range(2):
+        for j in range(2):
+            col = BLUE if i == j else ORANGE
+            s.rect(x0 + j * c, y0 + i * 96, c - 8, 88, TINT[col], col, 10, 2)
+    s.text(x0 + c / 2 - 4, y0 + 40, L["d_j"], 18, INK, weight=650)
+    s.text(x0 + c / 2 - 4, y0 + 64, L["d_knot"], 15, SOFT)
+    s.text(x0 + 3 * c / 2 - 4, y0 + 96 + 40, L["d_j"], 18, INK, weight=650)
+    s.text(x0 + 3 * c / 2 - 4, y0 + 96 + 64, L["d_knot"], 15, SOFT)
+    s.text(x0 + 3 * c / 2 - 4, y0 + 40, L["d_s"], 18, INK, weight=650)
+    s.text(x0 + 3 * c / 2 - 4, y0 + 64, L["d_frac"], 15, SOFT)
+    s.text(x0 + c / 2 - 4, y0 + 96 + 40, L["d_s"], 18, INK, weight=650)
+    s.text(x0 + c / 2 - 4, y0 + 96 + 64, L["d_frac"], 15, SOFT)
+    s.path("M%d %dC%d %d %d %d %d %d" % (x0 - 14, y0 + 44, x0 - 70, y0 + 70, x0 - 70, y0 + 118, x0 - 14, y0 + 140), GREEN, 2.6, extra=arrow(GREEN))
+    s.text(x0 - 84, y0 + 70, L["d_gold1"], 16, GREEN, "end", 650)
+    s.text(x0 - 84, y0 + 92, "a\u00b2 + a \u2261 1", 16, GREEN, "end", 650)
+    s.text(x0 - 84, y0 + 114, L["d_gold2"], 15, SOFT, "end")
+    # the example s = 11
+    s.text(480, 350, L["d_ex"], 18, INK, weight=650)
+    J = [1, 2, 2, 2, 2, 1, 1]
+    W = 30
+    def bars(x, col, lab, lab2):
+        for k, v in enumerate(J):
+            s.rect(x + k * (W + 8), 520 - 40 * v, W, 40 * v, TINT[col], col, 4, 1.6)
+        s.text(x + 3.5 * (W + 8) - 4, 548, lab, 16, INK, weight=650)
+        s.text(x + 3.5 * (W + 8) - 4, 570, lab2, 15, SOFT)
+    bars(110, BLUE, L["d_left"], L["d_left2"])
+    bars(590, ORANGE, L["d_right"], L["d_right2"])
+    s.text(480, 470, "=", 44, INK, weight=650)
+    s.text(480, 500, L["d_unit"], 15, SOFT)
+    s.text(480, 614, L["d_foot"], 16, SOFT)
+    s.save(name)
+
+EN.update(
+    d_title="A knot and a fraction with the same polynomial", d_sub="Both live in the same 2 \u00d7 2 matrix, in different places",
+    d_j="Jones", d_knot="of the knot", d_s="Fraction", d_frac="quantum denominator",
+    d_gold1="When", d_gold2="(the golden ratio)",
+    d_ex="Example: s = 11, a = 3, since 3\u00b2 + 3 = 12 \u2261 1 (mod 11)",
+    d_left="Jones of the knot 11/(\u22123)", d_left2="coefficients 1 2 2 2 2 1 1",
+    d_right="Quantum denominator of 2/11", d_right2="q\u2076 + 2q\u2075 + 2q\u2074 + 2q\u00b3 + 2q\u00b2 + q + 1",
+    d_unit="up to the factor u", d_foot="Proved for every s and a with a\u00b2 + a \u2261 1, and checked by Lean, with its converse.")
+FR.update(
+    d_title="Un nœud et une fraction, un même polynôme", d_sub="Tous deux vivent dans la même matrice 2 \u00d7 2, à des places différentes",
+    d_j="Jones", d_knot="du nœud", d_s="Fraction", d_frac="dénominateur quantique",
+    d_gold1="Quand", d_gold2="(le nombre d\u2019or)",
+    d_ex="Exemple : s = 11, a = 3, car 3\u00b2 + 3 = 12 \u2261 1 (mod 11)",
+    d_left="Jones du nœud 11/(\u22123)", d_left2="coefficients 1 2 2 2 2 1 1",
+    d_right="Dénominateur quantique de 2/11", d_right2="q\u2076 + 2q\u2075 + 2q\u2074 + 2q\u00b3 + 2q\u00b2 + q + 1",
+    d_unit="au facteur u près", d_foot="Prouvé pour tous s et a tels que a\u00b2 + a \u2261 1, et vérifié par Lean, avec sa réciproque.")
+
+
 if __name__ == "__main__":
     for L, e in ((EN, ""), (FR, "_fr")):
         knots(L, "knots%s.svg" % e)
@@ -389,3 +446,4 @@ if __name__ == "__main__":
         factors(L, "factors%s.svg" % e)
         slope(L, "slope%s.svg" % e)
         chain(L, "chain%s.svg" % e)
+        golden(L, "golden%s.svg" % e)

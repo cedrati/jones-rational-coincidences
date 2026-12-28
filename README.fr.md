@@ -12,6 +12,7 @@
 | **Preuve** | [**Vérifiée par Lean**](lean/README.md), contre les deux coups et pour des chaînes de toute longueur. Aussi [écrite pas à pas](PROOF.md) (en anglais) |
 | **Pas un cas isolé** | En dessous de 5 000, [80 groupes de nœuds](twins/FINER.fr.md) échappent aux deux coups (un calcul, appuyé sur des théorèmes vérifiés par Lean) |
 | **Un second résultat** | [Un sens d’une conjecture de 2025](denominators/README.fr.md) sur les dénominateurs des fractions quantiques, lui aussi **vérifié par Lean** |
+| **Nouveau : un troisième résultat** | [Un nœud et une fraction, un même polynôme](golden/README.fr.md), chaque fois que $a^2+a\equiv1 \pmod s$, l’équation du nombre d’or. Prouvé, avec sa réciproque, et **vérifié par Lean** |
 | **Relectures** | Par des IA seulement : [qui a vérifié quoi](REVIEWS.md). **Aucun humain ne l’a encore relue** |
 | **Pas vérifié par Lean** | Deux théorèmes que nous citons : la formule de l’article pour le polynôme de Jones, et le théorème de Schubert |
 | **Pas lu** | La version parue dans la revue, et la thèse que l’article cite, pourraient énoncer la conjecture autrement |
@@ -77,6 +78,14 @@ Les polynômes de Jones des nœuds rationnels appartiennent à une famille plus 
 
 La preuve est courte, et Lean la vérifie à partir de la définition publiée. La formule de la pente était déjà connue (J. Lasker). Nous n’avons pas trouvé de preuve antérieure de la conjecture, dans une recherche limitée. [Lire la note](denominators/README.fr.md).
 
+## Un nœud et une fraction, un même polynôme
+
+On compare d’habitude les deux familles ci-dessus chacune avec elle-même : des nœuds avec des nœuds, des fractions avec des fractions. Ici, elles se rencontrent. Quand $a^2+a\equiv1 \pmod s$, le polynôme de Jones du nœud $s/q$, $q=-a$, **est** le dénominateur quantique de la fraction $(a-1)/s$, à une puissance de $u$ près (le tout à l'unité et au changement de variable habituels près). La condition dit que $a$ se comporte comme $1/\varphi$, l’inverse du nombre d’or, modulo $s$. Le premier cas, $s=5$, est le nœud de huit et la fraction $1/5$.
+
+<p align="center"><img src="figures/golden_fr.svg" alt="Une matrice 2 par 2 : le polynôme de Jones du nœud est sur la diagonale, le dénominateur quantique d'une fraction sur l'antidiagonale. Quand a au carré plus a vaut 1 modulo s, ils coïncident. Exemple s = 11, a = 3 : les coefficients 1 2 2 2 2 1 1 sont les mêmes des deux côtés." width="860"></p>
+
+Pourquoi : la condition fait de la matrice de la fraction une matrice « dorée », et la représentation garde une forme hermitienne (Squier, 1984) qui fait passer le polynôme de la diagonale à l’antidiagonale. La réciproque est vraie aussi : si les deux polynômes coïncident à $\pm u^k$ près, alors $a^2+a\equiv1$. Les deux sont **vérifiés par Lean**. Les ingrédients sont classiques ; nous n’avons pas trouvé l’énoncé lui-même, dans une recherche limitée, et nous ne prétendons pas qu’il est nouveau. [Lire la note](golden/README.fr.md).
+
 ## Ce que cela ne dit pas
 
 - Les deux coups sont des théorèmes corrects. Seule est fausse l’idée qu’ils *suffisent*.
@@ -92,7 +101,6 @@ La question vient de [Homometry](https://github.com/cedrati/Homometry), une étu
 
 **Recherche en cours :** les notes qui ont suivi, sur les nombres composés, sont dans [`research/`](research/README.fr.md). C'est un travail en cours, non relu. On y trouve notamment : deux nœuds rationnels différents de même polynôme de Jones ont des espaces lenticulaires de même type d'homotopie mais pas de même forme (prouvé sur papier, avec un lemme vérifié par Lean), et presque toutes les coïncidences des dénominateurs quantiques viennent de trois gestes sur les fractions continues (calculé).
 
-**Recherche en cours :** le dossier [`research/`](research/README.md) contient les cahiers bruts de la suite (dénominateurs composés, lois de congruence, seuil à 23). Travail en cours, non relu.
 
 **Une erreur ?** [Ouvrez une « issue »](https://github.com/cedrati/jones-rational-coincidences/issues), en français ou en anglais.
 

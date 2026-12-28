@@ -1,0 +1,89 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a v4.37.0
+Dependencies Parity Obstruction Orientations Criterion Pair943 Counterexample compiled first with lean -o.
+89e1b9b55c2dfe5e39bee0252894554c53ab4baed48af38f86bedfd0e91b47be  NoteA.lean
+d697fc66b7ccc08ba0a606f36ee503aa99ed7ed64cabe1a6a2b9f4b00f6ab6f2  Doree.lean
+b20eb75fb42c1e14fc1a9178533408e4b242f5f57cefd27fa9ffea5283d9fc9f  Twisted.lean
+9956f01852bed35571bcfd3baac099e6132c7eafc1e186116f8fd5ac9b486581  Presentation.lean
+e523669c779f9f19a18b4325ac3326d07ce4dd286865e69c3521764f288ee01f  Golden.lean
+$ lean -o NoteA.olean NoteA.lean
+'Obstruction.NoteA.trace_inv_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.J_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.J_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.corollary_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NoteA.corollary_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -o Doree.olean Doree.lean
+  Matrix.mul_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [rS, rT, Em, Fin.sum_univ_two]
+  Fin.sum_univ_two
+Hint: Omit it from the simp argument list.
+  [apply] simp [rS, rT, Em, Matrix.mul_apply]
+exit 0
+$ lean -o Twisted.olean Twisted.lean
+exit 0
+$ lean -o Presentation.olean Presentation.lean
+  [apply] _hc
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_succ, repS, Matrix.mul_apply, Fin.sum_univ_two]
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Obstruction.Golden.psi_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.rep_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.exists_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lean -o Golden.olean Golden.lean
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ez, Matrix.mul_apply, Fin.sum_univ_two]
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [repS, Ez, Matrix.mul_apply, Fin.sum_univ_two]
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [repT, Ez, Matrix.mul_apply, Fin.sum_univ_two]
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [matS, Ez, Matrix.mul_apply, Fin.sum_univ_two]
+  Matrix.one_apply
+Hint: Omit it from the simp argument list.
+  [apply] simp [matT, Ez, Matrix.mul_apply, Fin.sum_univ_two]
+'Obstruction.Golden.psi_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.rep_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.exists_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.vector_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.m_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.golden_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.golden_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.golden_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.golden_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.example_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.example_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Golden.example_not_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

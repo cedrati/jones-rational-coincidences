@@ -1,0 +1,64 @@
+TRAIN
+  FROZEN R08 V+(C=1000)>0                  N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  R09 V+(C=2000)>0                         N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  V+(C=5000)>0                             N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  V+(C=40b)>0                              N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  V+(C=80b)>0                              N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  img(C=2000)>=5                           N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  img(C=5000)>=5                           N0= 5 det  44 pos  3 TP  3 FP  0 FN  0 TN  41 bal 1.000
+  baseline b>=23                           N0= 5 det  44 pos  3 TP  3 FP 17 FN  0 TN  24 bal 0.793
+  FROZEN R08 V+(C=1000)>0                  N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  R09 V+(C=2000)>0                         N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  V+(C=5000)>0                             N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  V+(C=40b)>0                              N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  V+(C=80b)>0                              N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  img(C=2000)>=5                           N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  img(C=5000)>=5                           N0=10 det  43 pos  3 TP  3 FP  0 FN  0 TN  40 bal 1.000
+  baseline b>=23                           N0=10 det  43 pos  3 TP  3 FP 17 FN  0 TN  23 bal 0.787
+  FROZEN R08 V+(C=1000)>0                  N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  R09 V+(C=2000)>0                         N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  V+(C=5000)>0                             N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  V+(C=40b)>0                              N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  V+(C=80b)>0                              N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  img(C=2000)>=5                           N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  img(C=5000)>=5                           N0=20 det  36 pos  3 TP  3 FP  0 FN  0 TN  33 bal 1.000
+  baseline b>=23                           N0=20 det  36 pos  3 TP  3 FP 11 FN  0 TN  22 bal 0.833
+TEST
+  FROZEN R08 V+(C=1000)>0                  N0= 5 det  81 pos 14 TP  7 FP  0 FN  7 TN  67 bal 0.750
+  R09 V+(C=2000)>0                         N0= 5 det  81 pos 14 TP 11 FP  0 FN  3 TN  67 bal 0.893
+  V+(C=5000)>0                             N0= 5 det  81 pos 14 TP 12 FP  0 FN  2 TN  67 bal 0.929
+  V+(C=40b)>0                              N0= 5 det  81 pos 14 TP  9 FP  0 FN  5 TN  67 bal 0.821
+  V+(C=80b)>0                              N0= 5 det  81 pos 14 TP 11 FP  0 FN  3 TN  67 bal 0.893
+  img(C=2000)>=5                           N0= 5 det  81 pos 14 TP 12 FP  1 FN  2 TN  66 bal 0.921
+  img(C=5000)>=5                           N0= 5 det  81 pos 14 TP 13 FP  1 FN  1 TN  66 bal 0.957
+  baseline b>=23                           N0= 5 det  81 pos 14 TP 13 FP 42 FN  1 TN  25 bal 0.651
+  FROZEN R08 V+(C=1000)>0                  N0=10 det  41 pos 14 TP  7 FP  0 FN  7 TN  27 bal 0.750
+  R09 V+(C=2000)>0                         N0=10 det  41 pos 14 TP 11 FP  0 FN  3 TN  27 bal 0.893
+  V+(C=5000)>0                             N0=10 det  41 pos 14 TP 12 FP  0 FN  2 TN  27 bal 0.929
+  V+(C=40b)>0                              N0=10 det  41 pos 14 TP  9 FP  0 FN  5 TN  27 bal 0.821
+  V+(C=80b)>0                              N0=10 det  41 pos 14 TP 11 FP  0 FN  3 TN  27 bal 0.893
+  img(C=2000)>=5                           N0=10 det  41 pos 14 TP 12 FP  1 FN  2 TN  26 bal 0.910
+  img(C=5000)>=5                           N0=10 det  41 pos 14 TP 13 FP  1 FN  1 TN  26 bal 0.946
+  baseline b>=23                           N0=10 det  41 pos 14 TP 13 FP 12 FN  1 TN  15 bal 0.742
+  FROZEN R08 V+(C=1000)>0                  N0=20 det  29 pos 14 TP  7 FP  0 FN  7 TN  15 bal 0.750
+  R09 V+(C=2000)>0                         N0=20 det  29 pos 14 TP 11 FP  0 FN  3 TN  15 bal 0.893
+  V+(C=5000)>0                             N0=20 det  29 pos 14 TP 12 FP  0 FN  2 TN  15 bal 0.929
+  V+(C=40b)>0                              N0=20 det  29 pos 14 TP  9 FP  0 FN  5 TN  15 bal 0.821
+  V+(C=80b)>0                              N0=20 det  29 pos 14 TP 11 FP  0 FN  3 TN  15 bal 0.893
+  img(C=2000)>=5                           N0=20 det  29 pos 14 TP 12 FP  1 FN  2 TN  14 bal 0.895
+  img(C=5000)>=5                           N0=20 det  29 pos 14 TP 13 FP  1 FN  1 TN  14 bal 0.931
+  baseline b>=23                           N0=20 det  29 pos 14 TP 13 FP  4 FN  1 TN  11 bal 0.831
+
+FN of the frozen rule (test): first DIFF element found by probe (any c / odd c), V+ ranks
+  37/13 b=37 first blocked pair 19721 | probe first DIFF c=None (odd None) V+2000=0 V+5000=0 img5000=6
+  50/13 b=25 first blocked pair 6125 | probe first DIFF c=3175 (odd 3175) V+2000=0 V+5000=2 img5000=10
+  41/6 b=41 first blocked pair 11521 | probe first DIFF c=1845 (odd 1845) V+2000=2 V+5000=4 img5000=12
+  53/12 b=53 first blocked pair 1643 | probe first DIFF c=1643 (odd 1643) V+2000=2 V+5000=4 img5000=12
+  53/11 b=53 first blocked pair 6413 | probe first DIFF c=1484 (odd 1643) V+2000=2 V+5000=4 img5000=12
+  41/13 b=41 first blocked pair 4469 | probe first DIFF c=1271 (odd 1271) V+2000=2 V+5000=4 img5000=14
+  53/17 b=53 first blocked pair 16907 | probe first DIFF c=None (odd None) V+2000=0 V+5000=0 img5000=2
+
+V+(5000)>0 but NON-BLOCKING / UNDETERMINED:
+
+UNDETERMINED test worlds: predicted BLOCKING by frozen rule: 0 of 74 | by V+(5000): 0
+lead: blocking worlds where the probe sees V+>0 at c below the first blocked pair: 14 of 17

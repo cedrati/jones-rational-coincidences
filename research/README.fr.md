@@ -38,11 +38,12 @@ Les notes publiées règlent le cas des nombres **premiers** : un nombre premier
 | 7r a des jumeaux si et seulement si r ≡ ±1, ±2 mod 7, sauf r = 13, 19, 29, 71, 659 | **Calculé** |
 | Les surfaces de détection ont pour genre 0, 1, 6, 8, 17, 22, 35 pour b = 5, 7, 11, 13, 17, 19, 23 ; donc aucun blocage n'est possible pour b = 5 | **Prouvé** |
 | Paires bloquées : 12 pour le plus petit facteur 17, 367 pour ≥ 23 (p < 20 000) | **Calculé**, après correction (voir plus bas) |
-| Deux nœuds rationnels différents de même polynôme de Jones ont des revêtements doubles (espaces lenticulaires) **homotopiquement équivalents, en préservant l'orientation, mais pas homéomorphes** (p impair). Vrai pour les 32 793 paires du recensement | **Prouvé** sur papier, à partir de la note A et de théorèmes classiques ; le lemme arithmétique est **vérifié par Lean** ([`lean/Lens.lean`](../lean/Lens.lean)). Pour les entrelacs (p pair), le lemme est faux et la conclusion seulement **calculée** (`6-lens-spaces`) |
+| Deux nœuds rationnels différents de même polynôme de Jones ont des revêtements doubles (espaces lenticulaires) **homotopiquement équivalents, en préservant l'orientation, mais pas homéomorphes** (p impair). Vrai pour les 32 793 paires du recensement | **Prouvé** sur papier, à partir de la note A et de théorèmes classiques ; le lemme arithmétique ([`lean/Lens.lean`](../lean/Lens.lean)) et le théorème 1 de la note A ([`lean/NoteA.lean`](../lean/NoteA.lean)) sont **vérifiés par Lean** ; Whitehead et Reidemeister–Brody ne le sont pas. Pour les entrelacs (p pair), le lemme est faux et la conclusion seulement **calculée** (`6-lens-spaces`) |
 | La différence entre les deux chemins tombe toujours dans la partie +1 d'une involution (Fricke composé avec la conjugaison) | **Prouvé** (`7-threshold-worlds`) |
 | Une famille dont les jumeaux restent sur la droite de leur nœud parent ne peut jamais bloquer | **Prouvé** (`7-threshold-worlds`) |
 | Les blocages viennent de rares familles : pour 23, uniquement le parent 23/4 ; pour 17, une famille d'entrelacs (34/5) | **Calculé** (`7-threshold-worlds`) |
 | Pourquoi les blocages commencent vers 23, avec 23/4 | **Ouvert** : aucune propriété de la surface seule ne le prédit |
+| Test à l'aveugle d'une règle figée à l'avance (« un monde bloque ssi sa partie +1 est non nulle », sonde c ≤ 1000) : 7 mondes bloquants sur 14 trouvés, aucune fausse alerte, exactitude équilibrée 0,75 contre 0,65 pour « b ≥ 23 » | **Calculé** (`9-prediction`). Avec c ≤ 5000, après le test : 12 sur 14, aucune fausse alerte. Avec un étiquetage plus strict (N0 = 20), la règle ne bat plus la référence (0,750 contre 0,831). Cela reste une conjecture |
 
 ### Entre les deux mondes
 
@@ -50,7 +51,8 @@ Les notes publiées règlent le cas des nombres **premiers** : un nombre premier
 | --- | --- |
 | Les deux règles (fractions et nœuds) découlent d'un seul argument sur la même matrice 2 × 2 | **Prouvé** |
 | Un type mixte existe : un polynôme de Jones égal à un dénominateur quantique | **Calculé** (777 paires en dessous de 3 000) |
-| « Famille dorée » : si a² + a ≡ 1 mod s, le polynôme de Jones de a égale le dénominateur quantique de a − 1 | **Conjecturé**. Aucun échec sur 539 tests, jusqu'à s = 3 000 000 |
+| « Famille dorée » : si a² + a ≡ 1 mod s, le polynôme de Jones de a égale le dénominateur quantique de a − 1, au facteur u près ; et réciproquement | **Prouvé et vérifié par Lean** : voir [la note dorée](../golden/README.fr.md) (`8-golden`) |
+| Sur les 382 autres classes mixtes en dessous de 3 000, 130 se prolongent en familles à un paramètre ; trois sont testées longuement (F1, F2, F3 ; F3 contient une sous-famille dorée) | **Calculé** ; pas encore de preuve |
 | Aucune paire de fractions de même dénominateur n'est une paire de nœuds jumeaux | **Calculé** |
 
 ## Idées testées et réfutées
@@ -77,6 +79,8 @@ Les notes publiées règlent le cas des nombres **premiers** : un nombre premier
 | [`5-depth/`](5-depth/REPORT.md) | Combien de dérivées il faut, valeurs aux racines de l'unité |
 | [`6-lens-spaces/`](6-lens-spaces/REPORT.md) | Jumeaux de Jones et espaces lenticulaires ; le lemme Lean est dans [`lean/Lens.lean`](../lean/Lens.lean) |
 | [`7-threshold-worlds/`](7-threshold-worlds/REPORT.md) | Où vit la différence entre les chemins jumeaux, et quelles familles bloquent |
+| [`8-golden/`](8-golden/proof/REPORT.md) | Le théorème doré : preuve et programmes (`proof`), audit indépendant (`audit`), recherche bibliographique (`literature`), notes sur la preuve Lean (`lean`). Les fichiers Lean sont dans [`lean/`](../lean/) |
+| [`9-prediction/`](9-prediction/REPORT.md) | Test à l'aveugle d'une règle de blocage figée avant le calcul des étiquettes de test (`rule.txt`, `frozen.sha256`) |
 
 Chaque sous-dossier contient un `REPORT.md` ou un `AUDIT.md` (en français) et ses programmes. Les chemins écrits dans les rapports renvoient à l'environnement de travail où ils ont été faits ; les gros fichiers de données sont compressés (`.gz`). Les programmes sont en Python ou en C++, sans bibliothèque particulière sauf mention contraire.
 

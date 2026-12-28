@@ -1,0 +1,20 @@
+# Candidate rules, written 2026-12-28T13:58:24Z BEFORE any label (train or test) was computed in this folder.
+# Each rule predicts BLOCKING (1) or NON-BLOCKING (0) for a world K=(b,n,kappa) from features.pkl only.
+# Disclosure: the author had read note42/spec.txt (list of 'special' parents up to det 200, i.e. worlds with >=1 DIFF
+# orientation) and note47/REPORT.md before writing this list; the selection below is mechanical to limit that bias.
+# Selection (select_rule.py): maximise balanced accuracy on DETERMINED training worlds (cmin<=31);
+# ties -> earliest rule in this list (baselines first, so a new rule must strictly beat them).
+R00 b>=23                                  : b>=23
+R01 b prime >=23                           : prime and b>=23
+R02 proper, b prime >=23                   : proper and prime and b>=23
+R03 genus X0(b^2) >= 30                    : genus>=30
+R04 cf length 2 and b>=23                  : cflen==2 and b>=23
+R05 q^2 = +-1 mod c                        : amph or pal
+R06 world n <= 2 and b>=23                 : n<=2 and b>=23
+R07 probe V+ rank >0, C=500                : rplus500>0
+R08 probe V+ rank >0, C=1000               : rplus1000>0
+R09 probe V+ rank >0, C=2000               : rplus2000>0
+R10 probe image rank >=4, C=2000           : rimg2000>=4
+R11 probe image rank >=5, C=2000           : rimg2000>=5
+R12 probe image rank >=4 and b>=23, C=2000 : rimg2000>=4 and b>=23
+R13 probe: >=2 separated elements, C=2000  : nsep2000>=2

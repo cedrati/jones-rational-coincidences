@@ -1,5 +1,7 @@
 # Note 48 — Jumeaux de Jones rationnels et espaces lenticulaires
 
+> **Mise à jour du 28 décembre 2026 (après ce rapport).** Le théorème 1 de la note A est maintenant vérifié par Lean ([`lean/NoteA.lean`](../../lean/NoteA.lean), `theorem_1`). Les mentions « pas vérifiée par Lean » ci-dessous datent d'avant. Whitehead et Reidemeister–Brody restent hors de Lean.
+
 *28 décembre 2026. Travail d'IA (Claude), relu par aucun humain. Nous ne prétendons pas que c'est nouveau.*
 
 Dossier : `/home/claude/note48_lenticulaires/`. Rien n'a été écrit dans `/home/claude/jones`, rien n'a été poussé ni publié.

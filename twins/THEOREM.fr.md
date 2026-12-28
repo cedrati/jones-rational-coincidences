@@ -2,7 +2,7 @@
 
 *[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 27 décembre 2026.*
 
-**Statut : théorème, preuve écrite complète. Pas encore vérifié par Lean. Relu par des IA seulement. Nous n'affirmons pas qu'il est nouveau.**
+**Statut : théorème, preuve écrite complète. Le théorème 1 et la partie arithmétique des corollaires 1 et 4 sont vérifiés par Lean (28 décembre 2026, [`lean/NoteA.lean`](../lean/NoteA.lean), `theorem_1`) ; le lien entre l'expression matricielle et le polynôme de Jones est le théorème 4.2 de Lawrence et Rosenstein, et le théorème de Schubert n'est pas en Lean. Relu par des IA seulement. Nous n'affirmons pas qu'il est nouveau.**
 
 Deux nœuds rationnels différents sont **jumeaux** s'ils ont le même polynôme de Jones, à une unité $\pm u^k$ près. Un nœud et son image miroir sont comptés comme différents. Rappel : p/q et p/q′ sont le même nœud exactement quand $q'\equiv q$ ou $qq'\equiv1$ modulo $p$. L'image miroir de p/q est p/(−q).
 

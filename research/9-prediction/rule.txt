@@ -1,0 +1,20 @@
+FROZEN 2026-12-28T13:58:37Z (training = 44 determined worlds with cmin<=31, 3 BLOCKING)
+rule R08: R08 probe V+ rank >0, C=1000
+expr: rplus1000>0
+training: {'tp': 3, 'fp': 0, 'fn': 0, 'tn': 41, 'bal': 1.0, 'acc': 1.0}
+
+all candidates on training:
+R00 R00 b>=23                                     TP 3 FP 17 FN 0 TN 24 bal 0.793
+R01 R01 b prime >=23                              TP 3 FP 15 FN 0 TN 26 bal 0.817
+R02 R02 proper, b prime >=23                      TP 3 FP 15 FN 0 TN 26 bal 0.817
+R03 R03 genus X0(b^2) >= 30                       TP 3 FP 17 FN 0 TN 24 bal 0.793
+R04 R04 cf length 2 and b>=23                     TP 2 FP 7 FN 1 TN 34 bal 0.748
+R05 R05 q^2 = +-1 mod c                           TP 0 FP 3 FN 3 TN 38 bal 0.463
+R06 R06 world n <= 2 and b>=23                    TP 2 FP 2 FN 1 TN 39 bal 0.809
+R07 R07 probe V+ rank >0, C=500                   TP 2 FP 0 FN 1 TN 41 bal 0.833
+R08 R08 probe V+ rank >0, C=1000                  TP 3 FP 0 FN 0 TN 41 bal 1.000
+R09 R09 probe V+ rank >0, C=2000                  TP 3 FP 0 FN 0 TN 41 bal 1.000
+R10 R10 probe image rank >=4, C=2000              TP 3 FP 2 FN 0 TN 39 bal 0.976
+R11 R11 probe image rank >=5, C=2000              TP 3 FP 0 FN 0 TN 41 bal 1.000
+R12 R12 probe image rank >=4 and b>=23, C=2000    TP 3 FP 2 FN 0 TN 39 bal 0.976
+R13 R13 probe: >=2 separated elements, C=2000     TP 3 FP 0 FN 0 TN 41 bal 1.000

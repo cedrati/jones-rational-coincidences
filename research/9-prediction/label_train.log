@@ -1,0 +1,57 @@
+train worlds 56 Counter({'NON-BLOCKING': 41, 'UNDETERMINED': 12, 'BLOCKING': 3})  future(p>2000): Counter({'NON-BLOCKING': 41, 'UNDETERMINED': 12, 'BLOCKING': 3})
+9/2   b= 3 n= 1 NON-BLOCKING  pairs 11355 blocked    0 first None
+5/2   b= 5 n= 1 NON-BLOCKING  pairs  1068 blocked    0 first None
+10/3   b= 5 n= 2 UNDETERMINED  pairs     0 blocked    0 first None
+15/2   b= 5 n= 2 NON-BLOCKING  pairs   179 blocked    0 first None
+20/3   b= 5 n= 1 UNDETERMINED  pairs     0 blocked    0 first None
+25/4   b= 5 n= 2 NON-BLOCKING  pairs   401 blocked    0 first None
+30/7   b= 5 n= 1 UNDETERMINED  pairs     0 blocked    0 first None
+7/2   b= 7 n= 2 NON-BLOCKING  pairs  2494 blocked    0 first None
+14/3   b= 7 n= 1 NON-BLOCKING  pairs  4208 blocked    0 first None
+21/2   b= 7 n= 3 NON-BLOCKING  pairs    55 blocked    0 first None
+21/4   b= 7 n= 3 NON-BLOCKING  pairs    40 blocked    0 first None
+28/3   b= 7 n= 3 UNDETERMINED  pairs     0 blocked    0 first None
+28/5   b= 7 n= 3 UNDETERMINED  pairs     0 blocked    0 first None
+27/4   b= 9 n= 1 NON-BLOCKING  pairs   130 blocked    0 first None
+27/5   b= 9 n= 2 NON-BLOCKING  pairs   831 blocked    0 first None
+27/2   b= 9 n= 4 NON-BLOCKING  pairs    22 blocked    0 first None
+11/3   b=11 n= 1 NON-BLOCKING  pairs   665 blocked    0 first None
+11/2   b=11 n= 4 NON-BLOCKING  pairs  3474 blocked    0 first None
+22/5   b=11 n= 2 UNDETERMINED  pairs     0 blocked    0 first None
+22/3   b=11 n= 5 UNDETERMINED  pairs     0 blocked    0 first None
+13/5   b=13 n= 3 NON-BLOCKING  pairs    13 blocked    0 first None
+13/2   b=13 n= 5 NON-BLOCKING  pairs   604 blocked    0 first None
+13/3   b=13 n= 6 NON-BLOCKING  pairs   188 blocked    0 first None
+26/3   b=13 n= 3 UNDETERMINED  pairs     0 blocked    0 first None
+26/7   b=13 n= 4 UNDETERMINED  pairs     0 blocked    0 first None
+26/5   b=13 n= 5 UNDETERMINED  pairs     0 blocked    0 first None
+17/5   b=17 n= 2 NON-BLOCKING  pairs   120 blocked    0 first None
+17/3   b=17 n= 3 NON-BLOCKING  pairs   581 blocked    0 first None
+17/2   b=17 n= 7 NON-BLOCKING  pairs   121 blocked    0 first None
+17/4   b=17 n= 8 NON-BLOCKING  pairs     5 blocked    0 first None
+19/4   b=19 n= 1 NON-BLOCKING  pairs   668 blocked    0 first None
+19/7   b=19 n= 4 NON-BLOCKING  pairs    49 blocked    0 first None
+19/2   b=19 n= 8 NON-BLOCKING  pairs    73 blocked    0 first None
+19/3   b=19 n= 9 NON-BLOCKING  pairs   430 blocked    0 first None
+23/4   b=23 n= 2 BLOCKING      pairs   183 blocked   99 first 943
+23/7   b=23 n= 3 NON-BLOCKING  pairs   103 blocked    0 first None
+23/3   b=23 n= 5 NON-BLOCKING  pairs    36 blocked    0 first None
+23/5   b=23 n= 9 NON-BLOCKING  pairs    60 blocked    0 first None
+23/2   b=23 n=10 NON-BLOCKING  pairs    37 blocked    0 first None
+25/3   b=25 n=11 NON-BLOCKING  pairs    38 blocked    0 first None
+25/2   b=25 n=11 NON-BLOCKING  pairs    30 blocked    0 first None
+25/7   b=25 n=11 UNDETERMINED  pairs     0 blocked    0 first None
+29/5   b=29 n= 1 BLOCKING      pairs   147 blocked   49 first 2059
+29/8   b=29 n= 3 NON-BLOCKING  pairs    20 blocked    0 first None
+29/9   b=29 n= 4 BLOCKING      pairs   107 blocked   31 first 1711
+29/12  b=29 n= 5 UNDETERMINED  pairs     0 blocked    0 first None
+29/3   b=29 n= 7 NON-BLOCKING  pairs    17 blocked    0 first None
+29/4   b=29 n=11 NON-BLOCKING  pairs   113 blocked    0 first None
+29/2   b=29 n=13 NON-BLOCKING  pairs    17 blocked    0 first None
+31/12  b=31 n= 1 NON-BLOCKING  pairs    22 blocked    0 first None
+31/7   b=31 n= 2 NON-BLOCKING  pairs    78 blocked    0 first None
+31/4   b=31 n= 4 NON-BLOCKING  pairs    15 blocked    0 first None
+31/11  b=31 n= 6 NON-BLOCKING  pairs   101 blocked    0 first None
+31/5   b=31 n=11 NON-BLOCKING  pairs    10 blocked    0 first None
+31/3   b=31 n=13 NON-BLOCKING  pairs    15 blocked    0 first None
+31/2   b=31 n=14 NON-BLOCKING  pairs    14 blocked    0 first None

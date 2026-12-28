@@ -1,0 +1,211 @@
+36/5 b=3 n=1 pr=0 cf=[8, 2, 2, 2, 2] g=0 | C500:el52 img0 V+0 C1000:el108 img0 V+0 C2000:el236 img0 V+0
+9/2 b=3 n=1 pr=0 cf=[5, 2] g=0 | C500:el580 img0 V+0 C1000:el1644 img0 V+0 C2000:el4608 img0 V+0
+45/4 b=3 n=1 pr=0 cf=[12, 2, 2, 2] g=0 | C500:el8 img0 V+0 C1000:el8 img0 V+0 C2000:el12 img0 V+0
+5/2 b=5 n=1 pr=1 cf=[3, 2] g=0 | C500:el134 img0 V+0 C1000:el322 img0 V+0 C2000:el814 img0 V+0
+20/3 b=5 n=1 pr=0 cf=[7, 3] g=0 | C500:el24 img0 V+0 C1000:el52 img0 V+0 C2000:el120 img0 V+0
+55/12 b=5 n=1 pr=0 cf=[5, 3, 2, 3] g=0 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el12 img0 V+0
+30/7 b=5 n=1 pr=0 cf=[5, 2, 2, 3] g=0 | C500:el8 img0 V+0 C1000:el20 img0 V+0 C2000:el36 img0 V+0
+45/8 b=5 n=1 pr=0 cf=[6, 3, 3] g=0 | C500:el4 img0 V+0 C1000:el8 img0 V+0 C2000:el12 img0 V+0
+60/7 b=5 n=2 pr=0 cf=[9, 3, 2, 2] g=0 | C500:el4 img0 V+0 C1000:el8 img0 V+0 C2000:el8 img0 V+0
+40/7 b=5 n=2 pr=0 cf=[6, 4, 2] g=0 | C500:el8 img0 V+0 C1000:el8 img0 V+0 C2000:el24 img0 V+0
+40/3 b=5 n=2 pr=0 cf=[14, 2, 2] g=0 | C500:el8 img0 V+0 C1000:el8 img0 V+0 C2000:el24 img0 V+0
+10/3 b=5 n=2 pr=0 cf=[4, 2, 2] g=0 | C500:el22 img0 V+0 C1000:el46 img0 V+0 C2000:el98 img0 V+0
+15/2 b=5 n=2 pr=0 cf=[8, 2] g=0 | C500:el40 img0 V+0 C1000:el84 img0 V+0 C2000:el192 img0 V+0
+25/4 b=5 n=2 pr=0 cf=[7, 2, 2, 2] g=0 | C500:el80 img0 V+0 C1000:el176 img0 V+0 C2000:el432 img0 V+0
+60/13 b=5 n=2 pr=0 cf=[5, 3, 3, 2] g=0 | C500:el4 img0 V+0 C1000:el8 img0 V+0 C2000:el8 img0 V+0
+35/8 b=5 n=2 pr=0 cf=[5, 2, 3, 2] g=0 | C500:el8 img0 V+0 C1000:el12 img0 V+0 C2000:el28 img0 V+0
+49/20 b=7 n=1 pr=0 cf=[3, 2, 6, 2] g=1 | C500:el40 img0 V+0 C1000:el80 img0 V+0 C2000:el160 img0 V+0
+35/4 b=7 n=1 pr=0 cf=[9, 4] g=1 | C500:el8 img1 V+0 C1000:el12 img1 V+0 C2000:el28 img1 V+0
+14/3 b=7 n=1 pr=0 cf=[5, 3] g=1 | C500:el300 img1 V+0 C1000:el808 img1 V+0 C2000:el2124 img1 V+0
+56/3 b=7 n=2 pr=0 cf=[19, 3] g=1 | C500:el4 img1 V+0 C1000:el4 img1 V+0 C2000:el12 img1 V+0
+7/2 b=7 n=2 pr=1 cf=[4, 2] g=1 | C500:el228 img0 V+0 C1000:el564 img0 V+0 C2000:el1388 img0 V+0
+42/5 b=7 n=2 pr=0 cf=[9, 2, 3] g=1 | C500:el4 img0 V+0 C1000:el12 img0 V+0 C2000:el20 img0 V+0
+56/9 b=7 n=2 pr=0 cf=[7, 2, 2, 2, 3] g=1 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el12 img0 V+0
+49/6 b=7 n=2 pr=0 cf=[9, 2, 2, 2, 2, 2] g=1 | C500:el40 img0 V+0 C1000:el80 img0 V+0 C2000:el160 img0 V+0
+56/5 b=7 n=2 pr=0 cf=[12, 2, 2, 2, 2] g=1 | C500:el8 img0 V+0 C1000:el8 img0 V+0 C2000:el12 img0 V+0
+49/13 b=7 n=3 pr=0 cf=[4, 5, 2, 2] g=1 | C500:el40 img0 V+0 C1000:el80 img0 V+0 C2000:el160 img0 V+0
+21/2 b=7 n=3 pr=0 cf=[11, 2] g=1 | C500:el20 img1 V+0 C1000:el36 img1 V+0 C2000:el76 img1 V+0
+28/3 b=7 n=3 pr=0 cf=[10, 2, 2] g=1 | C500:el8 img0 V+0 C1000:el28 img0 V+0 C2000:el44 img0 V+0
+28/5 b=7 n=3 pr=0 cf=[6, 3, 2] g=1 | C500:el40 img1 V+0 C1000:el120 img1 V+0 C2000:el260 img1 V+0
+21/4 b=7 n=3 pr=0 cf=[6, 2, 2, 2] g=1 | C500:el20 img0 V+0 C1000:el36 img0 V+0 C2000:el68 img0 V+0
+27/4 b=9 n=1 pr=0 cf=[7, 4] g=4 | C500:el16 img3 V+0 C1000:el44 img3 V+0 C2000:el116 img3 V+0
+54/5 b=9 n=1 pr=0 cf=[11, 5] g=4 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+27/5 b=9 n=2 pr=0 cf=[6, 2, 3] g=4 | C500:el104 img1 V+0 C1000:el248 img1 V+0 C2000:el580 img1 V+0
+54/7 b=9 n=4 pr=0 cf=[8, 4, 2] g=4 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+27/2 b=9 n=4 pr=0 cf=[14, 2] g=4 | C500:el12 img2 V+0 C1000:el20 img2 V+0 C2000:el44 img2 V+0
+44/5 b=11 n=1 pr=0 cf=[9, 5] g=6 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+11/3 b=11 n=1 pr=1 cf=[4, 3] g=6 | C500:el96 img2 V+0 C1000:el216 img2 V+0 C2000:el512 img2 V+0
+55/4 b=11 n=2 pr=0 cf=[14, 4] g=6 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+22/5 b=11 n=2 pr=0 cf=[5, 2, 3] g=6 | C500:el20 img2 V+0 C1000:el36 img2 V+0 C2000:el72 img2 V+0
+55/19 b=11 n=2 pr=0 cf=[3, 10, 2] g=6 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+44/3 b=11 n=3 pr=0 cf=[15, 3] g=6 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+55/16 b=11 n=3 pr=0 cf=[4, 2, 5, 2] g=6 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+55/6 b=11 n=3 pr=0 cf=[10, 2, 2, 2, 2, 2] g=6 | C500:el12 img1 V+0 C1000:el12 img1 V+0 C2000:el16 img1 V+0
+44/7 b=11 n=3 pr=0 cf=[7, 2, 2, 3] g=6 | C500:el64 img1 V+0 C1000:el132 img1 V+0 C2000:el284 img1 V+0
+33/4 b=11 n=4 pr=0 cf=[9, 2, 2, 2] g=6 | C500:el12 img2 V+0 C1000:el16 img2 V+0 C2000:el32 img2 V+0
+11/2 b=11 n=4 pr=1 cf=[6, 2] g=6 | C500:el240 img1 V+0 C1000:el576 img1 V+0 C2000:el1580 img1 V+0
+33/2 b=11 n=5 pr=0 cf=[17, 2] g=6 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+22/3 b=11 n=5 pr=0 cf=[8, 2, 2] g=6 | C500:el24 img2 V+0 C1000:el40 img2 V+0 C2000:el100 img2 V+0
+33/5 b=11 n=5 pr=0 cf=[7, 3, 2] g=6 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+39/5 b=13 n=1 pr=0 cf=[8, 5] g=8 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+52/7 b=13 n=2 pr=0 cf=[8, 2, 4] g=8 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+39/16 b=13 n=2 pr=0 cf=[3, 2, 5, 2] g=8 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el20 img0 V+0
+39/4 b=13 n=2 pr=0 cf=[10, 4] g=8 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+52/11 b=13 n=2 pr=0 cf=[5, 4, 3] g=8 | C500:el24 img3 V+0 C1000:el52 img3 V+0 C2000:el124 img3 V+0
+13/5 b=13 n=3 pr=1 cf=[3, 3, 2] g=8 | C500:el10 img0 V+0 C1000:el22 img0 V+0 C2000:el46 img0 V+0
+26/3 b=13 n=3 pr=0 cf=[9, 3] g=8 | C500:el12 img2 V+0 C1000:el24 img2 V+0 C2000:el44 img2 V+0
+52/5 b=13 n=4 pr=0 cf=[11, 2, 3] g=8 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+26/7 b=13 n=4 pr=0 cf=[4, 4, 2] g=8 | C500:el12 img2 V+0 C1000:el28 img2 V+0 C2000:el52 img2 V+0
+52/3 b=13 n=5 pr=0 cf=[18, 2, 2] g=8 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+26/5 b=13 n=5 pr=0 cf=[6, 2, 2, 2, 2] g=8 | C500:el2 img0 V+0 C1000:el6 img0 V+0 C2000:el10 img0 V+0
+13/2 b=13 n=5 pr=1 cf=[7, 2] g=8 | C500:el72 img3 V+0 C1000:el180 img3 V+0 C2000:el420 img3 V+0
+13/3 b=13 n=6 pr=1 cf=[5, 2, 2] g=8 | C500:el40 img0 V+0 C1000:el84 img0 V+0 C2000:el184 img0 V+0
+39/7 b=13 n=6 pr=0 cf=[6, 3, 2, 2] g=8 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+39/2 b=13 n=6 pr=0 cf=[20, 2] g=8 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+45/7 b=15 n=2 pr=0 cf=[7, 2, 4] g=19 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+45/2 b=15 n=7 pr=0 cf=[23, 2] g=19 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+34/5 b=17 n=1 pr=0 cf=[7, 5] g=17 | C500:el12 img4 V+0 C1000:el24 img7 V+2 C2000:el56 img7 V+2
+51/11 b=17 n=1 pr=0 cf=[5, 3, 4] g=17 | C500:el36 img6 V+0 C1000:el48 img6 V+0 C2000:el100 img6 V+0
+17/5 b=17 n=2 pr=1 cf=[4, 2, 3] g=17 | C500:el32 img2 V+0 C1000:el60 img2 V+0 C2000:el148 img2 V+0
+51/4 b=17 n=3 pr=0 cf=[13, 4] g=17 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+17/3 b=17 n=3 pr=1 cf=[6, 3] g=17 | C500:el56 img3 V+0 C1000:el132 img3 V+0 C2000:el380 img3 V+0
+34/13 b=17 n=4 pr=0 cf=[3, 3, 3, 2] g=17 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el6 img0 V+0
+51/5 b=17 n=5 pr=0 cf=[11, 2, 2, 2, 2] g=17 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+34/9 b=17 n=5 pr=0 cf=[4, 5, 2] g=17 | C500:el24 img1 V+0 C1000:el60 img1 V+0 C2000:el160 img1 V+0
+51/7 b=17 n=5 pr=0 cf=[8, 2, 2, 3] g=17 | C500:el8 img2 V+0 C1000:el16 img2 V+0 C2000:el28 img2 V+0
+34/3 b=17 n=7 pr=0 cf=[12, 2, 2] g=17 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el24 img2 V+0
+17/2 b=17 n=7 pr=1 cf=[9, 2] g=17 | C500:el28 img2 V+0 C1000:el60 img2 V+0 C2000:el136 img2 V+0
+51/2 b=17 n=8 pr=0 cf=[26, 2] g=17 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+17/4 b=17 n=8 pr=1 cf=[5, 2, 2, 2] g=17 | C500:el6 img0 V+0 C1000:el14 img0 V+0 C2000:el26 img0 V+0
+51/8 b=17 n=8 pr=0 cf=[7, 2, 3, 2] g=17 | C500:el20 img1 V+0 C1000:el56 img1 V+0 C2000:el108 img1 V+0
+19/4 b=19 n=1 pr=1 cf=[5, 4] g=22 | C500:el60 img3 V+0 C1000:el156 img3 V+0 C2000:el432 img3 V+0
+38/7 b=19 n=2 pr=0 cf=[6, 2, 4] g=22 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+57/13 b=19 n=3 pr=0 cf=[5, 2, 3, 3] g=22 | C500:el24 img4 V+0 C1000:el28 img4 V+0 C2000:el52 img4 V+0
+19/7 b=19 n=4 pr=1 cf=[3, 4, 2] g=22 | C500:el20 img0 V+0 C1000:el36 img0 V+0 C2000:el84 img0 V+0
+38/9 b=19 n=4 pr=0 cf=[5, 2, 2, 2, 3] g=22 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el24 img2 V+0
+38/3 b=19 n=5 pr=0 cf=[13, 3] g=22 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+57/11 b=19 n=5 pr=0 cf=[6, 2, 2, 2, 2, 3] g=22 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+57/7 b=19 n=5 pr=0 cf=[9, 2, 2, 2, 2, 2, 2] g=22 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el4 img0 V+0
+57/5 b=19 n=6 pr=0 cf=[12, 2, 3] g=22 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+57/4 b=19 n=6 pr=0 cf=[15, 2, 2, 2] g=22 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+19/2 b=19 n=8 pr=1 cf=[10, 2] g=22 | C500:el24 img2 V+0 C1000:el48 img2 V+0 C2000:el100 img2 V+0
+19/3 b=19 n=9 pr=1 cf=[7, 2, 2] g=22 | C500:el48 img1 V+0 C1000:el120 img1 V+0 C2000:el324 img1 V+0
+57/2 b=19 n=9 pr=0 cf=[29, 2] g=22 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+38/5 b=19 n=9 pr=0 cf=[8, 3, 2] g=22 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el24 img2 V+0
+46/17 b=23 n=1 pr=0 cf=[3, 4, 2, 3] g=35 | C500:el12 img4 V+0 C1000:el20 img4 V+0 C2000:el32 img4 V+0
+23/4 b=23 n=2 pr=1 cf=[6, 4] g=35 | C500:el32 img7 V+2 C1000:el68 img7 V+2 C2000:el156 img7 V+2
+23/7 b=23 n=3 pr=1 cf=[4, 2, 2, 3] g=35 | C500:el28 img4 V+0 C1000:el48 img4 V+0 C2000:el108 img4 V+0
+23/3 b=23 n=5 pr=1 cf=[8, 3] g=35 | C500:el12 img2 V+0 C1000:el28 img2 V+0 C2000:el60 img2 V+0
+46/11 b=23 n=5 pr=0 cf=[5, 2, 2, 2, 2, 3] g=35 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el16 img3 V+0
+46/5 b=23 n=7 pr=0 cf=[10, 2, 2, 2, 2] g=35 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el16 img2 V+0
+23/5 b=23 n=9 pr=1 cf=[5, 3, 2] g=35 | C500:el16 img2 V+0 C1000:el32 img2 V+0 C2000:el72 img2 V+0
+46/3 b=23 n=9 pr=0 cf=[16, 2, 2] g=35 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+23/2 b=23 n=10 pr=1 cf=[12, 2] g=35 | C500:el12 img2 V+0 C1000:el28 img2 V+0 C2000:el64 img2 V+0
+46/7 b=23 n=10 pr=0 cf=[7, 3, 2, 2] g=35 | C500:el12 img1 V+0 C1000:el24 img1 V+0 C2000:el64 img1 V+0
+50/3 b=25 n=7 pr=0 cf=[17, 3] g=48 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+50/7 b=25 n=7 pr=0 cf=[8, 2, 2, 2, 2, 2, 2] g=48 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el2 img0 V+0
+50/13 b=25 n=7 pr=0 cf=[4, 7, 2] g=48 | C500:el8 img2 V+0 C1000:el12 img4 V+0 C2000:el24 img4 V+0
+25/3 b=25 n=11 pr=1 cf=[9, 2, 2] g=48 | C500:el12 img2 V+0 C1000:el28 img2 V+0 C2000:el60 img2 V+0
+25/2 b=25 n=11 pr=1 cf=[13, 2] g=48 | C500:el12 img2 V+0 C1000:el28 img2 V+0 C2000:el52 img2 V+0
+25/7 b=25 n=11 pr=1 cf=[4, 3, 2, 2] g=48 | C500:el2 img0 V+0 C1000:el6 img0 V+0 C2000:el14 img0 V+0
+29/5 b=29 n=1 pr=1 cf=[6, 5] g=58 | C500:el32 img10 V+2 C1000:el80 img14 V+4 C2000:el148 img14 V+4
+58/9 b=29 n=2 pr=0 cf=[7, 2, 5] g=58 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+29/8 b=29 n=3 pr=1 cf=[4, 3, 3] g=58 | C500:el8 img2 V+0 C1000:el20 img2 V+0 C2000:el40 img2 V+0
+29/9 b=29 n=4 pr=1 cf=[4, 2, 2, 2, 3] g=58 | C500:el20 img4 V+0 C1000:el60 img8 V+2 C2000:el128 img8 V+2
+29/12 b=29 n=5 pr=1 cf=[3, 2, 4, 2] g=58 | C500:el2 img0 V+0 C1000:el6 img0 V+0 C2000:el10 img0 V+0
+29/3 b=29 n=7 pr=1 cf=[10, 3] g=58 | C500:el12 img2 V+0 C1000:el20 img2 V+0 C2000:el36 img2 V+0
+58/15 b=29 n=8 pr=0 cf=[4, 8, 2] g=58 | C500:el16 img4 V+0 C1000:el28 img4 V+0 C2000:el36 img4 V+0
+58/7 b=29 n=9 pr=0 cf=[9, 2, 2, 3] g=58 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+29/4 b=29 n=11 pr=1 cf=[8, 2, 2, 2] g=58 | C500:el12 img1 V+0 C1000:el48 img1 V+0 C2000:el116 img1 V+0
+58/3 b=29 n=11 pr=0 cf=[20, 2, 2] g=58 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+58/17 b=29 n=12 pr=0 cf=[4, 2, 4, 2, 2] g=58 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el2 img0 V+0
+58/11 b=29 n=13 pr=0 cf=[6, 2, 2, 3, 2] g=58 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+29/2 b=29 n=13 pr=1 cf=[15, 2] g=58 | C500:el12 img2 V+0 C1000:el20 img2 V+0 C2000:el36 img2 V+0
+58/5 b=29 n=14 pr=0 cf=[12, 3, 2] g=58 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+31/12 b=31 n=1 pr=1 cf=[3, 3, 2, 3] g=67 | C500:el8 img2 V+0 C1000:el20 img2 V+0 C2000:el40 img2 V+0
+31/7 b=31 n=2 pr=1 cf=[5, 2, 4] g=67 | C500:el24 img4 V+0 C1000:el44 img4 V+0 C2000:el80 img4 V+0
+31/4 b=31 n=4 pr=1 cf=[8, 4] g=67 | C500:el8 img2 V+0 C1000:el20 img2 V+0 C2000:el36 img2 V+0
+31/11 b=31 n=6 pr=1 cf=[3, 6, 2] g=67 | C500:el12 img1 V+0 C1000:el44 img1 V+0 C2000:el104 img1 V+0
+31/5 b=31 n=11 pr=1 cf=[7, 2, 2, 2, 2] g=67 | C500:el4 img0 V+0 C1000:el20 img0 V+0 C2000:el36 img0 V+0
+31/3 b=31 n=13 pr=1 cf=[11, 2, 2] g=67 | C500:el8 img2 V+0 C1000:el20 img2 V+0 C2000:el40 img2 V+0
+31/2 b=31 n=14 pr=1 cf=[16, 2] g=67 | C500:el8 img2 V+0 C1000:el20 img2 V+0 C2000:el36 img2 V+0
+35/3 b=35 n=9 pr=1 cf=[12, 3] g=117 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+35/2 b=35 n=16 pr=1 cf=[18, 2] g=117 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+37/8 b=37 n=6 pr=1 cf=[5, 3, 3] g=98 | C500:el16 img4 V+0 C1000:el28 img4 V+0 C2000:el48 img4 V+0
+37/13 b=37 n=7 pr=1 cf=[3, 7, 2] g=98 | C500:el8 img2 V+0 C1000:el28 img4 V+0 C2000:el64 img6 V+0
+37/7 b=37 n=9 pr=1 cf=[6, 2, 2, 3] g=98 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el24 img2 V+0
+37/5 b=37 n=10 pr=1 cf=[8, 2, 3] g=98 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el24 img2 V+0
+37/6 b=37 n=12 pr=1 cf=[7, 2, 2, 2, 2, 2] g=98 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el6 img0 V+0
+37/4 b=37 n=13 pr=1 cf=[10, 2, 2, 2] g=98 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+37/3 b=37 n=15 pr=1 cf=[13, 2, 2] g=98 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el24 img2 V+0
+37/10 b=37 n=16 pr=1 cf=[4, 4, 2, 2] g=98 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el20 img0 V+0
+37/2 b=37 n=17 pr=1 cf=[19, 2] g=98 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el24 img2 V+0
+41/6 b=41 n=1 pr=1 cf=[7, 6] g=123 | C500:el8 img4 V+0 C1000:el12 img4 V+0 C2000:el32 img8 V+2
+41/16 b=41 n=2 pr=1 cf=[3, 3, 2, 2, 3] g=123 | C500:el20 img8 V+2 C1000:el28 img8 V+2 C2000:el72 img8 V+2
+41/11 b=41 n=4 pr=1 cf=[4, 4, 3] g=123 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+41/13 b=41 n=6 pr=1 cf=[4, 2, 2, 2, 2, 2, 3] g=123 | C500:el32 img6 V+0 C1000:el44 img6 V+0 C2000:el112 img10 V+2
+41/3 b=41 n=11 pr=1 cf=[14, 3] g=123 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+41/12 b=41 n=12 pr=1 cf=[4, 2, 4, 2] g=123 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el28 img2 V+0
+41/5 b=41 n=13 pr=1 cf=[9, 2, 2, 2, 2] g=123 | C500:el12 img1 V+0 C1000:el16 img1 V+0 C2000:el48 img1 V+0
+41/4 b=41 n=14 pr=1 cf=[11, 2, 2, 2] g=123 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el28 img2 V+0
+41/9 b=41 n=18 pr=1 cf=[5, 3, 2, 2, 2] g=123 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el6 img0 V+0
+41/2 b=41 n=19 pr=1 cf=[21, 2] g=123 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+43/10 b=43 n=3 pr=1 cf=[5, 2, 2, 4] g=136 | C500:el4 img2 V+0 C1000:el12 img2 V+0 C2000:el20 img2 V+0
+43/12 b=43 n=6 pr=1 cf=[4, 3, 2, 3] g=136 | C500:el16 img4 V+0 C1000:el28 img8 V+2 C2000:el52 img8 V+2
+43/4 b=43 n=7 pr=1 cf=[11, 4] g=136 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+43/15 b=43 n=8 pr=1 cf=[3, 8, 2] g=136 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el28 img4 V+0
+43/6 b=43 n=13 pr=1 cf=[8, 2, 2, 2, 2, 2] g=136 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el20 img0 V+0
+43/9 b=43 n=15 pr=1 cf=[5, 5, 2] g=136 | C500:el16 img4 V+1 C1000:el20 img5 V+1 C2000:el68 img5 V+1
+43/3 b=43 n=17 pr=1 cf=[15, 2, 2] g=136 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+43/8 b=43 n=19 pr=1 cf=[6, 2, 3, 2] g=136 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+43/2 b=43 n=20 pr=1 cf=[22, 2] g=136 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+43/5 b=43 n=21 pr=1 cf=[9, 3, 2] g=136 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el20 img2 V+0
+47/6 b=47 n=2 pr=1 cf=[8, 6] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/15 b=47 n=7 pr=1 cf=[4, 2, 2, 2, 2, 2, 2, 3] g=165 | C500:el8 img2 V+0 C1000:el16 img6 V+2 C2000:el20 img6 V+2
+47/4 b=47 n=8 pr=1 cf=[12, 4] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/9 b=47 n=12 pr=1 cf=[6, 2, 2, 2, 3] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/3 b=47 n=13 pr=1 cf=[16, 3] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/5 b=47 n=14 pr=1 cf=[10, 2, 3] g=165 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+47/13 b=47 n=16 pr=1 cf=[4, 3, 3, 2] g=165 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el16 img2 V+0
+47/11 b=47 n=19 pr=1 cf=[5, 2, 2, 3, 2] g=165 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el16 img2 V+0
+47/7 b=47 n=20 pr=1 cf=[7, 4, 2] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/2 b=47 n=22 pr=1 cf=[24, 2] g=165 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+47/10 b=47 n=23 pr=1 cf=[5, 4, 2, 2] g=165 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el12 img2 V+0
+49/9 b=49 n=2 pr=1 cf=[6, 2, 5] g=201 | C500:el16 img5 V+1 C1000:el32 img5 V+1 C2000:el60 img5 V+1
+49/5 b=49 n=5 pr=1 cf=[10, 5] g=201 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+49/17 b=49 n=9 pr=1 cf=[3, 9, 2] g=201 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+49/18 b=49 n=12 pr=1 cf=[3, 4, 3, 2] g=201 | C500:el4 img0 V+0 C1000:el4 img0 V+0 C2000:el4 img0 V+0
+49/4 b=49 n=16 pr=1 cf=[13, 2, 2, 2] g=201 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+49/3 b=49 n=19 pr=1 cf=[17, 2, 2] g=201 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+49/2 b=49 n=23 pr=1 cf=[25, 2] g=201 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+53/6 b=53 n=3 pr=1 cf=[9, 6] g=212 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+53/14 b=53 n=5 pr=1 cf=[4, 5, 3] g=212 | C500:el16 img3 V+0 C1000:el20 img3 V+0 C2000:el28 img3 V+0
+53/10 b=53 n=6 pr=1 cf=[6, 2, 2, 4] g=212 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+53/23 b=53 n=7 pr=1 cf=[3, 2, 2, 5, 2] g=212 | C500:el2 img0 V+0 C1000:el2 img0 V+0 C2000:el2 img0 V+0
+53/17 b=53 n=8 pr=1 cf=[4, 2, 2, 2, 2, 2, 2, 2, 3] g=212 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+53/8 b=53 n=12 pr=1 cf=[7, 3, 3] g=212 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+53/3 b=53 n=15 pr=1 cf=[18, 3] g=212 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+53/4 b=53 n=17 pr=1 cf=[14, 2, 2, 2] g=212 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+53/11 b=53 n=18 pr=1 cf=[5, 6, 2] g=212 | C500:el8 img4 V+0 C1000:el12 img4 V+0 C2000:el44 img8 V+2
+53/12 b=53 n=19 pr=1 cf=[5, 2, 4, 2] g=212 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el16 img6 V+2
+53/7 b=53 n=22 pr=1 cf=[8, 3, 2, 2] g=212 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+53/2 b=53 n=25 pr=1 cf=[27, 2] g=212 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+53/5 b=53 n=26 pr=1 cf=[11, 3, 2] g=212 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+55/7 b=55 n=1 pr=1 cf=[8, 7] g=295 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+55/13 b=55 n=4 pr=1 cf=[5, 2, 2, 2, 4] g=295 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+55/3 b=55 n=21 pr=1 cf=[19, 2, 2] g=295 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+55/2 b=55 n=26 pr=1 cf=[28, 2] g=295 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+59/25 b=59 n=1 pr=1 cf=[3, 2, 3, 2, 2, 3] g=266 | C500:el12 img4 V+0 C1000:el32 img8 V+2 C2000:el48 img8 V+2
+59/6 b=59 n=4 pr=1 cf=[10, 6] g=266 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+59/18 b=59 n=5 pr=1 cf=[4, 2, 2, 3, 3] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+59/5 b=59 n=7 pr=1 cf=[12, 5] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+59/24 b=59 n=8 pr=1 cf=[3, 2, 7, 2] g=266 | C500:el12 img1 V+0 C1000:el12 img1 V+0 C2000:el16 img1 V+0
+59/19 b=59 n=9 pr=1 cf=[4, 2, 2, 2, 2, 2, 2, 2, 2, 3] g=266 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+59/7 b=59 n=10 pr=1 cf=[9, 2, 4] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+59/4 b=59 n=11 pr=1 cf=[15, 4] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+59/3 b=59 n=17 pr=1 cf=[20, 3] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el8 img2 V+0
+59/9 b=59 n=22 pr=1 cf=[7, 3, 2, 2, 2] g=266 | C500:el8 img2 V+0 C1000:el12 img2 V+0 C2000:el12 img2 V+0
+59/14 b=59 n=24 pr=1 cf=[5, 2, 2, 2, 3, 2] g=266 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0
+59/11 b=59 n=27 pr=1 cf=[6, 2, 3, 2, 2] g=266 | C500:el8 img2 V+0 C1000:el8 img2 V+0 C2000:el12 img2 V+0
+59/2 b=59 n=28 pr=1 cf=[30, 2] g=266 | C500:el4 img2 V+0 C1000:el4 img2 V+0 C2000:el12 img2 V+0
+59/8 b=59 n=29 pr=1 cf=[8, 2, 3, 2] g=266 | C500:el4 img2 V+0 C1000:el8 img2 V+0 C2000:el8 img2 V+0

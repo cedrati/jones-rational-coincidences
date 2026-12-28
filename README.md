@@ -12,6 +12,7 @@
 | **Proof** | [**Checked by Lean**](lean/README.md), against both moves and for chains of any length. Also [written, step by step](PROOF.md) |
 | **Not only one pair** | Below 5,000, [80 groups of knots](twins/FINER.md) escape the two moves (a computation, on top of theorems checked by Lean) |
 | **A second result** | [One direction of a conjecture of 2025](denominators/README.md) on the denominators of q-deformed fractions, also **checked by Lean** |
+| **New: a third result** | [A knot and a fraction with the same polynomial](golden/README.md), whenever $a^2+a\equiv1 \pmod s$, the equation of the golden ratio. Proved, with its converse, and **checked by Lean** |
 | **Reviews** | By AI only: [who checked what](REVIEWS.md). **No human has reviewed it yet** |
 | **Not checked by Lean** | Two theorems that we quote: the formula of the paper for the Jones polynomial, and Schubert's theorem |
 | **Not read** | The journal version of the paper, and the thesis that it cites, could state the conjecture in another way |
@@ -77,6 +78,14 @@ The Jones polynomials of rational knots belong to a larger family: the polynomia
 
 The proof is short, and Lean checks it from the published definition. The formula for the slope was already known (J. Lasker). We found no earlier proof of the conjecture, in a limited search. [Read the note](denominators/README.md).
 
+## A knot and a fraction with the same polynomial
+
+The two families above are usually compared with themselves: knots with knots, fractions with fractions. Here they meet. When $a^2+a\equiv1 \pmod s$, the Jones polynomial of the knot $s/q$, $q=-a$, **is** the quantum denominator of the fraction $(a-1)/s$, up to a power of $u$ (both up to the usual unit and change of variable). The condition says that $a$ behaves like $1/\varphi$, the inverse of the golden ratio, modulo $s$. The first case, $s=5$, is the figure-eight knot and the fraction $1/5$.
+
+<p align="center"><img src="figures/golden.svg" alt="A 2 by 2 matrix: the Jones polynomial of the knot sits on the diagonal, the quantum denominator of a fraction on the anti-diagonal. When a squared plus a is 1 modulo s, they agree. Example s = 11, a = 3: the coefficients 1 2 2 2 2 1 1 are the same on both sides." width="860"></p>
+
+Why: the condition makes the matrix of the fraction a "golden" matrix, and the representation keeps a hermitian form (Squier, 1984) that moves the polynomial from the diagonal to the anti-diagonal. The converse holds too: if the two polynomials agree up to $\pm u^k$, then $a^2+a\equiv1$. Both are **checked by Lean**. The ingredients are classical; we did not find the statement itself, in a limited search, and do not claim that it is new. [Read the note](golden/README.md).
+
 ## What this does not say
 
 - The two moves are correct theorems. Only the claim that they are *enough* is false.
@@ -94,7 +103,6 @@ The question came from [Homometry](https://github.com/cedrati/Homometry), a stud
 
 **Research in progress:** the notes that followed, on composite numbers, are in [`research/`](research/README.md). They are a work in progress, not reviewed. Among them: two different rational knots with the same Jones polynomial have lens spaces with the same homotopy type but not the same shape (proved on paper, with a lemma checked by Lean), and almost all coincidences of q-deformed denominators come from three moves on continued fractions (computed).
 
-**Research in progress:** the [`research/`](research/README.md) folder holds the raw notebooks of the next steps (composite denominators, congruence laws, the threshold at 23). Work in progress, not reviewed.
 
 **Found a mistake?** Please [open an issue](https://github.com/cedrati/jones-rational-coincidences/issues), in English or French.
 

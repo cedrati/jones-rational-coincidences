@@ -2,7 +2,7 @@
 
 *[Version française](THEOREM.fr.md)* · *Olivier Cedrati and Claude (Anthropic), 27 December 2026.*
 
-**Status: a theorem, with a complete written proof. Not yet checked by Lean. Read by AI only. We do not claim that it is new.**
+**Status: a theorem, with a complete written proof. Theorem 1 and the arithmetic part of corollaries 1 and 4 are checked by Lean (28 December 2026, [`lean/NoteA.lean`](../lean/NoteA.lean), `theorem_1`); the link between the matrix expression and the Jones polynomial is Theorem 4.2 of Lawrence and Rosenstein, and Schubert's theorem is not in Lean. Read by AI only. We do not claim that it is new.**
 
 Two different rational knots are **twins** if they have the same Jones polynomial, up to a unit $\pm u^k$. We count a knot and its mirror image as different. By Schubert's theorem, $p/q$ and $p/q'$ give the same knot exactly when $q'\equiv q$ or $qq'\equiv1$ modulo $p$. The mirror image of $p/q$ is $p/(-q)$.
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>Un nœud et une fraction, un même polynôme</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="640" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="23" fill="#1f2a36" text-anchor="middle" font-weight="650" >Un nœud et une fraction, un même polynôme</text>
+<text x="480.0" y="72.0" font-size="17" fill="#5b6876" text-anchor="middle" font-weight="400" >Tous deux vivent dans la même matrice 2 × 2, à des places différentes</text>
+<rect x="290.0" y="104.0" width="192.0" height="88.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<rect x="490.0" y="104.0" width="192.0" height="88.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<rect x="290.0" y="200.0" width="192.0" height="88.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="2" />
+<rect x="490.0" y="200.0" width="192.0" height="88.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="386.0" y="144.0" font-size="18" fill="#1f2a36" text-anchor="middle" font-weight="650" >Jones</text>
+<text x="386.0" y="168.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >du nœud</text>
+<text x="586.0" y="240.0" font-size="18" fill="#1f2a36" text-anchor="middle" font-weight="650" >Jones</text>
+<text x="586.0" y="264.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >du nœud</text>
+<text x="586.0" y="144.0" font-size="18" fill="#1f2a36" text-anchor="middle" font-weight="650" >Fraction</text>
+<text x="586.0" y="168.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >dénominateur quantique</text>
+<text x="386.0" y="240.0" font-size="18" fill="#1f2a36" text-anchor="middle" font-weight="650" >Fraction</text>
+<text x="386.0" y="264.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >dénominateur quantique</text>
+<path d="M276 148C220 174 220 222 276 244" fill="none" stroke="#2f8557" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2f8557)"/>
+<text x="206.0" y="174.0" font-size="16" fill="#2f8557" text-anchor="end" font-weight="650" >Quand</text>
+<text x="206.0" y="196.0" font-size="16" fill="#2f8557" text-anchor="end" font-weight="650" >a² + a ≡ 1</text>
+<text x="206.0" y="218.0" font-size="15" fill="#5b6876" text-anchor="end" font-weight="400" >(le nombre d’or)</text>
+<text x="480.0" y="350.0" font-size="18" fill="#1f2a36" text-anchor="middle" font-weight="650" >Exemple : s = 11, a = 3, car 3² + 3 = 12 ≡ 1 (mod 11)</text>
+<rect x="110.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="148.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="186.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="224.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="262.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="300.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<rect x="338.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#e4eef8" stroke="#2563a8" stroke-width="1.6" />
+<text x="239.0" y="548.0" font-size="16" fill="#1f2a36" text-anchor="middle" font-weight="650" >Jones du nœud 11/(−3)</text>
+<text x="239.0" y="570.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >coefficients 1 2 2 2 2 1 1</text>
+<rect x="590.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="628.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="666.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="704.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="742.0" y="440.0" width="30.0" height="80.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="780.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<rect x="818.0" y="480.0" width="30.0" height="40.0" rx="4" fill="#fbeadd" stroke="#d4691e" stroke-width="1.6" />
+<text x="719.0" y="548.0" font-size="16" fill="#1f2a36" text-anchor="middle" font-weight="650" >Dénominateur quantique de 2/11</text>
+<text x="719.0" y="570.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >q⁶ + 2q⁵ + 2q⁴ + 2q³ + 2q² + q + 1</text>
+<text x="480.0" y="470.0" font-size="44" fill="#1f2a36" text-anchor="middle" font-weight="650" >=</text>
+<text x="480.0" y="500.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >au facteur u près</text>
+<text x="480.0" y="614.0" font-size="16" fill="#5b6876" text-anchor="middle" font-weight="400" >Prouvé pour tous s et a tels que a² + a ≡ 1, et vérifié par Lean, avec sa réciproque.</text></svg>

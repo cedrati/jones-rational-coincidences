@@ -38,11 +38,12 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | 7r has twins iff r ≡ ±1, ±2 mod 7, except r = 13, 19, 29, 71, 659 | **Computed** |
 | The detection surfaces have genus 0, 1, 6, 8, 17, 22, 35 for b = 5, 7, 11, 13, 17, 19, 23; so no blocking is possible for b = 5 | **Proved** |
 | Blocked pairs: 12 for smallest factor 17, 367 for ≥ 23 (p < 20,000) | **Computed**, after correction (see below) |
-| Two different rational knots with the same Jones polynomial have double branched covers (lens spaces) that are **homotopy equivalent, preserving orientation, but not homeomorphic** (p odd). True for all 32,793 pairs of the census | **Proved** on paper, from note A and classical theorems; the arithmetic lemma is **checked by Lean** ([`lean/Lens.lean`](../lean/Lens.lean)). For links (p even) the lemma is false, the conclusion only **computed** (`6-lens-spaces`) |
+| Two different rational knots with the same Jones polynomial have double branched covers (lens spaces) that are **homotopy equivalent, preserving orientation, but not homeomorphic** (p odd). True for all 32,793 pairs of the census | **Proved** on paper, from note A and classical theorems; the arithmetic lemma ([`lean/Lens.lean`](../lean/Lens.lean)) and Theorem 1 of note A ([`lean/NoteA.lean`](../lean/NoteA.lean)) are **checked by Lean**; Whitehead and Reidemeister–Brody are not. For links (p even) the lemma is false, the conclusion only **computed** (`6-lens-spaces`) |
 | The difference between the two paths always lies in the +1 part of one involution (Fricke composed with complex conjugation) | **Proved** (`7-threshold-worlds`) |
 | A family whose twins stay on the line of their parent knot can never be blocked | **Proved** (`7-threshold-worlds`) |
 | Blocking comes from rare families: for 23, only the parent 23/4; for 17, one family of links (34/5) | **Computed** (`7-threshold-worlds`) |
 | Why blocking starts near 23, with 23/4 | **Open**: no property of the surface alone predicts it |
+| Blind test of a rule frozen in advance ("a world blocks iff its +1 part is non-zero", probe c ≤ 1000): 7 of 14 blocking worlds found, no false alarm, balanced accuracy 0.75 against 0.65 for "b ≥ 23" | **Computed** (`9-prediction`). With c ≤ 5000, after the test: 12 of 14, no false alarm. With a stricter labelling (N0 = 20) the rule no longer beats the baseline (0.750 against 0.831). Still a conjecture |
 
 ### Between the two worlds
 
@@ -50,7 +51,8 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | --- | --- |
 | Both rules (fractions and knots) follow from one argument on the same 2 × 2 matrix | **Proved** |
 | A mixed type exists: a Jones polynomial equal to a quantum denominator | **Computed** (777 pairs below 3,000) |
-| "Golden family": if a² + a ≡ 1 mod s, the Jones polynomial of a equals the quantum denominator of a − 1 | **Conjectured**. No failure in 539 tests, up to s = 3,000,000 |
+| "Golden family": if a² + a ≡ 1 mod s, the Jones polynomial of a equals the quantum denominator of a − 1, up to u; and conversely | **Proved and checked by Lean**: see [the golden note](../golden/README.md) (`8-golden`) |
+| Of the 382 other mixed classes below 3,000, 130 extend to one-parameter families; three are tested at length (F1, F2, F3; F3 contains a golden subfamily) | **Computed**; no proof yet |
 | No pair of fractions with equal denominators is a pair of twin knots | **Computed** |
 
 ## Ideas tested and refuted
@@ -77,6 +79,8 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | [`5-depth/`](5-depth/REPORT.md) | How many derivatives are needed, values at roots of unity |
 | [`6-lens-spaces/`](6-lens-spaces/REPORT.md) | Jones twins and lens spaces; the Lean lemma is in [`lean/Lens.lean`](../lean/Lens.lean) |
 | [`7-threshold-worlds/`](7-threshold-worlds/REPORT.md) | Where the difference between twin paths lives, and which families block |
+| [`8-golden/`](8-golden/proof/REPORT.md) | The golden theorem: proof and programs (`proof`), independent audit (`audit`), literature search (`literature`), notes on the Lean proof (`lean`). The Lean files are in [`lean/`](../lean/) |
+| [`9-prediction/`](9-prediction/REPORT.md) | Blind test of a blocking rule frozen before the test labels were computed (`rule.txt`, `frozen.sha256`) |
 
 Each subfolder has a `REPORT.md` or `AUDIT.md` (in French) and its programs. The paths written inside the reports refer to the working environment where they were made; large data files are compressed (`.gz`). The programs are in Python or C++, with no special libraries except where stated.
 
