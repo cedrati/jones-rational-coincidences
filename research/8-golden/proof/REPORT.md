@@ -60,7 +60,7 @@ $$\rho(\gamma)\,w_-=e_1-\rho(\gamma\bar\gamma)\,e_1 .$$
 *Preuve.* Posons $G=\rho(g)$.
 1. Par le lemme B, $\rho(\gamma)=G\,P\,E\,(G')^{-1}E$.
 2. Par le lemme C, $(G')^{-1}=H^{-T}G^TH^T$. Comme $\det G=1$, on a aussi $G^T=J_0^{-1}G^{-1}J_0$.
-3. Le calcul direct donne $J_0H^TEw_-=\frac{N_6}{\delta}e_1$, avec $H$ normalisé comme ci-dessus. Il en résulte $\rho(\gamma)w_-=G\,K\,G^{-1}e_1$.
+3. Le calcul direct donne $J_0H^TEw_-=N_6\,e_1$ (**corrigé** le 28 décembre ; la version d'origine portait $\frac{N_6}{\delta}$, une coquille relevée par l'audit et vérifiée avec sympy), avec $H$ normalisé comme ci-dessus. Il en résulte $\rho(\gamma)w_-=G\,K\,G^{-1}e_1$.
 4. Toujours par le lemme B, $\rho(\gamma\bar\gamma)=G\,Q\,G^{-1}$.
 5. Le lemme D conclut. ∎
 
