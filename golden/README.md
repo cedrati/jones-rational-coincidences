@@ -16,8 +16,8 @@ The golden ratio $\varphi=1.618\ldots$ satisfies $\varphi^2=\varphi+1$, so its i
 
 We use the notation of [the Lean files](../lean/README.md). [Note A](../twins/THEOREM.md) uses a conjugate form of the same representation.
 
-- **The matrices.** $\rho$ sends the generators of $\mathrm{SL}_2(\mathbb Z)$ to $\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix}$ and $\rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}$, with entries in $\mathbb Z[u,u^{-1}]$.
-- **The fraction $a/s$** gives the integer matrix $\gamma_a=\begin{pmatrix}a&b\cr s&a^\ast\end{pmatrix}$, where $a^\ast$ is the inverse of $a$ modulo $s$, taken between $0$ and $s$.
+- **The matrices.** $`\rho`$ sends the generators of $`\mathrm{SL}_2(\mathbb Z)`$ to $`\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix}`$ and $`\rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}`$, with entries in $`\mathbb Z[u,u^{-1}]`$.
+- **The fraction $`a/s`$** gives the integer matrix $`\gamma_a=\begin{pmatrix}a&b\cr s&a^\ast\end{pmatrix}`$, where $`a^\ast`$ is the inverse of $`a`$ modulo $`s`$, taken between $`0`$ and $`s`$.
 - **The Jones side.** $J(\gamma)=\mathrm{tr}\thinspace\rho(\gamma T)-u\thinspace\mathrm{tr}\thinspace\rho(\gamma)$. For $\gamma=\gamma_a$, this is the Jones polynomial of the rational knot $s/q$ with $q=-a$, up to a unit and a change of variable, by Theorem 4.2 of Lawrence and Rosenstein (the formula is matched in [`lean/Paper.lean`](../lean/Paper.lean)).
 - **The fraction side.** $\Sigma(\gamma)$ is the lower left entry of $\rho(\gamma)$. For $\gamma=\gamma_a$, $\Sigma(\gamma_a)=u^{-N}S_{a/s}(u^2)$, where $S_{a/s}$ is the quantum denominator and $N$ its degree.
 
@@ -39,11 +39,13 @@ We use the notation of [the Lean files](../lean/README.md). [Note A](../twins/TH
 
 The proof has four steps. Steps 1 and 2 are classical facts.
 
-1. **A golden matrix.** $a^2+a\equiv1$ means $a^\ast\equiv a+1$, so $\gamma_a=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}$. Composed with a reflection, this matrix satisfies $x^2+x-1=0$: its eigenvalues are $1/\varphi$ and $-\varphi$.
+1. **A golden matrix.** $`a^2+a\equiv1`$ means $`a^\ast\equiv a+1`$, so $`\gamma_a=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$. Composed with a reflection, this matrix satisfies $`x^2+x-1=0`$: its eigenvalues are $`1/\varphi`$ and $`-\varphi`$.
 2. **Only one golden matrix, up to symmetry.** Every such matrix is $gU\bar g^{-1}$ with $U=ST$, where the bar is the conjugation by $\mathrm{diag}(1,-1)$. This is the Latimer–MacDuffee theorem, because the ring $\mathbb Z[\varphi]$ has class number 1 and a unit of norm $-1$; we prove it directly by a Euclidean descent.
 3. **A quantum golden relation.** Two explicit matrices $K$ and $Q=\rho(U\bar U)$ satisfy $K+Q=I$. At $u=1$, this is $F+F^2=I$: the golden relation itself.
 4. **Unitarity.** The representation preserves a hermitian form (Squier, 1984). This moves the polynomial from the diagonal to the anti-diagonal of the matrix. With the classical identity $\gamma_a\bar\gamma_a=-\gamma_{a-1}T^{-1}$, we get the vector identity
-$$\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=e_1+u^{-1}\rho(\gamma_{a-1})\thinspace e_1,\qquad \delta=u-u^{-1}.$$
+```math
+\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=e_1+u^{-1}\rho(\gamma_{a-1})\thinspace e_1,\qquad \delta=u-u^{-1}.
+```
 Its second line is the theorem. Its first line gives a bonus on numerators.
 
 **The converse** uses the argument of note A, with the bar $u\mapsto u^{-1}$ and no derivative. $\bar J-J$ is $\delta$ times the trace of $\gamma_a$, and $\bar\Sigma-\Sigma$ is $\delta$ times a polynomial equal to $(a-1)-(a-1)^\ast$ at $u=1$ (`Sig_bar`). Setting $u=1$ in the quotients gives $a+a^\ast\equiv(a-1)-(a-1)^\ast$ modulo $s$; multiplying by $a(a-1)$ gives $a^2+a\equiv1$. No normalisation is needed.

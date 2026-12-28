@@ -16,8 +16,8 @@ Le nombre d'or $\varphi=1{,}618\ldots$ vérifie $\varphi^2=\varphi+1$, donc son 
 
 Nous utilisons les notations des [fichiers Lean](../lean/README.md). La [note A](../twins/THEOREM.fr.md) utilise une forme conjuguée de la même représentation.
 
-- **Les matrices.** $\rho$ envoie les générateurs de $\mathrm{SL}_2(\mathbb Z)$ sur $\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix}$ et $\rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}$, à coefficients dans $\mathbb Z[u,u^{-1}]$.
-- **La fraction $a/s$** donne la matrice entière $\gamma_a=\begin{pmatrix}a&b\cr s&a^\ast\end{pmatrix}$, où $a^\ast$ est l'inverse de $a$ modulo $s$, pris entre $0$ et $s$.
+- **Les matrices.** $`\rho`$ envoie les générateurs de $`\mathrm{SL}_2(\mathbb Z)`$ sur $`\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix}`$ et $`\rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}`$, à coefficients dans $`\mathbb Z[u,u^{-1}]`$.
+- **La fraction $`a/s`$** donne la matrice entière $`\gamma_a=\begin{pmatrix}a&b\cr s&a^\ast\end{pmatrix}`$, où $`a^\ast`$ est l'inverse de $`a`$ modulo $`s`$, pris entre $`0`$ et $`s`$.
 - **Le côté Jones.** $J(\gamma)=\mathrm{tr}\thinspace\rho(\gamma T)-u\thinspace\mathrm{tr}\thinspace\rho(\gamma)$. Pour $\gamma=\gamma_a$, c'est le polynôme de Jones du nœud rationnel $s/q$ avec $q=-a$, à une unité et un changement de variable près, d'après le théorème 4.2 de Lawrence et Rosenstein (la correspondance des formules est dans [`lean/Paper.lean`](../lean/Paper.lean)).
 - **Le côté fraction.** $\Sigma(\gamma)$ est le coefficient en bas à gauche de $\rho(\gamma)$. Pour $\gamma=\gamma_a$, $\Sigma(\gamma_a)=u^{-N}S_{a/s}(u^2)$, où $S_{a/s}$ est le dénominateur quantique et $N$ son degré.
 
@@ -39,11 +39,13 @@ Nous utilisons les notations des [fichiers Lean](../lean/README.md). La [note A]
 
 La preuve a quatre étapes. Les étapes 1 et 2 sont des faits classiques.
 
-1. **Une matrice dorée.** $a^2+a\equiv1$ veut dire $a^\ast\equiv a+1$, donc $\gamma_a=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}$. Composée avec une réflexion, cette matrice vérifie $x^2+x-1=0$ : ses valeurs propres sont $1/\varphi$ et $-\varphi$.
+1. **Une matrice dorée.** $`a^2+a\equiv1`$ veut dire $`a^\ast\equiv a+1`$, donc $`\gamma_a=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$. Composée avec une réflexion, cette matrice vérifie $`x^2+x-1=0`$ : ses valeurs propres sont $`1/\varphi`$ et $`-\varphi`$.
 2. **Une seule matrice dorée, à symétrie près.** Toute matrice de ce type s'écrit $gU\bar g^{-1}$ avec $U=ST$, où la barre est la conjugaison par $\mathrm{diag}(1,-1)$. C'est le théorème de Latimer–MacDuffee, parce que l'anneau $\mathbb Z[\varphi]$ a un nombre de classes 1 et une unité de norme $-1$ ; nous le prouvons directement par une descente d'Euclide.
 3. **Une relation dorée quantique.** Deux matrices explicites $K$ et $Q=\rho(U\bar U)$ vérifient $K+Q=I$. En $u=1$, c'est $F+F^2=I$ : la relation du nombre d'or elle-même.
 4. **L'unitarité.** La représentation préserve une forme hermitienne (Squier, 1984). C'est ce qui fait passer le polynôme de la diagonale à l'antidiagonale de la matrice. Avec l'identité classique $\gamma_a\bar\gamma_a=-\gamma_{a-1}T^{-1}$, on obtient l'identité vectorielle
-$$\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=e_1+u^{-1}\rho(\gamma_{a-1})\thinspace e_1,\qquad \delta=u-u^{-1}.$$
+```math
+\rho(\gamma_a)\begin{pmatrix}1\cr -\delta\end{pmatrix}=e_1+u^{-1}\rho(\gamma_{a-1})\thinspace e_1,\qquad \delta=u-u^{-1}.
+```
 Sa seconde ligne est le théorème. Sa première ligne donne un bonus sur les numérateurs.
 
 **La réciproque** utilise l'argument de la note A, avec la barre $u\mapsto u^{-1}$ et sans dérivée. $\bar J-J$ vaut $\delta$ fois la trace de $\gamma_a$, et $\bar\Sigma-\Sigma$ vaut $\delta$ fois un polynôme égal à $(a-1)-(a-1)^\ast$ en $u=1$ (`Sig_bar`). En posant $u=1$ dans les quotients, on obtient $a+a^\ast\equiv(a-1)-(a-1)^\ast$ modulo $s$ ; en multipliant par $a(a-1)$, on obtient $a^2+a\equiv1$. Aucune normalisation n'est nécessaire.
