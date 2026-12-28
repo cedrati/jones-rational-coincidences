@@ -1,0 +1,8 @@
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a v4.37.0
+255c5c2c6414f07312b9ac45f857a60d1948a118f4a6275ec7475eeac9f2dd00  Lens.lean
+$ lean -o Lens.olean Lens.lean
+'Lens.square_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lens.isSquare_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lens.square_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

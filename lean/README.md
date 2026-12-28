@@ -1,6 +1,6 @@
 # What Lean checks
 
-Two results: the counterexample 943 (first part), and [the denominators of q-deformed fractions](#the-denominators-of-q-deformed-fractions) (last part).
+Three results: the counterexample 943 (first part), [the denominators of q-deformed fractions](#the-denominators-of-q-deformed-fractions), and [an arithmetic lemma on lens spaces](#lens-spaces-work-in-progress) (work in progress).
 
 # The counterexample
 
@@ -58,6 +58,12 @@ This is [another result](../denominators/README.md), independent of the countere
 | [`Exact.lean`](Exact.lean) | The exact slope: `exact_slope` and `equal_den` (Theorem 5 and Corollary 6 of the note) |
 
 Same axioms, no `sorry`. The output, the versions and the SHA-256 of the files are in [`compilation_denominators.log`](compilation_denominators.log). Lean does not say that `hj`, `Mneg`, `col` and `IsDen` are a faithful reading of the paper: please compare them. The "if" part of the conjecture is not in these files.
+
+## Lens spaces (work in progress)
+
+[`Lens.lean`](Lens.lean) proves an arithmetic lemma used in [research/6-lens-spaces](../research/6-lens-spaces/REPORT.md): if $p$ is odd, $q$ is prime to $p$ and $p$ divides $(r-q)(qr-1)$, then $qr$ is a square modulo $p$ (`square_of_dvd`, `isSquare_zmod`, `square_of_trace`).
+
+With Theorem 1 of [note A](../twins/THEOREM.md) and two classical classifications (Whitehead, Reidemeister–Brody), it gives: two different rational knots with the same Jones polynomial have double branched covers that are homotopy equivalent but not homeomorphic. **Only the lemma is checked by Lean.** Note A, Whitehead and Reidemeister–Brody are not. Same axioms, no `sorry`; output in [`compilation_lens.log`](compilation_lens.log).
 
 ## To run it
 

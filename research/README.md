@@ -23,7 +23,8 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | 11q: q ≡ ±1, ±2, ±5 mod 11, q ∉ {2, 5}, always gives coincidences | **Proved**. But the converse is **false**: s = 4873, 5357, 7711 are exceptions |
 | These laws come from swapping two blocks whose denominators are multiples of the small factor | **Computed** for 3, 4, 5, 7, 11. From 13 on, another mechanism dominates |
 | The cut between 5 and 7 matches the triangle groups (2, 3, d): finite for d ≤ 5, hyperbolic for d ≥ 7 | The group fact is **classical**. The link with the laws is **conjectured** |
-| Equal degree and first four derivatives at q = 1 decide equality below 12,000; three are not enough (first case 1115/3196 and 1251/3196) | **Computed** |
+| Equal degree and first four derivatives at q = 1 decide equality below **30,000**; three are not enough (first case 1115/3196 and 1251/3196). The fourth one is needed for only 96 of 3.6 million pairs | **Computed** (`5-depth`) |
+| With the same degree and the same a* − a, the values at q = −1, ζ₃ and i are always equal, and at ζ₅ whenever 5 does not divide s. The cut is between 5 and 6, as in the classical fact that the normal closure of Tⁿ is Γ(n) only for n ≤ 5 | **Computed**; the explanation is a sketch (`5-depth`) |
 | The second derivative involves a weight-4 Dedekind sum | One form **proved**, the simplest form **computed** |
 | Squares of primes ℓ² with coincidences: 13, 29, 37, 89, 97, 109, … (36 primes below 12,000) | **Computed**. No arithmetic rule found |
 
@@ -37,7 +38,11 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | 7r has twins iff r ≡ ±1, ±2 mod 7, except r = 13, 19, 29, 71, 659 | **Computed** |
 | The detection surfaces have genus 0, 1, 6, 8, 17, 22, 35 for b = 5, 7, 11, 13, 17, 19, 23; so no blocking is possible for b = 5 | **Proved** |
 | Blocked pairs: 12 for smallest factor 17, 367 for ≥ 23 (p < 20,000) | **Computed**, after correction (see below) |
-| Why blocking starts near 23 | **Open** |
+| Two different rational knots with the same Jones polynomial have double branched covers (lens spaces) that are **homotopy equivalent, preserving orientation, but not homeomorphic** (p odd). True for all 32,793 pairs of the census | **Proved** on paper, from note A and classical theorems; the arithmetic lemma is **checked by Lean** ([`lean/Lens.lean`](../lean/Lens.lean)). For links (p even) the lemma is false, the conclusion only **computed** (`6-lens-spaces`) |
+| The difference between the two paths always lies in the +1 part of one involution (Fricke composed with complex conjugation) | **Proved** (`7-threshold-worlds`) |
+| A family whose twins stay on the line of their parent knot can never be blocked | **Proved** (`7-threshold-worlds`) |
+| Blocking comes from rare families: for 23, only the parent 23/4; for 17, one family of links (34/5) | **Computed** (`7-threshold-worlds`) |
+| Why blocking starts near 23, with 23/4 | **Open**: no property of the surface alone predicts it |
 
 ### Between the two worlds
 
@@ -47,6 +52,13 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | A mixed type exists: a Jones polynomial equal to a quantum denominator | **Computed** (777 pairs below 3,000) |
 | "Golden family": if a² + a ≡ 1 mod s, the Jones polynomial of a equals the quantum denominator of a − 1 | **Conjectured**. No failure in 539 tests, up to s = 3,000,000 |
 | No pair of fractions with equal denominators is a pair of twin knots | **Computed** |
+
+## Ideas tested and refuted
+
+- A "Möbius effect" (equality up to a sign at roots of unity) specific to the pairs that need four derivatives: they behave like ordinary pairs.
+- A cut between the square (i) and the pentagon (ζ₅): the cut is between 5 and 6.
+- "Only the antisymmetric part of the surface counts" for blocking: the difference lies in the symmetric part, which is not empty from 7 on.
+- No invariant of the surface alone (genus, old or new part, Fricke quotient, Hecke) predicts the threshold.
 
 ## Corrections made by the audits
 
@@ -62,6 +74,9 @@ The published notes settle **prime** numbers: a prime cannot be shared between t
 | [`2-composite-denominators/`](2-composite-denominators/) | Census of coincidences for s < 12,000 (`eq12000.txt`), derivatives, families and blocks, first audit |
 | [`3-exact-slope/`](3-exact-slope/) | Literature search on the slope (Lasker), audit of the exact slope |
 | [`4-laws-and-moves/`](4-laws-and-moves/) | Congruence laws, repeated blocks (`orphelins`), threshold for knots (`seuil`), matrix entries (`cases`), second audit (`arbitre2`) |
+| [`5-depth/`](5-depth/REPORT.md) | How many derivatives are needed, values at roots of unity |
+| [`6-lens-spaces/`](6-lens-spaces/REPORT.md) | Jones twins and lens spaces; the Lean lemma is in [`lean/Lens.lean`](../lean/Lens.lean) |
+| [`7-threshold-worlds/`](7-threshold-worlds/REPORT.md) | Where the difference between twin paths lives, and which families block |
 
 Each subfolder has a `REPORT.md` or `AUDIT.md` (in French) and its programs. The paths written inside the reports refer to the working environment where they were made; large data files are compressed (`.gz`). The programs are in Python or C++, with no special libraries except where stated.
 

@@ -90,7 +90,7 @@ Par **Olivier Cedrati**, 2026, avec Claude (Anthropic). Voir [`CITATION.cff`](CI
 
 La question vient de [Homometry](https://github.com/cedrati/Homometry), une étude des ensembles différents qui ont les mêmes distances : le même genre de question, pour des points sur une ligne. Autres projets sur la même question, deux objets différents avec la même empreinte : [Cedra](https://github.com/cedrati/cedra) (des quasicristaux de même diffraction) et [Ableton Studio MCP](https://github.com/cedrati/ableton-studio-mcp) (les rotations Cedra, en musique).
 
-**Recherche en cours :** les notes qui ont suivi, sur les nombres composés, sont dans [`research/`](research/README.fr.md). C'est un travail en cours, non relu.
+**Recherche en cours :** les notes qui ont suivi, sur les nombres composés, sont dans [`research/`](research/README.fr.md). C'est un travail en cours, non relu. On y trouve notamment : deux nœuds rationnels différents de même polynôme de Jones ont des espaces lenticulaires de même type d'homotopie mais pas de même forme (prouvé sur papier, avec un lemme vérifié par Lean), et presque toutes les coïncidences des dénominateurs quantiques viennent de trois gestes sur les fractions continues (calculé).
 
 **Recherche en cours :** le dossier [`research/`](research/README.md) contient les cahiers bruts de la suite (dénominateurs composés, lois de congruence, seuil à 23). Travail en cours, non relu.
 

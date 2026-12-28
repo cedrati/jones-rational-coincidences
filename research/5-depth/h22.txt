@@ -1,0 +1,4 @@
+[12000,22000) pairs with same (N,a*-a): 1449816, equal S: 68461
+  kmin=2 : 1380333
+  kmin=3 : 976
+  kmin=4 : 46

@@ -92,7 +92,7 @@ By **Olivier Cedrati**, 2026, with Claude (Anthropic). See [`CITATION.cff`](CITA
 
 The question came from [Homometry](https://github.com/cedrati/Homometry), a study of different sets with the same distances: the same kind of question, for points on a line. Other projects on the same question, two different objects with the same fingerprint: [Cedra](https://github.com/cedrati/cedra) (quasicrystals with the same diffraction) and [Ableton Studio MCP](https://github.com/cedrati/ableton-studio-mcp) (the Cedra rotations, in music).
 
-**Research in progress:** the notes that followed, on composite numbers, are in [`research/`](research/README.md). They are a work in progress, not reviewed.
+**Research in progress:** the notes that followed, on composite numbers, are in [`research/`](research/README.md). They are a work in progress, not reviewed. Among them: two different rational knots with the same Jones polynomial have lens spaces with the same homotopy type but not the same shape (proved on paper, with a lemma checked by Lean), and almost all coincidences of q-deformed denominators come from three moves on continued fractions (computed).
 
 **Research in progress:** the [`research/`](research/README.md) folder holds the raw notebooks of the next steps (composite denominators, congruence laws, the threshold at 23). Work in progress, not reviewed.
 
