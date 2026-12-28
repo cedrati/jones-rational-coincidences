@@ -56,7 +56,7 @@ Sa seconde ligne est le théorème. Sa première ligne donne un bonus sur les nu
 | --- | --- |
 | Le théorème, pour tous $s$ et $a$, et pour n'importe quel mot qui représente les matrices | **Vérifié par Lean** : `golden_T`, `golden_any` dans [`lean/Golden.lean`](../lean/Golden.lean) |
 | La réciproque, avec une unité $\pm u^k$ | **Vérifiée par Lean** : `golden_converse` |
-| $\rho$ ne dépend que de la matrice (présentation $S^4=1$, $(ST)^3=S^2$ de $\mathrm{SL}_2(\mathbb Z)$) | **Vérifié par Lean** : [`lean/Presentation.lean`](../lean/Presentation.lean) |
+| $\rho$ ne dépend que de la matrice (présentation $S^4=1$, $(ST)^3=S^2$ de $`\mathrm{SL}_2(\mathbb Z)`$) | **Vérifié par Lean** : [`lean/Presentation.lean`](../lean/Presentation.lean) |
 | Les lemmes des étapes 2 à 4 | **Vérifiés par Lean** : [`lean/Doree.lean`](../lean/Doree.lean), [`lean/Twisted.lean`](../lean/Twisted.lean) |
 | Exemples $s=5$, $s=11$, et $s=7$, $a=3$ où l'égalité est impossible | **Vérifiés par Lean** |
 | $J$ est le polynôme de Jones | Théorème 4.2 de Lawrence et Rosenstein ; seule la correspondance des formules est en Lean |

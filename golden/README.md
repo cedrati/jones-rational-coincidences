@@ -56,7 +56,7 @@ Its second line is the theorem. Its first line gives a bonus on numerators.
 | --- | --- |
 | The theorem, for every $s$ and $a$, and for any word representing the matrices | **Checked by Lean**: `golden_T`, `golden_any` in [`lean/Golden.lean`](../lean/Golden.lean) |
 | The converse, with a unit $\pm u^k$ | **Checked by Lean**: `golden_converse` |
-| $\rho$ depends only on the matrix (presentation $S^4=1$, $(ST)^3=S^2$ of $\mathrm{SL}_2(\mathbb Z)$) | **Checked by Lean**: [`lean/Presentation.lean`](../lean/Presentation.lean) |
+| $\rho$ depends only on the matrix (presentation $S^4=1$, $(ST)^3=S^2$ of $`\mathrm{SL}_2(\mathbb Z)`$) | **Checked by Lean**: [`lean/Presentation.lean`](../lean/Presentation.lean) |
 | The lemmas of steps 2 to 4 | **Checked by Lean**: [`lean/Doree.lean`](../lean/Doree.lean), [`lean/Twisted.lean`](../lean/Twisted.lean) |
 | Examples $s=5$, $s=11$, and $s=7$, $a=3$ where the equality is impossible | **Checked by Lean** |
 | $J$ is the Jones polynomial | Theorem 4.2 of Lawrence and Rosenstein; only the match of formulas is in Lean |
